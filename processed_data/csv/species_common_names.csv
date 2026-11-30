@@ -1,0 +1,2185 @@
+common_name_id,species_id,common_name,language
+1,1,tyrant lizard king,en
+2,1,Tiranozor,tr
+3,2,Woolly Mammoth,en
+4,2,Wooly mammoth,en
+5,2,Tüylü mamut,tr
+6,3,South American Saber-tooth Cat,en
+7,3,South American Sabre-tooth Cat,en
+8,4,Triceratops prorsus,en
+9,5,Velociraptor mongoliensis,en
+10,6,Stegosaurus stenops,en
+11,7,Brachiosaurus altithorax,en
+12,8,Allosaurus fragilis,en
+13,9,Spinosaurus aegyptiacus,en
+14,10,Ankylosaurus magniventris,en
+15,11,Parasaurolophus walkeri,en
+16,12,Carnotaurus sastrei,en
+17,12,Carnotaurus,tr
+18,13,Giganotosaurus carolinii,en
+19,14,Deinonychus antirrhopus,en
+20,15,Archaeopteryx lithographica,en
+21,16,Pteranodon longiceps,en
+22,17,Quetzalcoatlus northropi,en
+23,18,Mosasaurus hoffmannii,en
+24,19,Plesiosaurus dolichodeirus,en
+25,20,Ichthyosaurus communis,en
+26,21,Dunkleosteus terrelli,en
+27,22,Tiktaalik roseae,en
+28,22,Tiktaalik roseae,tr
+29,23,Edaphosaurus pogonias,en
+30,24,Plateosaurus engelhardti,en
+31,25,Diplodocus carnegii,en
+32,26,Apatosaurus ajax,en
+33,27,Camarasaurus supremus,en
+34,28,Iguanodon bernissartensis,en
+35,29,Edmontosaurus regalis,en
+36,30,Maiasaura peeblesorum,en
+37,31,Corythosaurus casuarius,en
+38,32,Protoceratops andrewsi,en
+39,33,Styracosaurus albertensis,en
+40,34,Centrosaurus apertus,en
+41,35,Psittacosaurus mongoliensis,en
+42,36,Therizinosaurus cheloniformis,en
+43,37,Oviraptor philoceratops,en
+44,38,Gallimimus bullatus,en
+45,39,Compsognathus longipes,en
+46,40,Microraptor gui,en
+47,41,Ceratosaurus nasicornis,en
+48,42,Dilophosaurus,en
+49,43,Albertosaurus sarcophagus,en
+50,44,Tarbosaurus bataar,en
+51,45,Daspletosaurus torosus,en
+52,45,Daspletozor,tr
+53,46,Utahraptor ostrommaysi,en
+54,47,Baryonyx walkeri,en
+55,48,Suchomimus tenerensis,en
+56,49,Troodon wyomingensis,en
+57,50,Clepsydrops limbatus,en
+58,51,Felis fatalis,en
+59,52,megalodon,en
+60,53,Acrocanthosaurus atokensis,en
+61,54,Claosaurus annectens,en
+62,55,Coelurus bauri,en
+63,56,lion,en
+64,56,African Lion,en
+65,56,aslan,tr
+66,57,tiger,en
+67,57,Bagh,en
+68,57,Sher,en
+69,57,Kaplan,tr
+70,58,jaguar,en
+71,58,American Tiger,en
+72,58,Arizonan Jaguar,en
+73,58,jaguar,tr
+74,59,leopard,en
+75,59,Black Leopard,en
+76,59,Common Leopard,en
+77,59,Pars,tr
+78,60,cheetah,en
+79,60,Hunting Leopard,en
+80,60,Çita,tr
+81,61,cougar,en
+82,61,American Lion,en
+83,61,Catamount,en
+84,61,puma,tr
+85,62,Eurasian lynx,en
+86,62,Bayağı vaşak,tr
+87,62,Avrasya Vaşağı,tr
+88,63,bobcat,en
+89,63,Bay Lynx,en
+90,63,Doru vaşak,tr
+91,63,Kızıl Vaşak,tr
+92,64,Iberian lynx,en
+93,64,İber vaşağı,tr
+94,65,caracal,en
+95,65,African Caracal,en
+96,65,African Lynx,en
+97,65,Karakulak,tr
+98,66,serval,en
+99,66,Serval Cat,en
+100,66,Serval,tr
+101,67,Alley Cat,en
+102,67,Calico Cat,en
+103,67,Kedi,tr
+104,68,European wildcat,en
+105,68,Asian races,en
+106,68,Asiatic Steppe Wildcat,en
+107,68,Avrupa yaban kedisi,tr
+108,69,sand cat,en
+109,69,Sand Dune Cat,en
+110,69,kum kedisi,tr
+111,69,benekli kedi,tr
+112,70,Common Leopard Cat,en
+113,70,Fishing cat,en
+114,70,Pars kedisi,tr
+115,71,fishing cat,en
+116,71,Viverrine Cat,en
+117,71,Balıkçı kedi,tr
+118,72,clouded leopard,en
+119,72,Formosan Clouded Leopard,en
+120,72,Dumanlı pars,tr
+121,72,Bulutlu Kedigil,tr
+122,72,Bulutlu pars,tr
+123,73,ocelot,en
+124,73,Oselo,tr
+125,74,grey wolf,en
+126,74,American Wolf,en
+127,74,Arctic Wolf,en
+128,74,kurt,tr
+129,74,Avrasya Kurdu,tr
+130,75,coyote,en
+131,75,American Jackal,en
+132,75,Black Coyote,en
+133,75,Kır kurdu,tr
+134,76,golden jackal,en
+135,76,Asian Jackal,en
+136,76,Asiatic Jackal,en
+137,76,Altın çakal,tr
+138,77,Abyssinian Red Fox,en
+139,77,Abyssinian Wolf,en
+140,77,Habeş kurdu,tr
+141,78,African wild dog,en
+142,78,African Painted Dog,en
+143,78,African Painted Wolf,en
+144,78,Afrika yaban köpeği,tr
+145,79,dhole,en
+146,79,Asian Wild Dog,en
+147,79,Asiatic Wild Dog,en
+148,79,Asya yaban köpeği,tr
+149,80,red fox,en
+150,80,American Cross Fox,en
+151,80,Arctic Marble Fox,en
+152,80,kızıl tilki,tr
+153,81,Arctic fox,en
+154,81,Kutup tilkisi,tr
+155,82,Fennec,en
+156,82,Fennec Fox,en
+157,82,Çöl tilkisi,tr
+158,82,Uzun kulaklı çöl tilkisi,tr
+159,83,Asian Raccoon,en
+160,83,Asiatic Raccoon,en
+161,83,Rakun köpeği,tr
+162,84,maned wolf,en
+163,84,Yeleli kurt,tr
+164,85,Gray fox,en
+165,85,Common Gray Fox,en
+166,85,Fox of Carolina,en
+167,85,Boz tilki,tr
+168,86,brown bear,en
+169,86,Boz ayı,tr
+170,87,Great White Bear,en
+171,87,Ice Bear,en
+172,87,Kutup ayısı,tr
+173,88,American black bear,en
+174,88,Amerikan kara ayısı,tr
+175,88,Amerika kara ayısı,tr
+176,89,Asian Black Bear,en
+177,89,Asiatic Black Bear,en
+178,89,Asya Kara Ayısı,tr
+179,90,Andean Bear,en
+180,90,Andean Short-faced Bear,en
+181,90,Gözlüklü ayı,tr
+182,90,And Ayısı,tr
+183,91,sloth bear,en
+184,91,Bear-Sloth,en
+185,91,Honey Bear,en
+186,91,Tembel ayı,tr
+187,92,Dog Bear,en
+188,92,Honey Bear,en
+189,92,Malaya ayısı,tr
+190,92,Güneş Ayısı,tr
+191,93,Giant panda,en
+192,93,Bamboo Bear,en
+193,93,Dev panda,tr
+194,94,Red Panda,en
+195,94,Bear Cat,en
+196,94,Common Panda,en
+197,94,Küçük panda,tr
+198,94,Aylurus (Kızıl Pandamsı),tr
+199,95,Laughing Hyaena,en
+200,95,Laughing Hyena,en
+201,95,Benekli sırtlan,tr
+202,96,striped hyena,en
+203,96,Hyène rayée,en
+204,96,Striped Hyaena,en
+205,96,Çizgili sırtlan,tr
+206,97,Aardwolf,en
+207,98,meerkat,en
+208,98,Gray Meerkat,en
+209,98,Grey Meerkat,en
+210,98,Mirket,tr
+211,99,banded mongoose,en
+212,99,Banded Ichneumon,en
+213,100,Egyptian mongoose,en
+214,100,Black-tailed Mongoose,en
+215,100,Egyptian Ichneumon,en
+216,100,Firavunfaresi,tr
+217,100,Firavun faresi,tr
+218,101,common genet,en
+219,101,Common Small-spotted Genet,en
+220,101,Genet (Genetta genetta),tr
+221,102,Asian Palm Civet,en
+222,102,Asya misk kedisi,tr
+223,103,binturong,en
+224,103,Asian Bearcat,en
+225,103,Bear-cat,en
+226,103,Binturong,tr
+227,104,Beringian Ermine,en
+228,104,Beringian Stoat,en
+229,104,Kakım,tr
+230,104,Ermin,tr
+231,105,Comadreja,en
+232,105,Common Weasel,en
+233,105,Bayağı gelincik,tr
+234,105,Gelincik,tr
+235,106,Black Polecat,en
+236,106,Common Ferret,en
+237,106,Bayağı kokarca,tr
+238,106,Kokarca,tr
+239,107,European pine marten,en
+240,107,Baum Marten,en
+241,107,Eurasian Pine Marten,en
+242,107,Ağaç sansarı,tr
+243,108,beech marten,en
+244,108,Kaya Sansarı,tr
+245,108,Kır sansarı,tr
+246,109,Sable,en
+247,109,Sable; see Ognev (1935{#0445}) for a list of common names,en
+248,109,Samur,tr
+249,110,wolverine,en
+250,110,Glutton,en
+251,110,Kutup porsuğu,tr
+252,111,Eurasian badger,en
+253,111,Badger,en
+254,111,Porsuk,tr
+255,112,honey badger,en
+256,112,Ratel,en
+257,112,Bal porsuğu,tr
+258,113,American badger,en
+259,113,Amerika Porsuğu,tr
+260,114,Eurasian otter,en
+261,114,Common Otter,en
+262,114,Susamuru,tr
+263,114,Avrasya Su Samuru,tr
+264,114,Bayağı su samuru,tr
+265,115,North American river otter,en
+266,115,American River Otter,en
+267,115,Canadian Otter,en
+268,115,Kuzey Amerika su samuru,tr
+269,115,Kanada su samuru,tr
+270,116,giant otter,en
+271,116,Dev su samuru,tr
+272,117,sea otter,en
+273,117,Deniz samuru,tr
+274,118,raccoon,en
+275,118,American Raccoon,en
+276,118,Bandit-masked Raccoon,en
+277,118,rakun,tr
+278,119,South American Coati,en
+279,119,Brown-nosed Coati,en
+280,119,Can-coon,en
+281,119,Halka Kuyruklu Koati,tr
+282,120,kinkajou,en
+283,120,kinkaju,tr
+284,121,striped skunk,en
+285,121,Alaska Sable,en
+286,121,Common Skunk,en
+287,121,Bayağı şeritli kokarca,tr
+288,122,walrus,en
+289,122,Atlantic Walrus,en
+290,122,Atlantic Walrus (rosmarus); Laptev Walrus (Laptev Sea population); Pacific Walrus (divergens),en
+291,122,Mors,tr
+292,122,Kılıç Dişli Fok (Valrus),tr
+293,123,California sea lion,en
+294,123,California Sealion,en
+295,124,Steller's sea lion,en
+296,124,Loughlin’s Northern Sea Lion,en
+297,124,Northern Sea Lion,en
+298,125,Brown Fur Seal,en
+299,125,Afro-Australian Fur Seal,en
+300,125,Australian fur seal,en
+301,125,Güney Afrika kürklü foku,tr
+302,126,Atlantic harbor seal,en
+303,126,Common Seal,en
+304,126,Bayağı Fok,tr
+305,126,Liman focu,tr
+306,127,Grey Seal,en
+307,127,Atlantic Gray Seal,en
+308,127,Atlantic Seal,en
+309,127,Boz fok,tr
+310,127,Grifok,tr
+311,128,southern elephant seal,en
+312,128,Monster Sea Elephant,en
+313,128,Sea Elephant,en
+314,128,Güney deniz fili,tr
+315,128,Güneyli Filsi Fok,tr
+316,129,northern elephant seal,en
+317,129,El ¢ phant-de-mer boréal,en
+318,129,Kuzeyli Filsi Fok,tr
+319,130,leopard seal,en
+320,130,Pars foku,tr
+321,131,Weddell seal,en
+322,131,Weddell foku,tr
+323,132,African bush elephant,en
+324,132,African Savanna Elephant,en
+325,132,Afrika savan fili,tr
+326,132,Afrika fili,tr
+327,133,African Forest Elephant,en
+328,133,African Pygmy Elephant,en
+329,133,Afrika orman fili,tr
+330,134,Asian elephant,en
+331,134,Asya fili,tr
+332,135,White rhinoceros,en
+333,135,Burchell's Rhinoceros,en
+334,135,Flat-nosed Rhinoceros,en
+335,135,Beyaz gergedan,tr
+336,136,African black rhinoceros,en
+337,136,Black Rhino,en
+338,136,Kara gergedan,tr
+339,136,Siyah gergedan,tr
+340,137,Indian rhinoceros,en
+341,137,Greater Indian Rhinoceros,en
+342,137,Greater Indian one-horned rhinoceros,en
+343,137,Hint gergedanı,tr
+344,138,South American tapir,en
+345,138,Brazilian Tapir,en
+346,138,Amerika tapiri,tr
+347,139,Burchell's Zebra,en
+348,139,Chapman's Zebra,en
+349,139,Bayağı zebra,tr
+350,139,Ova Zebrası,tr
+351,140,Grevy's zebra,en
+352,140,Grevy zebrası,tr
+353,141,Alberta Mountain Horse,en
+354,141,American Mustang,en
+355,141,At,tr
+356,142,African Wild Ass,en
+357,142,African donkey,en
+358,142,Eşek,tr
+359,143,onager,en
+360,143,Asian wild ass,en
+361,143,Asiatic Wild Ass,en
+362,143,Asya yaban eşeği,tr
+363,144,Nile hippopotamus,en
+364,144,Cape Hippopotamus,en
+365,144,Common Hippo,en
+366,144,Su aygırı,tr
+367,144,Doğu Afrika Hipopotamı,tr
+368,144,Güney Afrika Hipopotamı,tr
+369,145,wild boar,en
+370,145,Boar,en
+371,145,Common Wild Hog,en
+372,145,Bayağı yaban domuzu,tr
+373,146,Common Warthog,en
+374,146,African Boar,en
+375,146,African Warthog,en
+376,146,Düğmeli domuz,tr
+377,147,Bushpig,en
+378,147,Bush-pig,en
+379,148,Babiroussa,en
+380,148,Buru Babirusa,en
+381,148,Altın Babirusa,tr
+382,149,collared peccary,en
+383,149,Giant Peccary,en
+384,149,Yakalı pekari,tr
+385,150,Arabian Camel,en
+386,150,Camel,en
+387,150,tek hörgüçlü deve,tr
+388,151,Asiatic Camel,en
+389,151,Bactrian Camel,en
+390,151,çift hörgüçlü deve,tr
+391,152,llama,en
+392,152,Guanaco,en
+393,152,Lama,tr
+394,153,Alpaca,en
+395,153,Alpaka,tr
+396,154,vicuña,en
+397,154,Argentine Vicuna (vicugna),en
+398,154,Peruvian Vicufa,en
+399,154,Vikunya,tr
+400,155,northern giraffe,en
+401,155,Giraffa,en
+402,155,Giraffe,en
+403,155,kuzey zürafası,tr
+404,156,African unicorn,en
+405,156,Forest Giraffe,en
+406,156,Okapi,tr
+407,157,red deer,en
+408,157,Barbary Red Deer (barbarus),en
+409,157,Bukhara Red Deer (bactrianus),en
+410,157,Kızıl geyik,tr
+411,158,Common Fallow Deer,en
+412,158,Common Fallow-deer,en
+413,158,Alageyik,tr
+414,159,roe deer,en
+415,159,Corzo,en
+416,159,European Roe,en
+417,159,Karaca,tr
+418,160,moose,en
+419,160,American Moose,en
+420,160,Caucasian Moose,en
+421,160,Sığın,tr
+422,161,Caribou,en
+423,161,Caribou (North America),en
+424,161,Ren geyiği,tr
+425,161,Ren Geyiği (Karibu),tr
+426,162,American Deer,en
+427,162,Cerf De Virginie,en
+428,162,Ak kuyruklu geyik,tr
+429,162,Beyazkuyruklu Katırkulaklı Geyik,tr
+430,163,mule deer,en
+431,163,Black-tailed Deer,en
+432,163,Black-tailed Deer (columbianus and sitkensis),en
+433,163,Katır geyiği,tr
+434,163,Katırkulaklı Geyik,tr
+435,164,Aurochs,en
+436,164,Beef Cattle,en
+437,164,Bayağı sığır,tr
+438,165,Domestic Yak,en
+439,165,Grunting Ox,en
+440,165,Evcil yak,tr
+441,165,Evcil Tibet Sığırı (Evcil Yak),tr
+442,165,Tibet sığırı,tr
+443,166,American bison,en
+444,166,Amerika bizonu,tr
+445,167,European Bison,en
+446,167,Avrupa bizonu,tr
+447,167,Bizon,tr
+448,168,water buffalo,en
+449,168,Asian Water Buffalo,en
+450,168,Asian buffalo,en
+451,168,Asya mandası,tr
+452,168,Manda,tr
+453,169,common eland,en
+454,169,Cape Eland,en
+455,170,Greater kudu,en
+456,170,Büyük kudu,tr
+457,171,blue wildebeest,en
+458,171,Blouwildebees,en
+459,171,Gnu (Connochaetes taurinus),tr
+460,172,hartebeest,en
+461,172,Bubal Hartebeest,en
+462,173,Common tsessebe,en
+463,173,Bastard Hartebeest,en
+464,173,Basterhartebeest,en
+465,174,sable antelope,en
+466,174,Giant Sable,en
+467,174,Giant Sable (variani),en
+468,174,Samur antilobu,tr
+469,175,Gemsbok,en
+470,175,Gemsbuck,en
+471,175,Gemsbok,tr
+472,176,Adaxe,en
+473,176,Addax,en
+474,176,Addaks,tr
+475,177,waterbuck,en
+476,177,Common Waterbuck,en
+477,177,Crawshay Waterbuck,en
+478,178,impala,en
+479,178,Black-faced Impala,en
+480,178,Common Impala,en
+481,178,İmpala,tr
+482,179,springbok,en
+483,179,Cape Springbok,en
+484,179,Keseli Ceylan,tr
+485,180,Dorcas gazelle,en
+486,180,Ceylan (Gazella dorcas),tr
+487,181,Grant's gazelle,en
+488,182,Saiga,en
+489,182,Mongolian Saiga,en
+490,182,Sayga,tr
+491,183,chamois,en
+492,183,(Pronounce: Sha-mee or Sham-wa),en
+493,183,Alpine Chamois,en
+494,183,Çengel boynuzlu dağ keçisi,tr
+495,184,Mountain Goat,en
+496,184,Rocky Mountain Goat,en
+497,184,ak dağ keçisi,tr
+498,185,musk ox,en
+499,185,Musk-ox,en
+500,185,Misk sığırı,tr
+501,185,Misk öküzü,tr
+502,186,short-beaked echidna,en
+503,186,Australian Echidna,en
+504,186,Bristly Echidna,en
+505,186,Kısa burunlu dikenli karıncayiyen,tr
+506,186,Kısa Gagalı Ekidne,tr
+507,187,eastern grey kangaroo,en
+508,187,Eastern Gray Kangaroo,en
+509,187,Doğu boz kangurusu,tr
+510,188,koala,en
+511,188,Australian Koala,en
+512,188,Bear of Australia,en
+513,188,koala,tr
+514,189,common wombat,en
+515,189,Bare-nosed Wombat,en
+516,189,Coarse-haired Wombat,en
+517,189,Vombat,tr
+518,190,Tasmanian devil,en
+519,190,Bear Devil,en
+520,190,Beelzebub's Pup,en
+521,190,Tazmanya canavarı,tr
+522,190,Tazmanya şeytanı,tr
+523,191,tiger quoll,en
+524,191,Spotted-tail Quoll,en
+525,191,Spotted-tailed Quoll,en
+526,192,Australian Brushtail Possum,en
+527,192,Brushtail Possum,en
+528,193,Coastal Sugar Glider,en
+529,193,Lesser Flying Phalanger,en
+530,194,North American Opossum,en
+531,194,Opossum,en
+532,194,Oppossum,tr
+533,195,Golden Eagle,en
+534,195,American War Bird,en
+535,195,Bird of Jupiter,en
+536,195,kaya kartalı,tr
+537,196,Eastern Imperial Eagle,en
+538,196,Asian Imperial Eagle,en
+539,196,Şah kartal,tr
+540,197,Steppe eagle,en
+541,197,STEA,en
+542,197,Bozkır kartalı,tr
+543,198,bald eagle,en
+544,198,American Bald Eagle,en
+545,198,American Eagle,en
+546,198,Kel kartal,tr
+547,198,Ak Başlı Kartal,tr
+548,199,White-tailed Eagle,en
+549,199,Grey Sea Eagle,en
+550,199,Bayağı deniz kartalı,tr
+551,199,Ak Kuyruklu Kartal,tr
+552,200,Steller’s Sea Eagle,en
+553,200,Stellar's sea eagle,en
+554,200,Steller's Sea Eagle,en
+555,200,Steller deniz kartalı,tr
+556,200,Büyük Deniz Kartalı,tr
+557,201,harpy eagle,en
+558,201,American Harpy Eagle,en
+559,201,harpia kartalı,tr
+560,201,Harpi Kartalı,tr
+561,202,Philippine Eagle,en
+562,202,Great Philippine Eagle,en
+563,202,Monkey-eating Eagle,en
+564,202,Maymun yiyen kartal,tr
+565,202,Filipin Maymun Yiyen Kartalı,tr
+566,203,Crowned Eagle,en
+567,203,African Crowned Eagle,en
+568,203,CREA,en
+569,203,Taçlı Kartal,tr
+570,203,Tepeli Kartal,tr
+571,204,Martial Eagle,en
+572,204,MAEA,en
+573,204,Dövüşken Kartal,tr
+574,204,Döğüşken Kartal,tr
+575,205,Azor común.,en
+576,205,Eurasian Goshawk,en
+577,205,Bayağı çakır kuşu,tr
+578,206,Eurasian Sparrowhawk,en
+579,206,Bayağı atmaca,tr
+580,207,Cooper's Hawk,en
+581,207,Cooper's Hawk/Northern Goshawk,en
+582,207,Cooper atmacası,tr
+583,208,Common Buzzard,en
+584,208,Busardo ratonero.,en
+585,208,Buzzard,en
+586,208,Bayağı şahin,tr
+587,209,Red-tailed Hawk,en
+588,209,Chicken Hawk,en
+589,209,Hen Hawk,en
+590,209,Kızıl kuyruklu şahin,tr
+591,210,Rough-legged Buzzard,en
+592,210,Mouse Hawk,en
+593,210,Rough-leg,en
+594,210,Paçalı şahin,tr
+595,211,Western Marsh Harrier,en
+596,211,Aguilucho lagunero occidental.,en
+597,211,EUMH,en
+598,211,Kızıl tuygun,tr
+599,212,Hen Harrier,en
+600,212,Aguilucho pálido.,en
+601,212,HEHA,en
+602,212,Gökçe tuygun,tr
+603,213,Red Kite,en
+604,213,Milano real.,en
+605,213,Kızıl çaylak,tr
+606,213,Kızıl goncalar,tr
+607,214,Black Kite,en
+608,214,BLKI,en
+609,214,Kara çaylak,tr
+610,215,black-winged kite,en
+611,215,BWKI,en
+612,215,Black-Shouldered Kite,en
+613,215,Ak çaylak,tr
+614,216,European honey buzzard,en
+615,216,EHBU,en
+616,216,Eurasian Honey-Buzzard,en
+617,216,Bayağı arı şahini,tr
+618,216,Arı Şahini,tr
+619,217,bearded vulture,en
+620,217,Bearded Vulture / Lammergeier,en
+621,217,sakallı akbaba,tr
+622,217,Kara kuş,tr
+623,218,Griffon Vulture,en
+624,218,Buitre leonado.,en
+625,218,EUGR,en
+626,218,Kızıl akbaba,tr
+627,219,White-backed Vulture,en
+628,219,African White-backed Vulture,en
+629,219,Ak Sırtlı Akbaba,tr
+630,220,Cinereous Vulture,en
+631,220,Black Vulture,en
+632,220,Buitre negro.,en
+633,220,Kara akbaba,tr
+634,221,Egyptian Vulture,en
+635,221,EGVU,en
+636,221,Egyptian Eagle,en
+637,221,Mısır akbabası,tr
+638,221,Küçük Akbaba,tr
+639,222,Lappet-faced Vulture,en
+640,223,osprey,en
+641,223,Fish Hawk,en
+642,223,Balık kartalı,tr
+643,224,Secretarybird,en
+644,224,Secretary,en
+645,224,Secretary-bird,en
+646,224,Sekreterkuşu,tr
+647,225,Andean Condor,en
+648,225,And kondoru,tr
+649,225,And Pakbabası,tr
+650,226,King Vulture,en
+651,226,Kral akbaba,tr
+652,226,Kral Pakbaba,tr
+653,227,California condor,en
+654,227,California Vulture,en
+655,227,Kaliforniya kondoru,tr
+656,227,Kaliforniya Pakbabası,tr
+657,228,Black Vulture,en
+658,228,American Black Vulture,en
+659,228,Amerika kara akbabası,tr
+660,228,Kara Pakbaba,tr
+661,229,Turkey Vulture,en
+662,229,Buzzard,en
+663,229,John Crow,en
+664,229,Hindi akbabası,tr
+665,229,Hindimsi Pakbaba,tr
+666,230,Peregrine Falcon,en
+667,230,Duck Hawk,en
+668,230,Dutch hawk,en
+669,230,Bayağı doğan,tr
+670,231,Common Kestrel,en
+671,231,Bayağı kerkenez,tr
+672,231,Kerkenez,tr
+673,232,Gyrfalcon,en
+674,232,Bird of Kings,en
+675,232,Black Gyrfalcon,en
+676,232,Ak sungur,tr
+677,233,Saker Falcon,en
+678,233,Altai Falcon,en
+679,233,SAFA,en
+680,233,Ulu doğan,tr
+681,234,Merlin,en
+682,234,Bullet Hawk,en
+683,234,Esmerejón.,en
+684,234,Boz doğan,tr
+685,235,Eurasian Hobby,en
+686,235,Alcotán europeo.,en
+687,235,EUHO,en
+688,235,Delice doğan,tr
+689,236,American kestrel,en
+690,236,American Kestrel (Northern),en
+691,236,Amerika kerkenezi,tr
+692,236,Ala Kerkenez,tr
+693,237,Crested Caracara,en
+694,237,Mexican Eagle,en
+695,237,tepeli karakara,tr
+696,238,Eurasian Eagle-owl,en
+697,238,Búho real.,en
+698,238,Eagle Owl,en
+699,238,Puhu,tr
+700,238,Bayağı puhu,tr
+701,239,Snowy Owl,en
+702,239,Kar baykuşu,tr
+703,240,Great Horned Owl,en
+704,240,American Eagle-Owl,en
+705,240,American Horned Owl,en
+706,240,Amerika puhusu,tr
+707,241,tawny owl,en
+708,241,Eurasian tawny owl,en
+709,241,Alaca baykuş,tr
+710,242,Barred Owl,en
+711,242,Çizgili baykuş,tr
+712,243,Great Grey Owl,en
+713,243,Great Gray Owl,en
+714,243,Lapon Baykuşu,tr
+715,244,Long-eared Owl,en
+716,244,Cat Owl,en
+717,244,LEOW,en
+718,244,Kulaklı orman baykuşu,tr
+719,245,Short-eared Owl,en
+720,245,Bog Owl,en
+721,245,Flat-faced Owl,en
+722,245,Kır baykuşu,tr
+723,246,Little Owl,en
+724,246,Cucumiau,en
+725,246,Little Night Owl,en
+726,246,Kukumav,tr
+727,247,Burrowing Owl,en
+728,247,Large-headed Burrowing Owl,en
+729,247,Yer Kukumavı,tr
+730,248,Eurasian Pygmy Owlet,en
+731,248,Eurasian Pygmy Owl,en
+732,248,Serçe Baykuşu,tr
+733,249,Western Barn Owl,en
+734,249,Barn Owl,en
+735,249,Barn Owl (American),en
+736,249,Bayağı peçeli baykuş,tr
+737,249,Peçeli Baykuş,tr
+738,250,Common ostrich,en
+739,250,African Ostrich,en
+740,250,COOS,en
+741,250,Deve kuşu,tr
+742,250,Devekuşu,tr
+743,251,Greater rhea,en
+744,251,Common Rhea,en
+745,251,Büyük Rea,tr
+746,252,Southern cassowary,en
+747,252,Australian Cassowary,en
+748,252,Double-wattled Cassowary,en
+749,252,Bayağı tepelideve kuşu,tr
+750,252,Güneyli Kasuari,tr
+751,253,Emu,en
+752,253,Common Emu,en
+753,253,Dromaius novaehollandiae,tr
+754,254,North Island Brown Kiwi,en
+755,254,Brown kiwi,en
+756,254,Kuzey Adası Boz Kivisi,tr
+757,254,Kuzey Kivi Kuşu,tr
+758,255,Emperor Penguin,en
+759,255,İmparator penguen,tr
+760,256,King Penguin,en
+761,256,Kral penguen,tr
+762,257,Adelie penguin,en
+763,257,Adelie pengueni,tr
+764,257,Adeli Pengueni,tr
+765,258,Gentoo Penguin,en
+766,258,Gento Pengueni,tr
+767,259,Chinstrap Penguin,en
+768,259,Sakallı penguen,tr
+769,260,African Penguin,en
+770,260,AFPE,en
+771,260,Afrika pengueni,tr
+772,260,Gözlüklü Penguen,tr
+773,261,Humboldt Penguin,en
+774,261,Humboldt pengueni,tr
+775,261,Humbold pengueni,tr
+776,262,Magellanic Penguin,en
+777,262,Macellan pengueni,tr
+778,263,Galápagos Penguin,en
+779,263,Galapagos Penguin,en
+780,263,Galapagos Pengueni,tr
+781,264,Little Penguin,en
+782,264,Blue Penguin,en
+783,264,Fairy Penguin,en
+784,264,Küçük penguen,tr
+785,265,Macaroni Penguin,en
+786,265,Makaroni pengueni,tr
+787,265,Macaroni pengueni,tr
+788,266,Common loon,en
+789,266,Common Loon / Great Northern Loon,en
+790,266,Buz dalgıcı,tr
+791,267,Great Crested Grebe,en
+792,267,Crested Grebe,en
+793,267,GCGR,en
+794,267,Bahri,tr
+795,268,Little Grebe,en
+796,268,LIGR,en
+797,268,Küçük batağan,tr
+798,269,Wandering Albatross,en
+799,269,Man-of-War Bird,en
+800,269,Snowy Albatross,en
+801,269,gezgin albatros,tr
+802,270,Laysan Albatross,en
+803,270,White Gooney,en
+804,270,Laysan albatrosu,tr
+805,271,Southern Giant Petrel,en
+806,271,Antarctic Giant-Petrel,en
+807,271,Northern/Southern Giant-Petrel,en
+808,271,Antarktik Dev Fırtınakuşu,tr
+809,272,Northern Fulmar,en
+810,272,Fulmar,en
+811,272,Fulmar Petrel,en
+812,272,Kuzey fulmarı,tr
+813,272,Kutup Fırtınakuşu,tr
+814,273,Manx Shearwater,en
+815,273,Manks Shearwater,en
+816,273,Atlantik yelkovanı,tr
+817,274,Great White Pelican,en
+818,274,Eastern White Pelican,en
+819,274,European Pelican,en
+820,274,Ak pelikan,tr
+821,275,Dalmatian Pelican,en
+822,275,Tepeli pelikan,tr
+823,276,brown pelican,en
+824,276,Brown Pelican (Southern),en
+825,276,Kahverengi pelikan,tr
+826,277,Northern Gannet,en
+827,277,Common Gannet,en
+828,277,Gannet,en
+829,277,Sümsük kuşu,tr
+830,278,Blue-footed Booby,en
+831,278,Mavi ayaklı sümsük kuşu,tr
+832,278,Mavi Ayaklı Sümsük,tr
+833,279,Great Cormorant,en
+834,279,Black Shag,en
+835,279,Common Cormorant,en
+836,279,Karabatak,tr
+837,279,Büyük karabatak,tr
+838,280,(American darter)/anhinga,en
+839,280,American Anhinga,en
+840,280,Amerika Yılanboyunu,tr
+841,281,magnificent frigatebird,en
+842,281,American Frigate-bird,en
+843,281,American Frigatebird,en
+844,281,Muhteşem Fregatkuşu,tr
+845,282,Grey Heron,en
+846,282,Gray Heron,en
+847,282,Gray/Purple Heron,en
+848,282,Gri balıkçıl,tr
+849,283,great blue heron,en
+850,283,Blue Heron,en
+851,283,Büyük mavi balıkçıl,tr
+852,283,Amerika Gri Balıkçılı,tr
+853,284,Great Egret,en
+854,284,American Egret,en
+855,284,Büyük ak balıkçıl,tr
+856,285,Little Egret,en
+857,285,Chota bok,en
+858,285,Küçük ak balıkçıl,tr
+859,286,Cattle Egret,en
+860,286,Go bok,en
+861,286,Ardea (Bubulcus ibis),tr
+862,287,black-crowned night heron,en
+863,287,BCNH,en
+864,287,Black Crowned Night Heron,en
+865,287,gece balıkçılı,tr
+866,288,Eurasian Bittern,en
+867,288,Bittern,en
+868,288,Common Bittern,en
+869,288,Bayağı balaban,tr
+870,289,Shoebill,en
+871,289,Whale-headed Stork,en
+872,289,Pabuç gagalı,tr
+873,289,Pabuç Gagalı Leylek,tr
+874,289,Pabuçgaga,tr
+875,290,White stork,en
+876,290,European White Stork,en
+877,290,Leylek,tr
+878,290,Ak Leylek,tr
+879,291,Black Stork,en
+880,291,BLST,en
+881,291,Kara leylek,tr
+882,292,Marabou Stork,en
+883,292,Marabou,en
+884,293,African Jabiru,en
+885,293,SBST,en
+886,293,Afrika Jabirusu,tr
+887,294,Wood Stork,en
+888,294,American Wood Ibis,en
+889,294,Kara Boyunlu Orman Leyleği,tr
+890,294,Orman leyleği,tr
+891,295,African Sacred Ibis,en
+892,295,ASIB,en
+893,295,Kutsal aynak,tr
+894,296,Scarlet Ibis,en
+895,296,Kızıl aynak,tr
+896,296,Al Aynak,tr
+897,297,Eurasian Spoonbill,en
+898,297,Bayağı kaşıkçı,tr
+899,298,Greater Flamingo,en
+900,298,European Flamingo,en
+901,298,GRFL,en
+902,298,Büyük flamingo,tr
+903,299,American Flamingo,en
+904,299,"American Flamingo, Caribbean Flamingo",en
+905,299,Karayip flamingosu,tr
+906,299,Amerika Flamingosu,tr
+907,299,büyük flamingo,tr
+908,300,Mute Swan,en
+909,300,Kuğu (Cygnus olor),tr
+910,301,Whooper Swan,en
+911,301,Ötücü kuğu,tr
+912,302,Black Swan,en
+913,302,Kara kuğu,tr
+914,303,Greylag Goose,en
+915,303,Domesticated Geese,en
+916,303,Feral Goose,en
+917,303,Boz kaz,tr
+918,304,greater white-fronted goose,en
+919,304,Sakarca,tr
+920,304,Sakarca kazı,tr
+921,305,Canada Goose,en
+922,305,Canada Goose (canadensis Group),en
+923,305,Kanada kazı,tr
+924,306,ensis (bird),en
+925,306,Brant,en
+926,306,Brant / Brant Goose,en
+927,306,Yosun kazı,tr
+928,307,Common Shelduck,en
+929,307,COSH,en
+930,307,Suna,tr
+931,308,mallard,en
+932,308,Common Mallard,en
+933,308,Domestic Duck,en
+934,308,Yeşilbaş,tr
+935,309,Eurasian Teal,en
+936,309,COTE,en
+937,309,Common Teal,en
+938,309,Çamurcun,tr
+939,310,Northern Pintail,en
+940,310,Common Pintail,en
+941,310,Lenja hans,en
+942,310,Kılkuyruk,tr
+943,311,European Goldfinch,en
+944,311,Eurasian Goldfinch,en
+945,311,Saka kuşu,tr
+946,312,European Greenfinch,en
+947,312,Common Greenfinch,en
+948,312,Florya,tr
+949,313,Eurasian Bullfinch,en
+950,313,Bullfinch,en
+951,313,Common Bullfinch,en
+952,313,Bayağı şakrak kuşu,tr
+953,314,Red Crossbill,en
+954,314,American Crossbill,en
+955,314,Common Crossbill,en
+956,314,Bayağı çaprazgaga,tr
+957,315,Atlantic Canary,en
+958,315,Canary,en
+959,315,Kanarya,tr
+960,316,Yellowhammer,en
+961,316,Eurasian Yellow Bunting,en
+962,316,Sarı kiraz kuşu,tr
+963,316,Sarı Çinte,tr
+964,317,Northern Cardinal,en
+965,317,Cardinal,en
+966,317,Cardinal Grosbeak,en
+967,317,Bayağı kardinal kuşu,tr
+968,317,Kırmızı Kardinal,tr
+969,318,Blue Jay,en
+970,318,Jay-bird,en
+971,318,Mavi alakarga,tr
+972,318,Mavi Karga,tr
+973,319,Spotted-sided Finch,en
+974,319,Sunda Zebra Finch,en
+975,319,Zebra ispinozu,tr
+976,319,Zebra İspinozu,tr
+977,320,Greater Bird-of-Paradise,en
+978,320,Büyük Cennetkuşu,tr
+979,321,loggerhead sea turtle,en
+980,321,Atlantic Loggerhead Sea Turtle,en
+981,321,Common Loggerhead Turtle,en
+982,321,Adi Deniz Kaplumbağası,tr
+983,321,Caretta caretta,tr
+984,322,Black Turtle,en
+985,322,Common Green Sea Turtle,en
+986,322,Yeşil kaplumbağa,tr
+987,323,leatherback sea turtle,en
+988,323,Blue Sea Turtle,en
+989,323,Coffin-back,en
+990,323,Deri sırtlı deniz kaplumbağası,tr
+991,324,hawksbill sea turtle,en
+992,324,Atlantic Hawksbill Sea Turtle,en
+993,324,Hawk's-Bill Turtle,en
+994,324,Şahin Gagalı Kaplumbağa,tr
+995,325,Atlantic Ridley,en
+996,325,Atlantic Ridley Sea Turtle,en
+997,325,orta Amerika nehir kaplumbağası,tr
+998,326,Bastard Sea Turtle,en
+999,326,Olive Ridley,en
+1000,327,Flatback,en
+1001,327,Flatback Sea Turtle,en
+1002,327,Yassı sırtlı deniz kaplumbağası,tr
+1003,328,common snapping turtle,en
+1004,328,Common Snapper,en
+1005,328,Yılansı kapan kaplumbağa,tr
+1006,329,Alligator Snapper,en
+1007,329,Alligator Snapping Turtle,en
+1008,329,Macrochelys temminckii,tr
+1009,330,painted turtle,en
+1010,330,Eastern Painted Turtle,en
+1011,330,Northern Painted Turtle,en
+1012,330,Chrysemys picta,tr
+1013,331,Common Slider,en
+1014,331,Common slider turtle,en
+1015,331,Amerikan su kaplumbağası,tr
+1016,331,Kırmızı Yanaklı Su Kaplumbağası,tr
+1017,332,European Pond Terrapin,en
+1018,332,European Pond Turtle,en
+1019,332,Benekli Kaplumbağa,tr
+1020,333,common box turtle,en
+1021,333,American Box Turtle,en
+1022,333,Box Turtle,en
+1023,334,Common Tortoise,en
+1024,334,Greek Tortoise,en
+1025,334,Mahmuzlu Akdeniz kaplumbağası,tr
+1026,335,Hermann's tortoise,en
+1027,335,Eastern Hermann’s Tortoise [boettgeri],en
+1028,335,Greek Tortoise,en
+1029,335,Trakya tosbağası,tr
+1030,335,Herman kaplumbağası,tr
+1031,336,Russian tortoise,en
+1032,336,Afghan Tortoise,en
+1033,336,Central Asia tortoise,en
+1034,337,African spurred tortoise,en
+1035,337,Afrika Mahmuzlu Kaplumbağası,tr
+1036,338,Leopard tortoise,en
+1037,338,Eastern Leopard Tortoise,en
+1038,339,Aldabra giant tortoise,en
+1039,339,Abrupt Giant Tortoise,en
+1040,340,Galápagos tortoise,en
+1041,340,Abingdon Island Giant Tortoise [abingdonii],en
+1042,340,Alcedo Volcano Giant Tortoise [vandenburghi],en
+1043,340,Chelonoidis nigra,tr
+1044,340,Dev Galapagos Kaplumbağası,tr
+1045,341,(Californian) Desert Tortoise,en
+1046,341,Agassiz's Desert Tortoise,en
+1047,342,pancake tortoise,en
+1048,342,African Pancake Tortoise,en
+1049,343,Radiated tortoise,en
+1050,344,Amazon Mata Mata,en
+1051,344,Amazon Mata-mata,en
+1052,345,African helmeted turtle,en
+1053,345,African Helmeted Terrapin,en
+1054,345,Helmeted Turtle,en
+1055,346,Spiny softshell turtle,en
+1056,346,Black Spiny Softshell Turtle,en
+1057,346,Cuatro Cienegas Softshell,en
+1058,347,African softshell turtle,en
+1059,347,African Soft-shelled Turtle,en
+1060,347,Nil kaplumbağası,tr
+1061,347,nil kaplumbagasi,tr
+1062,347,nil yumusak kabuklu kaplumbagasi,tr
+1063,348,Fly River Turtle,en
+1064,348,New Guinea Plateless Turtle,en
+1065,348,Domuz Burunlu Kaplumbağa,tr
+1066,349,Nile crocodile,en
+1067,349,Malagasy Crocodile,en
+1068,349,Mamba,en
+1069,349,Nil timsahı,tr
+1070,350,Estuarine Crocodile,en
+1071,350,Far East Salt Water Crocodile,en
+1072,350,Tuzlu su timsahı,tr
+1073,351,American crocodile,en
+1074,351,Amerika timsahı,tr
+1075,351,Amerikan timsahi,tr
+1076,352,Cuban crocodile,en
+1077,352,Küba Timsahı,tr
+1078,353,Siamese crocodile,en
+1079,353,Siamese Freshwater Crocodile,en
+1080,353,Siyam Timsahı,tr
+1081,354,Indus Crocodile,en
+1082,354,Broad-snouted Crocodile,en
+1083,354,Indian Crocodile,en
+1084,354,Bataklık Timsahı,tr
+1085,355,African Gavial,en
+1086,355,African Sharp-nosed Crocodile,en
+1087,355,İnce burunlu timsah,tr
+1088,356,Dwarf crocodile,en
+1089,356,African Dwarf Crocodile,en
+1090,356,Broad-nosed Crocodile,en
+1091,356,Cüce timsah,tr
+1092,357,American alligator,en
+1093,357,Alligator,en
+1094,357,Amerika aligatoru,tr
+1095,358,Chinese alligator,en
+1096,358,China Alligator,en
+1097,358,Çin timsahı,tr
+1098,359,Common Caiman,en
+1099,359,Gözlüklü Kayman,tr
+1100,360,Yacare caiman,en
+1101,360,Jacare Caiman,en
+1102,360,Panama Caiman,en
+1103,360,Kayman (Caiman yacare),tr
+1104,361,black caiman,en
+1105,361,Siyah Kayman,tr
+1106,362,Cuvier's dwarf caiman,en
+1107,362,Cuvier's Smooth-fronted Caiman,en
+1108,362,Cüce kayman,tr
+1109,363,Gharial,en
+1110,363,Fish-eating Crocodile,en
+1111,363,Gangetic Gharial,en
+1112,363,Hint gavyali,tr
+1113,364,false gharial,en
+1114,364,False Gavial,en
+1115,364,Malaya gavyali,tr
+1116,365,Beak-head,en
+1117,365,Beakhead,en
+1118,365,Tuatara (Sphenodon punctatus),tr
+1119,366,Komodo dragon,en
+1120,366,Komodo Island Monitor,en
+1121,366,Komodo ejderi,tr
+1122,367,Asian water monitor,en
+1123,367,Asian water monitor lizard,en
+1124,367,Monitör kertenkelesi (Varanus salvator),tr
+1125,368,Common Water Monitor,en
+1126,368,Leguan,en
+1127,368,Monitör kertenkelesi (Varanus niloticus),tr
+1128,369,Perentie,en
+1129,369,Monitör kertenkelesi (Varanus giganteus),tr
+1130,370,Agra Lizard,en
+1131,370,Desert Monitor,en
+1132,370,Dev Kertenkele,tr
+1133,371,Savannah monitor,en
+1134,371,Bosc's Monitor,en
+1135,371,Savanna Monitor,en
+1136,371,Monitör kertenkelesi (Varanus exanthematicus),tr
+1137,372,Gila monster,en
+1138,372,Banded Gila Monster [cinctum],en
+1139,372,Boncuklu kertenkele,tr
+1140,372,Gila boncuklu keleri,tr
+1141,373,Beaded Lizard,en
+1142,373,Meksika boncuklu keleri,tr
+1143,374,American Iguana,en
+1144,374,Bamboo Chicken,en
+1145,375,marine iguana,en
+1146,375,Fernandina Marine Iguana,en
+1147,375,Galapagos Marine Iguana,en
+1148,375,deniz iguanasi,tr
+1149,376,Galapagos land iguana,en
+1150,376,Common Land Iguana,en
+1151,376,Galapagos kara iguanası,tr
+1152,377,rhinoceros iguana,en
+1153,377,Hispaniolan Rhinoceros Iguana,en
+1154,377,Hispaniolan Rock Iguana,en
+1155,378,Plumed basilisk,en
+1156,378,Basiisk Verde,en
+1157,378,Double Crested Basilisk,en
+1158,379,Common basilisk,en
+1159,380,American Chameleon,en
+1160,380,American Green Anole,en
+1161,381,Bahaman Brown Anole,en
+1162,381,Bahaman brown anole [ordinatus],en
+1163,382,Central bearded dragon,en
+1164,382,Inland Bearded Dragon,en
+1165,382,Merkezi Sakallı Ejder,tr
+1166,383,Frill-necked Lizard,en
+1167,383,Frilled Agama,en
+1168,384,thorny devil,en
+1169,384,Mountain Devil,en
+1170,384,Molok,tr
+1171,385,(Amboina) Sailfin Lizard,en
+1172,385,Amboina Sailfin Lizard,en
+1173,386,Common Flying Dragon,en
+1174,386,Draco (hayvan) (Draco volans),tr
+1175,387,Bocourt's Agama,en
+1176,387,Common Agama,en
+1177,387,Bayağı kaya keleri,tr
+1178,387,Kaya Keleri,tr
+1179,388,Dabb Lizard,en
+1180,388,Egyptian Mastigure,en
+1181,389,common chameleon,en
+1182,389,European chameleon,en
+1183,389,Bayağı bukalemun,tr
+1184,389,Akdeniz Bukalemunu,tr
+1185,390,Veiled chameleon,en
+1186,390,Camaleão de cabeça cônica,en
+1187,390,Cone-head Chameleon,en
+1188,390,Peçeli Bukalemun,tr
+1189,391,Panther chameleon,en
+1190,391,Ambilobe panther chameleon,en
+1191,392,Jackson's Chameleon,en
+1192,392,Jackson's Three-horned Chameleon,en
+1193,393,Leaf chameleon,en
+1194,393,Nosy Hara Leaf Chameleon,en
+1195,393,Brookesia micra,tr
+1196,394,Tokay gecko,en
+1197,394,Gecko Tokay,en
+1198,394,Great House Gecko,en
+1199,394,Tokay sakanguru,tr
+1200,395,leopard gecko,en
+1201,395,Common Leopard Gecko,en
+1202,395,Gecko leopardo comum,en
+1203,395,Leopar gekosu,tr
+1204,396,crested gecko,en
+1205,396,Crested Giant Gecko,en
+1206,397,Common Madagascar Day Gecko,en
+1207,397,Madagascar Day Gecko,en
+1208,398,common house gecko,en
+1209,398,Bridled house gecko,en
+1210,398,Chichak,en
+1211,398,Hemidactylus frenatus,tr
+1212,399,Common Wall Gecko,en
+1213,399,Crocodile Gecko,en
+1214,400,Sand lizard,en
+1215,400,Kars Kertenkelesi,tr
+1216,401,Eastern Green Lizard,en
+1217,401,European Green Lizard,en
+1218,401,Yeşilistan,tr
+1219,401,Yeşil Kertenkele,tr
+1220,402,Ocellated lizard,en
+1221,402,Eyed Lizard,en
+1222,402,Jewelled Lizard,en
+1223,402,Timon (hayvan) (Timon lepidus),tr
+1224,403,Common Wall Lizard,en
+1225,403,Duvar Kertenkelesi,tr
+1226,404,Viviparous lizard,en
+1227,404,European Common Lizard,en
+1228,405,Argentine Black and White Tegu,en
+1229,405,Argentine Black-and-white Tegu,en
+1230,406,eastern blue-tongued lizard,en
+1231,406,Common Blue-tongued Skink,en
+1232,406,Common Bluetongue,en
+1233,407,Solomon Islands skink,en
+1234,407,Monkey Skink,en
+1235,407,Monkey-tailed Skink,en
+1236,407,Corucia,tr
+1237,408,Burrowing Sand Skink,en
+1238,408,Common Sandfish,en
+1239,409,Common Slowworm,en
+1240,409,Lución,en
+1241,410,Sheltopusik,en
+1242,410,Eurasian Glass Lizard,en
+1243,410,European Glass Lizard,en
+1244,410,Oluklu kertenkele,tr
+1245,411,Red Worm Lizard,en
+1246,411,Red Wormlizard,en
+1247,411,Ak Karınlı Halkalı Kertenkele,tr
+1248,412,Burmese python,en
+1249,412,Banana Snake,en
+1250,412,Burma Pitonu,tr
+1251,413,Royal python,en
+1252,413,Ball Python,en
+1253,413,Kraliyet Pitonu,tr
+1254,413,Top piton,tr
+1255,414,African (Rock) Python,en
+1256,414,African Rock Python,en
+1257,414,Afrika kaya pitonu,tr
+1258,415,Green Python,en
+1259,415,Green Tree Python,en
+1260,415,Morelia (hayvan) (Morelia viridis),tr
+1261,416,carpet python,en
+1262,416,Morelia (hayvan) (Morelia spilota),tr
+1263,417,green anaconda,en
+1264,417,Anaconda,en
+1265,417,Yeşil anakonda,tr
+1266,418,Yellow anaconda,en
+1267,418,Anakonda (Eunectes notaeus),tr
+1268,419,Argentine Boa Constrictor [occidentalis],en
+1269,419,Atlantic Boa [atlantica],en
+1270,420,emerald tree boa,en
+1271,420,Green Tree Boa,en
+1272,420,Emerald Ağaç Boası,tr
+1273,421,Corn snake,en
+1274,421,Cobra do milho,en
+1275,422,Black Rat Snake,en
+1276,423,Common Kingsnake,en
+1277,423,Eastern Kingsnake,en
+1278,424,milk snake,en
+1279,424,Central Plains Milksnake [gentilis],en
+1280,424,Eastern Milk Snake,en
+1281,425,Black Racer,en
+1282,425,Eastern Black Racer,en
+1283,426,boomslang,en
+1284,426,Dispholidus typus,tr
+1285,427,Green Vine Snake,en
+1286,428,Flying Snake,en
+1287,428,Golden Flying Snake,en
+1288,429,Common Egg Eater,en
+1289,429,Egg-eating Snake,en
+1290,430,Eastern Hog-nosed Snake,en
+1291,430,Eastern Hognose Snake,en
+1292,431,fire salamander,en
+1293,431,Common Fire Salamander,en
+1294,431,European Salamander,en
+1295,431,Lekeli semender,tr
+1296,432,alpine salamander,en
+1297,433,(Great or Northern) Crested Newt,en
+1298,433,Crested Newt,en
+1299,433,Pürtüklü semender,tr
+1300,434,Common Newt,en
+1301,434,Greek Newt,en
+1302,434,Küçük semender,tr
+1303,435,Alpine newt,en
+1304,436,Iberian ribbed newt,en
+1305,436,Gallipato,en
+1306,437,Pyrenean brook salamander,en
+1307,437,Pyrenean Brook Newt,en
+1308,438,Eastern Newt,en
+1309,439,rough-skinned newt,en
+1310,439,Crater Lake Rough-skinned Newt,en
+1311,439,Crater Lake newt,en
+1312,439,Taricha granulosa,tr
+1313,440,Japanese fire belly newt,en
+1314,440,Japanese Fire-bellied Newt,en
+1315,441,axolotl,en
+1316,441,Axolote,en
+1317,441,Aksolotl,tr
+1318,442,Tiger salamander,en
+1319,442,Eastern Tiger Salamander,en
+1320,442,Salamandra,en
+1321,442,Köstebek semenderi (Ambystoma tigrinum),tr
+1322,443,Spotted Salamander,en
+1323,443,Köstebek semenderi (Ambystoma maculatum),tr
+1324,444,Marbled Salamander,en
+1325,444,Köstebek semenderi (Ambystoma opacum),tr
+1326,445,Coastal giant salamander,en
+1327,445,Pacific Giant Salamander,en
+1328,446,Japanese giant salamander,en
+1329,446,Dev Japon semenderi,tr
+1330,447,Chinese giant salamander,en
+1331,448,hellbender,en
+1332,449,olm,en
+1333,449,Blind Cave Salamander,en
+1334,449,Cave salamander,en
+1335,449,Mağara semenderi,tr
+1336,450,Common Mudpuppy,en
+1337,450,Mudpuppy,en
+1338,451,Siren lacertina,en
+1339,452,two-toed amphiuma,en
+1340,453,Eastern Red-backed Salamander,en
+1341,453,Eastern Redback Salamander,en
+1342,454,Common Ensatina,en
+1343,454,Ensatina,en
+1344,455,Arboreal Salamander,en
+1345,456,Northern 2-lined Salamander,en
+1346,456,Northern Two-lined Salamander,en
+1347,457,Spring salamander,en
+1348,458,Dusky Salamander,en
+1349,458,Northern Dusky Salamander,en
+1350,459,Mexican climbing salamander,en
+1351,459,Black-and-Gold Salamander,en
+1352,459,Galliwasp,en
+1353,460,Chinese Salamander,en
+1354,460,Gensan Salamander,en
+1355,461,Common frog,en
+1356,461,Bayağı kurbağa,tr
+1357,461,Su kurbağası,tr
+1358,462,Altai Brown Frog,en
+1359,462,Altai Brown Frog (Altai Mountains Populations),en
+1360,462,Rana arvalis,tr
+1361,463,Agile frog,en
+1362,463,Çevik kurbağa,tr
+1363,464,American Bull Frog,en
+1364,464,American Bullfrog,en
+1365,465,Green Frog,en
+1366,466,American Leopard Frog,en
+1367,466,Northern Leopard Frog,en
+1368,466,Pars kurbağası,tr
+1369,467,Wood Frog,en
+1370,467,Rana sylvatica,tr
+1371,468,marsh frog,en
+1372,468,Eurasian Marsh Frog,en
+1373,468,Lake Frog,en
+1374,468,Ova kurbağası,tr
+1375,469,Pool Frog,en
+1376,470,African Bullfrog,en
+1377,470,Bullfrog,en
+1378,470,Pyxicephalus adspersus,tr
+1379,471,Surinam horned frog,en
+1380,471,Amazonian Horned Frog,en
+1381,471,Surinam boynuzlu kurbağası,tr
+1382,472,Budgett's Frog,en
+1383,473,European Green Toad,en
+1384,473,Green Toad,en
+1385,473,Avrupalı yeşil karakurbağası,tr
+1386,473,Gece Kurbağası,tr
+1387,474,Cranwell's horned frog,en
+1388,474,Chacoan Horned Frog,en
+1389,475,Goliath frog,en
+1390,475,Giant Slippery Frog,en
+1391,475,Giant frog,en
+1392,476,common toad,en
+1393,476,Common European Toad,en
+1394,476,Siğilli kurbağa,tr
+1395,476,Kara kurbağası,tr
+1396,477,natterjack toad,en
+1397,477,Natterjack,en
+1398,478,Cane toad,en
+1399,478,Agua Toad,en
+1400,479,Central American Gulf Coast Toad,en
+1401,479,Gulf Coast toad,en
+1402,480,Common Tree Frog,en
+1403,480,European Tree Frog,en
+1404,480,Hyla arborea,tr
+1405,481,American toad,en
+1406,481,Hudson Bay American Toad,en
+1407,482,western toad,en
+1408,482,Boreal Toad,en
+1409,483,American Green Treefrog,en
+1410,483,Carolina Tree Frog,en
+1411,484,Redbelly Toad,en
+1412,485,Panamanian golden frog,en
+1413,485,Cerro Campana Stubfoot Toad,en
+1414,485,Golden Arrow Poison Frog,en
+1415,486,Australian green tree frog,en
+1416,486,Yeşil ağaç kurbağası,tr
+1417,487,red-eyed tree frog,en
+1418,487,American Red-eyed Tree Frog,en
+1419,487,Gaudy Leaf Frog,en
+1420,487,Kırmızı gözlü ağaç kurbağası,tr
+1421,488,Spring Peeper,en
+1422,488,Northern Spring Peeper,en
+1423,488,Pinkletink,en
+1424,489,Amazon Milk Frog,en
+1425,489,Boatman frog,en
+1426,490,Eastern Gray Treefrog,en
+1427,490,Gray Treefrog,en
+1428,491,Giant leaf frog,en
+1429,491,Bicoloured Tree-frog,en
+1430,491,Blue-and-Yellow Frog,en
+1431,492,Cuban tree frog,en
+1432,492,Cuban Treefrog,en
+1433,492,"Cuban tree frog, Giant Tree-frog",en
+1434,493,Nyctimystes infrafrenatus,en
+1435,494,black-legged dart frog,en
+1436,494,Black Leg Poison Dart Frog,en
+1437,494,Black-legged Poison Dart Frog,en
+1438,495,golden poison frog,en
+1439,495,Golden Poison Dart Frog,en
+1440,496,Phantasmal poison frog,en
+1441,496,Tricolor Poison Frog,en
+1442,497,yellow-banded poison dart frog,en
+1443,497,Bumblebee Poison Dart Frog,en
+1444,497,Yellow-banded Poison Frog,en
+1445,497,Dendrobates leucomelas,tr
+1446,498,strawberry poison-dart frog,en
+1447,498,Flaming Poison Frog,en
+1448,498,Flaming Poison-arrow Frog,en
+1449,499,Mimic poison frog,en
+1450,499,Imitating Poison Frog,en
+1451,500,dyeing dart frog,en
+1452,500,Dyeing Poison Frog,en
+1453,500,Dyeing Poison-arrow Frog,en
+1454,500,Dendrobates tinctorius,tr
+1455,501,green and black poison dart frog,en
+1456,501,Dart Poison Frog,en
+1457,501,Gold Arrow-poison Frog,en
+1458,501,Dendrobates auratus,tr
+1459,502,Baron's Mantella,en
+1460,502,Harlequin Mantella,en
+1461,503,oriental fire-bellied toad,en
+1462,503,Oriental Bell Toad,en
+1463,504,Common Midwife Toad,en
+1464,504,Midwife Toad,en
+1465,504,Ebe kurbağa,tr
+1466,505,golden mantella,en
+1467,505,Ginger Tree Frog,en
+1468,505,Golden Frog,en
+1469,506,European fire-bellied toad,en
+1470,506,Kızılca kurbağa,tr
+1471,506,Kırmızılı Kurbağa,tr
+1472,507,Painted Frog,en
+1473,507,Mediterranean Painted Frog,en
+1474,508,yellow-bellied toad,en
+1475,508,Sapo de barriga amarela,en
+1476,508,Sarılı Kurbağa,tr
+1477,509,Iberian midwife toad,en
+1478,510,African Clawed Frog,en
+1479,510,African Clawed Toad,en
+1480,510,Afrika pençeli kurbağası,tr
+1481,510,Pençeli Afrika Kurbağası,tr
+1482,511,Western clawed frog,en
+1483,511,Forest Clawed Frog,en
+1484,511,Tropical Clawed Frog,en
+1485,511,Pençeli kurbağa (Xenopus tropicalis),tr
+1486,512,Surinam toad,en
+1487,512,Clawed frog,en
+1488,512,Sapo chancleta,en
+1489,512,Surinam Kurbağası,tr
+1490,513,Eastern Spadefoot,en
+1491,513,Eastern Spadefoot Toad,en
+1492,514,New Mexico spadefoot,en
+1493,514,Mexican Spadefoot,en
+1494,515,Long-nosed Horned Frog,en
+1495,515,Malayan Horned Frog,en
+1496,515,Long-nosed Horned Toad,en
+1497,516,Smoky jungle frog,en
+1498,516,Central American Bullfrog,en
+1499,516,Sapo-toro Comun,en
+1500,517,Common Coquí,en
+1501,517,Common Coqui,en
+1502,517,Coqui,en
+1503,518,Marbled reed frog,en
+1504,518,Ahl's African Reed Frog,en
+1505,518,Aposematic Reed Frog,en
+1506,519,Ceylon Caecilian,en
+1507,520,Hochstetter's frog,en
+1508,520,Hochstetter's New Zealand Frog,en
+1509,521,Purple Frog,en
+1510,521,Indian Purple Frog,en
+1511,521,Pignose Frog,en
+1512,522,Senegal running frog,en
+1513,522,Bubbling Kassina,en
+1514,522,Burbling Kassina,en
+1515,523,Rio Cauca Caecilian,en
+1516,524,Blacktip reef shark,en
+1517,524,Black Tip Shark,en
+1518,524,Black-tip Reef Shark,en
+1519,524,Siyah uçlu resif köpek balığı,tr
+1520,524,camgoz,tr
+1521,525,Interrupted ringed caecilia,en
+1522,525,Ringed caecilia,en
+1523,526,blacktip shark,en
+1524,526,Black-tip shark,en
+1525,526,Siyah uçlu köpek balığı,tr
+1526,526,camgoz,tr
+1527,526,camgöz,tr
+1528,527,Central American Caecilian,en
+1529,527,Purple Caecilian,en
+1530,528,oceanic whitetip shark,en
+1531,528,Brown Milbert's sand bar shark,en
+1532,528,Brown shark,en
+1533,528,Okyanus beyaz yüzgeçli köpekbalığı,tr
+1534,529,tiger shark,en
+1535,529,Leopard shark,en
+1536,529,Spotted shark,en
+1537,529,Kaplan köpek balığı,tr
+1538,529,kaplan kopekbaligi,tr
+1539,529,kaplan köpekbalığı,tr
+1540,530,smooth hammerhead,en
+1541,530,Common Hammerhead,en
+1542,530,Common hammerhead shark,en
+1543,530,Cekiç baligi,tr
+1544,531,porbeagle,en
+1545,531,(common) Atlantic mackerel shark,en
+1546,531,American porbeagle,en
+1547,531,Dikburun karkarias,tr
+1548,532,Blue Dog,en
+1549,532,Blue Poninter,en
+1550,532,Pamuk balığı,tr
+1551,532,Canavar balik,tr
+1552,533,Bull shark,en
+1553,533,Cub shark,en
+1554,533,Boğa köpek balığı,tr
+1555,534,great white shark,en
+1556,534,Great White,en
+1557,534,Büyük beyaz köpek balığı,tr
+1558,534,Büyük beyaz,tr
+1559,534,Canavar baligi,tr
+1560,535,common thresher,en
+1561,535,Atlantic Thresher,en
+1562,535,Big-eye Thresher,en
+1563,535,Saban balığı,tr
+1564,536,scalloped hammerhead,en
+1565,536,Bronze hammerhead shark,en
+1566,536,Hammer-head Shark,en
+1567,537,shortfin mako shark,en
+1568,537,Atlantic mako,en
+1569,537,Atlantic mako shark,en
+1570,537,Sivriburun camgöz,tr
+1571,537,Dikburun,tr
+1572,538,sand tiger shark,en
+1573,538,Blue Nurse Shark,en
+1574,538,Blue-nurse Sand Tiger,en
+1575,538,Kaplan kum köpek balığı,tr
+1576,539,basking shark,en
+1577,539,Basking Tresher,en
+1578,539,Büyük camgöz,tr
+1579,539,Büyükcamgöz baligi,tr
+1580,540,whale shark,en
+1581,540,Checkerboard Shark,en
+1582,540,East Indian basking shark,en
+1583,540,Balina köpek balığı,tr
+1584,541,nurse shark,en
+1585,541,Atlantic nurse shark,en
+1586,541,Hemşire köpekbalığı,tr
+1587,542,zebra shark,en
+1588,542,Zebra köpek balığı,tr
+1589,542,zebra kopekbaligi,tr
+1590,543,Brownbanded bamboo shark,en
+1591,543,Brown-banded Bamboo Shark,en
+1592,543,Brown-banded Cat-shark,en
+1593,544,Dogfish,en
+1594,544,Fay dog,en
+1595,544,Kedi baligi,tr
+1596,544,Kedib,tr
+1597,545,dusky smooth-hound,en
+1598,545,Atlantic Smooth Dogfish,en
+1599,545,Dogfish,en
+1600,546,leopard shark,en
+1601,546,Leopard houndshark,en
+1602,546,Pars köpek balığı,tr
+1603,547,spiny dogfish shark,en
+1604,547,Blue dog,en
+1605,547,Cape Shark,en
+1606,547,Mahmuzlu camgöz köpek balığı,tr
+1607,547,Köpek baligi,tr
+1608,547,Mahmuzlu camgöz,tr
+1609,548,Greenland shark,en
+1610,548,Grönland köpek balığı,tr
+1611,548,Groenlandse haai,tr
+1612,549,Cigar Shark,en
+1613,549,Cookie cutter shark,en
+1614,550,Common Saw-shark,en
+1615,550,Common Sawshark,en
+1616,551,Hundshai,en
+1617,551,Penny's dog,en
+1618,551,Camgöz baligi,tr
+1619,551,Pas butor,tr
+1620,552,great hammerhead,en
+1621,552,Great Hammerhead Shark,en
+1622,552,Büyük çekiç başlı köpekbalığı,tr
+1623,553,Angel,en
+1624,553,Angel fiddle fish,en
+1625,553,Keler,tr
+1626,553,Keler Balığının,tr
+1627,554,Lemon Shark,en
+1628,554,Limon köpek balığı,tr
+1629,555,Giant oceanic manta ray,en
+1630,555,Atlantic manta,en
+1631,555,Australian Devilray,en
+1632,555,Deniz şeytanı,tr
+1633,555,manta vatozu,tr
+1634,556,horn shark,en
+1635,556,California Horn Shark,en
+1636,556,California bull-head shark,en
+1637,556,Boynuzlu köpekbalığı,tr
+1638,557,Alfred Manta,en
+1639,557,Australian Devil Ray,en
+1640,558,spotted eagle ray,en
+1641,558,Maylan,en
+1642,559,Common eagle ray,en
+1643,559,"Common eagle ray, Eagle Ray",en
+1644,559,Fulya balığı,tr
+1645,559,Folya,tr
+1646,559,Fulya,tr
+1647,560,pelagic stingray,en
+1648,560,Blue Stingray,en
+1649,560,Ignelivatoz,tr
+1650,560,dikenli vatoz,tr
+1651,561,common stingray,en
+1652,561,"Common stingray, Stingray",en
+1653,561,Dikenli vatoz,tr
+1654,561,Ignelivatoz,tr
+1655,562,bluespotted ribbontail ray,en
+1656,562,Blue-spotted Fantail Ray,en
+1657,562,Blue-spotted Lagoon Ray,en
+1658,563,Rough-tailed,en
+1659,563,Rough-tailed Northern Stingray,en
+1660,563,dikenli vatoz,tr
+1661,563,rina baligi,tr
+1662,564,largetooth sawfish,en
+1663,564,Common sawfish,en
+1664,564,"Common sawfish, Largetooth sawfish",en
+1665,565,ocellate river stingray,en
+1666,565,Black river stingray,en
+1667,565,Motoro Ray,en
+1668,566,smalltooth sawfish,en
+1669,566,Largetooth sawfish,en
+1670,566,Small-tooth common sawfish,en
+1671,566,Destere baligi,tr
+1672,566,ince dişli testere balığı,tr
+1673,567,thornback ray,en
+1674,567,Maiden ray,en
+1675,567,Rocker,en
+1676,567,Raja (hayvan) (Raja clavata),tr
+1677,568,common skate,en
+1678,568,Blue grey skate,en
+1679,568,Blue skate,en
+1680,568,Vatoz,tr
+1681,569,West Indian Ocean coelacanth,en
+1682,569,African Coelacanth,en
+1683,569,Blue Coelacanth,en
+1684,569,Hint Koelakantı,tr
+1685,570,Queensland lungfish,en
+1686,570,Australian lungfish,en
+1687,570,Barramunda,en
+1688,571,West African Lungfish,en
+1689,571,African Lungfish,en
+1690,571,Lungfish,en
+1691,572,Ghost shark,en
+1692,572,King of the herring,en
+1693,572,Chimaera monstrosa,tr
+1694,573,Marbled electric ray,en
+1695,573,Common crampfish,en
+1696,573,Marble Electric Ray,en
+1697,573,carpan,tr
+1698,573,elektrikli vatoz,tr
+1699,574,South American lungfish,en
+1700,574,South American lugnfish,en
+1701,575,Russian sturgeon,en
+1702,575,Danube sturgeon,en
+1703,575,Danube sturgeon (=Osetr),en
+1704,575,Rus mersin balığı,tr
+1705,575,Karaca,tr
+1706,575,Karaca baligi,tr
+1707,576,Beluga,en
+1708,576,European Sturgeon,en
+1709,576,Mersin morinası,tr
+1710,576,Mersin morinasi,tr
+1711,576,Mersinmorinasi,tr
+1712,577,American paddlefish,en
+1713,577,Duckbill,en
+1714,577,Polyodon spathula,tr
+1715,578,European sea sturgeon,en
+1716,578,Atlantic Sturgeon,en
+1717,578,Atlantic sturegon,en
+1718,578,Kolan balığı,tr
+1719,578,Açl mersine,tr
+1720,579,alligator gar,en
+1721,579,Gator Gar,en
+1722,579,Timsah balığı,tr
+1723,579,Timsahbalığı,tr
+1724,580,Beaverfish,en
+1725,580,Blackfish,en
+1726,580,Kel balık,tr
+1727,581,Arapaima,en
+1728,581,Pirarucu,en
+1729,581,Arapayma,tr
+1730,582,longnose gar,en
+1731,582,Billy Gar,en
+1732,582,Champy,en
+1733,583,freshwater butterflyfish,en
+1734,583,African butterflyfish,en
+1735,583,Freshwater Butterfly fish,en
+1736,584,European eel,en
+1737,584,Broad-nosed Eel,en
+1738,584,Common eel,en
+1739,584,Avrupa Yılanbalığı,tr
+1740,585,Peters' elephantnose fish,en
+1741,585,Elephant Fish,en
+1742,585,Elephant Nose,en
+1743,586,Japanese eel,en
+1744,586,Japon yılan balığı,tr
+1745,587,American eel,en
+1746,588,silver arowana,en
+1747,588,Arawana,en
+1748,588,Dragonfish,en
+1749,588,Gümüş aravana,tr
+1750,589,European conger,en
+1751,589,Conger,en
+1752,589,Congers,en
+1753,589,Mığrı,tr
+1754,590,Blackpearl Moray,en
+1755,590,Giant Moray,en
+1756,591,Mediterranean moray,en
+1757,591,Black Moray,en
+1758,591,Double Tooth Soldierfish,en
+1759,591,Müren balığı,tr
+1760,591,Merina,tr
+1761,591,Müren,tr
+1762,592,European pilchard,en
+1763,592,European Sardine,en
+1764,592,Sardalya,tr
+1765,593,American shad,en
+1766,594,Atlantic Herring,en
+1767,594,Baltık ringası,tr
+1768,595,goldfish,en
+1769,595,Gold carp,en
+1770,595,Japon balığı,tr
+1771,595,Japon baligi,tr
+1772,596,European anchovy,en
+1773,596,Anchovy Paste,en
+1774,596,Black Sea Anchovy,en
+1775,596,Hamsi,tr
+1776,597,Crucian carp,en
+1777,597,Crucian,en
+1778,597,Havuz balığı,tr
+1779,597,Havuz baligi,tr
+1780,597,Kirmizi balik,tr
+1781,598,zebra danio,en
+1782,598,Zebra balığı,tr
+1783,599,Buglemouth,en
+1784,599,Calico Carp,en
+1785,599,Sazan,tr
+1786,600,Common Roach,en
+1787,600,European roach,en
+1788,600,Kızılgöz,tr
+1789,600,Kizilgöz baligi,tr
+1790,601,tench,en
+1791,601,Doctor Fish,en
+1792,601,Eurasian Tench,en
+1793,601,Kadife balığı,tr
+1794,601,Kadife baligi,tr
+1795,602,Barbel,en
+1796,602,Common Barbel,en
+1797,602,Bayağı bıyıklı balık,tr
+1798,603,silver carp,en
+1799,603,Asian Leaping Carp,en
+1800,603,Chinese schemer,en
+1801,604,Grass Carp,en
+1802,604,Chinese Grass Carp,en
+1803,604,Ctenopharyngodon idella,tr
+1804,605,common bream,en
+1805,605,Carp bream,en
+1806,605,bream,en
+1807,605,Çapak balığı,tr
+1808,606,electric eel,en
+1809,606,Common Electric Eel,en
+1810,606,Elektrikli yılan balığı,tr
+1811,607,Red-bellied piranha,en
+1812,607,Batman crested loach,en
+1813,607,Red Piranha,en
+1814,607,Kırmızı karınlı pirana,tr
+1815,608,Tambaqui / Cachama,en
+1816,608,Black Pacu,en
+1817,608,Cachama,en
+1818,609,neon tetra,en
+1819,609,Blue Neon Tetra,en
+1820,609,Piaba,en
+1821,609,Neon tetra,tr
+1822,610,Blind Cave Tetra,en
+1823,610,Blind Cave Characin,en
+1824,610,Blind Cave Fish,en
+1825,610,Astyanax mexicanus,tr
+1826,611,African Tigerfish,en
+1827,611,Ndweshi,en
+1828,612,redeye piranha,en
+1829,612,Black Piranha,en
+1830,612,Caribe amarillo,en
+1831,613,channel catfish,en
+1832,613,Channel Cat,en
+1833,613,Ictalurus punctatus,tr
+1834,614,brown bullhead,en
+1835,614,Brown Bullhead Catfish,en
+1836,614,Kedi yayın balığı,tr
+1837,615,African Catfish,en
+1838,615,African Sharptoothed Catfish,en
+1839,616,wels catfish,en
+1840,616,Danube Catfish,en
+1841,616,European Catfish,en
+1842,616,Bayağı yayın balığı,tr
+1843,617,iridescent shark,en
+1844,617,Pangasius Catfish,en
+1845,617,Asya Kedi Balığı,tr
+1846,618,Suckermouth catfish,en
+1847,618,"Suckermouth catfish, Pleco",en
+1848,619,bronze corydoras,en
+1849,619,Green corydoras,en
+1850,620,Atlantic salmon,en
+1851,620,(Atlantic) Salmon,en
+1852,620,Atlantik sombalığı,tr
+1853,620,Alabalik atlantik,tr
+1854,620,Atlantik alabalığı,tr
+1855,621,Brown trout,en
+1856,621,Brownie,en
+1857,621,Kahverengi alabalık,tr
+1858,621,alabalık,tr
+1859,622,African Electric Catfish,en
+1860,622,electric catfish,en
+1861,623,pike,en
+1862,623,Northern pike,en
+1863,623,"Northern pike, Pike",en
+1864,623,Turna baligi,tr
+1865,624,muskellunge,en
+1866,624,turna (Esox masquinongy),tr
+1867,625,rainbow trout,en
+1868,625,Baiser,en
+1869,625,Banana Trout,en
+1870,625,Gökkuşağı alabalığı,tr
+1871,625,Alabalik,tr
+1872,625,Alabalik türü,tr
+1873,626,Chinook salmon,en
+1874,626,Chinook,en
+1875,626,Pasifik sombalığı (Oncorhynchus tshawytscha),tr
+1876,627,chum salmon,en
+1877,627,Calico salmon,en
+1878,627,Chum,en
+1879,627,Pasifik sombalığı (Oncorhynchus keta),tr
+1880,628,coho salmon,en
+1881,628,Pasifik sombalığı (Oncorhynchus kisutch),tr
+1882,629,Arctic char,en
+1883,629,Alpine Charr,en
+1884,629,Alpine char,en
+1885,629,Salvelinus alpinus,tr
+1886,630,Brook trout,en
+1887,630,American Brook Charr,en
+1888,630,American Brook Trout,en
+1889,630,Kaynak alabalygy,tr
+1890,631,grayling,en
+1891,631,European grayling,en
+1892,631,gölge balığı,tr
+1893,632,Arctic Cod,en
+1894,632,Atlantic Cod,en
+1895,632,Atlantik morinası,tr
+1896,633,haddock,en
+1897,633,Pinwiddie,en
+1898,633,Mezgit,tr
+1899,634,pollock,en
+1900,634,American Pollack,en
+1901,635,Blue Ling,en
+1902,635,Cornish Salmon,en
+1903,635,Berlam,tr
+1904,636,Chinese Puffer,en
+1905,636,Japanese Puffer,en
+1906,637,common sole,en
+1907,637,Black Sole,en
+1908,637,Bayağı dil balığı,tr
+1909,637,Dil,tr
+1910,638,Yellow boxfish,en
+1911,638,Black-spotted Boxfish,en
+1912,639,Lagoon triggerfish,en
+1913,639,Black-barred Trigger-fish,en
+1914,639,Blackbar Triggerfish,en
+1915,640,Fahaka pufferfish,en
+1916,640,Coral Butterfly,en
+1917,640,Freshwater Puffer Fish,en
+1918,641,grey triggerfish,en
+1919,641,Common Triggerfish,en
+1920,641,Cucuyo,en
+1921,641,Çotira,tr
+1922,642,long-spine porcupinefish,en
+1923,642,Ajargo,en
+1924,642,Ballonfish,en
+1925,643,Atlantic Halibut,en
+1926,643,Atlantik halibutu,tr
+1927,644,Asian dwarf honey bee,en
+1928,644,Dwarf Honey Bee,en
+1929,644,Cüce Bal Arısı,tr
+1930,645,Buff Tailed Bumblebee,en
+1931,645,Toprak Yabanarısı,tr
+1932,645,Tüylü Arı,tr
+1933,645,bombus arısı,tr
+1934,646,giant oarfish,en
+1935,646,Chinafish,en
+1936,646,Büyük kurdele balığı,tr
+1937,646,Kurdele baligi,tr
+1938,647,ocean sunfish,en
+1939,647,Common Mola,en
+1940,647,Common sunfish,en
+1941,647,Ay balığı,tr
+1942,647,Ay baligi,tr
+1943,648,Africanized honey bee,en
+1944,648,Domestic Honey Bee,en
+1945,648,Bal arısı,tr
+1946,649,Large Red Tailed Bumble Bee,en
+1947,649,Large Red-tailed Bumblebee,en
+1948,650,Asian Honey Bee,en
+1949,650,Asiatic Honey Bee,en
+1950,650,Asya Bal Arısı,tr
+1951,651,Giant Honey Bee,en
+1952,651,Dev Bal Arısı,tr
+1953,652,Common Carder Bee,en
+1954,652,Common Carder Bumblebee,en
+1955,652,Tarla Yabanarısı,tr
+1956,653,Carpenter bee,en
+1957,653,Violet Carpenter Bee,en
+1958,653,Marangoz arı (Xylocopa violacea),tr
+1959,654,Common Eastern Bumble Bee,en
+1960,655,Alfalfa Leaf-cutter Bee,en
+1961,655,Alfalfa Leafcutter Bee,en
+1962,656,Eastern carpenter bee,en
+1963,656,Carpenter Bee,en
+1964,656,Marangoz arı (Xylocopa virginica),tr
+1965,657,Hairy-footed flower bee,en
+1966,657,Hairy Footed Flower Bee,en
+1967,658,Red Mason Bee,en
+1968,658,Kırmızı duvarcı arı,tr
+1969,659,European Hornet,en
+1970,659,Avrupa Eşekarısı,tr
+1971,659,Sarıca,tr
+1972,660,Asian giant hornet,en
+1973,660,Vespa mandarinia,tr
+1974,661,Asian Hornet,en
+1975,661,Asian Predatory Wasp,en
+1976,661,Vespa velutina,tr
+1977,662,European Wasp,en
+1978,662,German Wasp,en
+1979,662,Alman Sarı Ceketli,tr
+1980,663,Oriental Hornet,en
+1981,663,Doğu eşekarısı,tr
+1982,664,Common European Wasp,en
+1983,664,Common European Yellowjacket,en
+1984,665,Median wasp,en
+1985,666,European Paper Wasp,en
+1986,666,Paper Wasp,en
+1987,666,Avrupa kâğıt yaban arısı,tr
+1988,667,Common Paper Wasp,en
+1989,667,Dark Paper Wasp,en
+1990,667,Polistes fuscatus,tr
+1991,668,Sceliphron destillatorium,en
+1992,668,çamur arısı (Sceliphron destillatorium),tr
+1993,669,Cicada Killer,en
+1994,669,Eastern Cicada Killer,en
+1995,670,Pepsis grossa,en
+1996,671,Emerald cocroach wasp,en
+1997,671,Emerald cockroach wasp,en
+1998,672,European Wood Ant,en
+1999,672,Red Wood Ant,en
+2000,673,Black Garden Ant,en
+2001,673,Common Black Ant,en
+2002,674,European Red Wood Ant,en
+2003,675,Atta sexdens,en
+2004,676,Yellow meadow ant,en
+2005,676,Blond Field Ant,en
+2006,677,Asian Weaver Ant,en
+2007,677,Green Tree Ant,en
+2008,678,(Eastern) black carpenter ant,en
+2009,678,Black Carpenter Ant,en
+2010,678,Camponotus pennsylvanicus,tr
+2011,679,Camponotus ligniperdus,en
+2012,679,Camponotus ligniperdus,tr
+2013,680,Leaf-cutter ant,en
+2014,681,Leaf-cutter ant,en
+2015,681,Leaf-cutting ant,en
+2016,682,Argentinian Fire Ant,en
+2017,682,RIFA,en
+2018,682,kırmızı ithal ateş karınca,tr
+2019,683,Pharaoh ant,en
+2020,684,Fire ant,en
+2021,684,Tropical fire ant,en
+2022,684,Solenopsis geminata,tr
+2023,685,Argentine ant,en
+2024,685,Arjantin Karıncası,tr
+2025,686,Giant Red Bull Ant,en
+2026,686,Hoppy Joe Ant,en
+2027,686,Myrmecia gulosa,tr
+2028,687,bullet ant,en
+2029,688,Dorylus nigricans,en
+2030,689,Army ant,en
+2031,689,Burchell's Army Ant,en
+2032,689,Eciton burchellii,tr
+2033,690,Red harvester ant,en
+2034,691,Large Velvet Ant,en
+2035,692,Ruby-tailed wasp,en
+2036,693,Parasitoid wasp,en
+2037,694,Cabbage White Parasitoid Wasp,en
+2038,694,Parasitoid wasp,en
+2039,695,Parasitoid wasp,en
+2040,696,Greenhouse Whitefly Parasitoid Wasp,en
+2041,696,Parasitoid wasp,en
+2042,697,Ichneumon extensorius,en
+2043,698,"Giant ichneumon, Sabre wasp",en
+2044,698,Sabre Wasp,en
+2045,698,Rhyssa persuasoria,tr
+2046,699,Milkweed,en
+2047,699,Milkweed Butterfly,en
+2048,699,Kral kelebeği,tr
+2049,700,Scarce Swallowtail,en
+2050,700,pear-tree swallowtail,en
+2051,700,Erik kırlangıçkuyruğu,tr
+2052,701,African Monarch,en
+2053,701,African Plain Tiger,en
+2054,701,Sultan kelebeği,tr
+2055,701,Sultan,tr
+2056,702,Raja Brooke's Birdwing,en
+2057,702,Rajah Brooke's Birdwing,en
+2058,703,Cabbage Butterfly,en
+2059,703,Cabbage White,en
+2060,703,Küçük Beyaz Melek,tr
+2061,704,Apollo,en
+2062,704,Apollo Butterfly,en
+2063,704,Apollo kelebeği,tr
+2064,705,Orange Tip,en
+2065,705,Orange Tip Butterfly,en
+2066,705,Turuncu Süslü,tr
+2067,706,Queen Alexandra's Birdwing,en
+2068,706,Queen Alexandra’s birdwing,en
+2069,707,Cabbage White,en
+2070,707,Cabbage butterfly,en
+2071,707,Lahana kelebeği,tr
+2072,707,Büyük Beyaz Melek,tr
+2073,708,Eastern Tiger Swallowtail,en
+2074,708,Tiger Swallowtail,en
+2075,709,Checkered Swallowtail,en
+2076,709,Chequered Swallowtail,en
+2077,709,Nusaybin Güzeli,tr
+2078,710,Clouded Yellow,en
+2079,710,Clouded Yellow Butterfly,en
+2080,710,Sarı azamet,tr
+2081,711,European Peacock Butterfly,en
+2082,711,Peacock,en
+2083,711,Tavuskelebeği,tr
+2084,712,Cosmopolitan,en
+2085,712,Cosmopolitan Butterfly,en
+2086,712,Diken Kelebeği,tr
+2087,713,Camberwell Beauty,en
+2088,713,Mourning Cloak,en
+2089,713,Yas pelerini kelebeği,tr
+2090,713,Sarı Bandlı Kadife,tr
+2091,714,Brimstone,en
+2092,714,Brimstone Butterfly,en
+2093,714,Orakkanat,tr
+2094,715,Small Tortoiseshell,en
+2095,715,Small Tortoiseshell Butterfly,en
+2096,715,Aglais,tr
+2097,715,Nymphalis urticae,tr
+2098,716,Red Admiral,en
+2099,716,Vanessa atalanta,tr
+2100,717,Comma,en
+2101,717,Comma Butterfly,en
+2102,717,Yırtık Pırtık,tr
+2103,718,Silver-washed Fritillary,en
+2104,718,Cengaver,tr
+2105,719,Two-tailed Pasha,en
+2106,719,Two Tailed Pasha,en
+2107,719,Çift Kuyruklu Paşa,tr
+2108,720,Morpho peleides,en
+2109,721,Caligo memnon,en
+2110,722,Heliconius melpomene xenoclea,en
+2111,722,Postman Butterfly,en
+2112,722,Postacı kelebeği,tr
+2113,723,Common Patch Longwing,en
+2114,723,Crimson Patched Longwing,en
+2115,724,American Copper,en
+2116,724,Small Copper,en
+2117,724,Benekli bakır kelebeği,tr
+2118,725,Common Blue,en
+2119,725,Common Blue Butterfly,en
+2120,725,Çokgözlü mavi,tr
+2121,726,Holly Blue,en
+2122,726,Holly Blue Butterfly,en
+2123,726,Kutsal Mavi,tr
+2124,727,Luna Moth,en
+2125,727,North American Luna Moth,en
+2126,728,Domestic Silkmorth,en
+2127,728,Domestic silk moth,en
+2128,728,İpek böceği,tr
+2129,729,Blue Morpho Butterfly,en
+2130,729,Menelaus Blue Morpho,en
+2131,730,Giant Emperor Moth,en
+2132,730,Giant Peacock Moth,en
+2133,730,Büyük Kaan,tr
+2134,730,Büyük Tavus Kelebeği,tr
+2135,731,Emperor,en
+2136,731,Emperor Moth,en
+2137,731,Küçük Kaan,tr
+2138,732,Atlas Moth,en
+2139,732,Attacus atlas,tr
+2140,733,Polyphemus Moth,en
+2141,733,Polyphemus Silkmoth,en
+2142,734,African death head's hawkmoth,en
+2143,734,African death's head hawkmoth,en
+2144,735,Privet Hawk-Moth,en
+2145,736,Carolina Sphinx,en
+2146,737,Humming-Bird Hawk-Moth,en
+2147,737,Macroglossum stellatarum,tr
+2148,738,Five-Spotted Hawk-Moth,en
+2149,738,Five-spotted Hawk Moth,en
+2150,739,Hawk moths,en
+2151,739,Leafy Spurge Hawk Moth,en
+2152,739,Sütleğen Güvesi,tr
+2153,740,Garden Tiger,en
+2154,740,Garden Tiger Moth,en
+2155,741,"Asian Gypsy Moth, Gypsy Moth",en
+2156,741,Lymantria dispar,tr
+2157,742,Elephant Hawk,en
+2158,742,Elephant Hawk-Moth,en
+2159,743,Pine Processionary,en
+2160,743,Pine Processionary-moth,en
+2161,743,Çam keseböceği,tr
+2162,743,Çam Kese Güvesi,tr
+2163,744,Apple Codling Moth,en
+2164,744,Codlin Moth,en
+2165,744,Elma İçkurdu,tr
+2166,745,Greater wax moth,en
+2167,745,Wax Moth,en
+2168,745,Bal Mumu Güvesi,tr
+2169,746,Flour Moth,en
+2170,746,Grain Moth,en
+2171,746,Kuru meyve güvesi,tr
+2172,747,African Bollworm Moth,en
+2173,747,American Boll-worm,en
+2174,747,Yeşil kurt,tr
+2175,747,Pamuk Kurdu,tr
+2176,747,Yeşilkurt,tr
+2177,748,Dark Sword-grass,en
+2178,748,Black Cutworm,en
+2179,748,Bozkurt,tr
+2180,749,Common Clothes Moth,en
+2181,749,Common Clothes-moth,en
+2182,750,Harlequin Ladybird,en
+2183,750,Harlequin Ladybird Beetle,en
+2184,750,Harmonia (hayvan) (Harmonia axyridis),tr

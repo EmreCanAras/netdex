@@ -1,0 +1,51 @@
+interval_id,interval_name,temporal_extent
+1,Holocene (Present / Modern Era),"0.0117 - 0.0 Ma (11,700 years ago to Present)"
+2,Late Pleistocene,0.129 - 0.0117 Ma
+3,Maastrichtian (Late Cretaceous),72.2 - 66.0 Ma
+4,Campanian,83.6 - 72.2 Ma
+5,Late Maastrichtian,72.2 - 66 Ma
+6,Messinian,7.246 - 2.58 Ma
+7,Irvingtonian,1.4 - 0.21 Ma
+8,Gelasian,2.58 - 0.774 Ma
+9,Maastrichtian,72.2 - 66 Ma
+10,Coniacian,89.8 - 83.6 Ma
+11,Late Campanian,83.6 - 72.2 Ma
+12,Kimmeridgian,154.8 - 149.2 Ma
+13,Late Kimmeridgian,152.21 - 145.06 Ma
+14,Aptian,119.57 - 110.1 Ma
+15,Early Cenomanian,100.5 - 93.9 Ma
+16,Albian,113.2 - 110.1 Ma
+17,Early Albian,113.2 - 110.1 Ma
+18,Late Aptian,119.57 - 110.1 Ma
+19,Tithonian,149.2 - 145.06 Ma
+20,Early Tithonian,149.2 - 145.06 Ma
+21,Santonian,85.7 - 83.6 Ma
+22,Late Santonian,85.7 - 83.6 Ma
+23,Early Maastrichtian,72.2 - 66 Ma
+24,Hettangian,201.4 - 192.9 Ma
+25,Late Sinemurian,199.5 - 192.9 Ma
+26,Rhaetian,205.7 - 199.5 Ma
+27,Frasnian,382.31 - 358.86 Ma
+28,Late Devonian,382.31 - 358.86 Ma
+29,Early Frasnian,382.31 - 379 Ma
+30,Kungurian,283.3 - 274.4 Ma
+31,Permian,298.9 - 251.902 Ma
+32,Norian,227.3 - 205.7 Ma
+33,Barremian,125.77 - 119.57 Ma
+34,Middle Campanian,83.6 - 72.2 Ma
+35,Valanginian,137.05 - 100.5 Ma
+36,Sinemurian,199.5 - 184.2 Ma
+37,Early Barremian,125.77 - 121.4 Ma
+38,Asselian,298.9 - 290.1 Ma
+39,Sakmarian,293.52 - 290.1 Ma
+40,Danian,66 - 61.66 Ma
+41,Late Miocene,11.63 - 5.333 Ma
+42,Middle Albian,110.1 - 93.9 Ma
+43,Lancian,72.2 - 66 Ma
+44,Zanclean,5.333 - 1.8 Ma
+45,Aquitanian,23.04 - 2.58 Ma
+46,Piacenzian,3.6 - 2.58 Ma
+47,Calabrian,1.8 - 0.129 Ma
+48,Chibanian,0.774 - 0.129 Ma
+49,Holocene,0.0117 - 0 Ma
+50,Langhian,15.98 - 13.82 Ma

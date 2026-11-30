@@ -1,0 +1,128 @@
+region_id,region_name
+1,North America
+2,Western & Central Europe
+3,"Age.? Sinemurian-Pliensbachian. Occurrence. Kayenta Formation, Arizona, USA."
+4,Sub-Saharan Africa (Savanna & Rift Valley)
+5,Palearctic & Indomalayan Asia
+6,Neotropical Realm (South & Central America)
+7,Cosmopolitan / Global Distribution
+8,Galápagos Islands
+9,Saint Pierre and Miquelon
+10,Caribbean
+11,Australasian Realm (Australia & Oceania)
+12,"Colombia, Nariño, Córdoba, La Cumbre, Área de Cerro Negro San Francisco"
+13,Reunion
+14,"Tomogrande, 4.847899|-70.218126"
+15,Guadeloupe
+16,Martinique
+17,Indo-Pacific Ocean Basin
+18,Atlantic Ocean Basin
+19,Antarctica & Southern Ocean
+20,"Cuenca: Macrocuenca Orinoco; Cuerpo de agua: Selvas pluviales de tierras bajas, lagunas, ríos y barrizales."
+21,Palearctic & Holarctic Realm
+22,Oriental Region
+23,Worldwide
+24,Cuenca: Macrocuencas Magdalena - Cauca; Cuerpo de agua: Complejo de humedales del alto río Cauca
+25,"Caribe, Magdalena, Orinoco"
+26,"Caribe, Orinoco"
+27,"Caribe, Magdalena, Pacífico"
+28,Cuenca: Macrocuencas Magdalena - Cauca; Cuerpo de agua: Río Cauca
+29,"E Spain (also introduced to the Balearics: Mallorca, Menorca),"
+30,"S Sudan (Jumhūriyyat), Republic of South Sudan (RSS), Ethiopia, Somalia, Kenya, Uganda, Tanzania,"
+31,Ecuador (Galapagos: Charles [Floreana]
+32,"Kenya, Tanzania, Zambia (Chansa & Wagner 2006), Malawi"
+33,Madagascar (Antandroy Territory in the south between the Mandrare and Menarandra waterways). Endemic.
+34,"Papua New Guinea (Fly, Strickland, Morehead, Lorentz, Stekwa rivers, Lake Jamur),"
+35,"Cuba (Zapata Swamp in the northwest, and possibly Lanier Swamp on Isla de Juventud)"
+36,"Cambodia, Indonesia (including Borneo and possibly Java), Laos, Malaysia, Thailand, Vietnam, Brunei, Myanmar (= Burma)."
+37,"Benin, Burkina Faso, Cameroon, S Senegal, Gambia, Ghana, Guinea (Conakry), Guinea-Bissau, Ivory Coast, Liberia, S Mali, Nigeria, Sierra Leone, Togo, Republic of South Sudan (RSS),"
+38,"Angola, Benin, Burkina Faso, Cameroon,"
+39,"N Argentina (Formosa), S Brazil, S Bolivia, Paraguay"
+40,"Indonesia (Sumatra, Borneo, Kalimantan, Java, Sulawesi),"
+41,"Komodo, Padar, Rintja, Flores, Lesser Sunda region of Indonesia"
+42,"Mexico (Sinaloa, Nayarit, Jalisco, Colima, Michoacan, Guerrero, Morelos, W Puebla, Oaxaca, Chiapas, Durango, Zacatecas)"
+43,Cuenca: Macrocuencas Magdalena - Cauca; Cuerpo de agua: Humedal del alto río Cauca
+44,Galapagos (Ecuador)
+45,"Galapagos (James = Santiago, Indefatigable = Santa Cruz, Albermarle = Isabella, Narborough = Fernandina, South Seymour) (belongs politically to Ecuador)"
+46,"Hispaniola (Dominican Republic, Haiti), Isla Beata, Ile de la Petite Gonave, Ile de la Tortue, Ile Grande Cayemite, Ile de la Petite Cayemite, Isla Saona, Isla Cabritos, Navassa, I"
+47,"Mexico (S Tamaulipas, Veracruz, Tabasco, Chiapas, Yucatan, Quintana Roo, Campeche, Jalisco, Sonora, Nayarit), Belize, Guatemala, Honduras, Costa Rica (introduced), Cuba, Jamaica, G"
+48,"Indonesia (Halmahera etc.), Papua New Guinea"
+49,"Indonesia (Borneo, Sumatra, Bali, Java, Timor), West Malaysia (incl. Pulau Tioman ?),"
+50,N Madagascar (Antsiranana)
+51,EC New Caledonia
+52,Worldwide in tropical and subtropical regions.
+53,"Zona urbana. Barrio Villa Hermosa, Armenia | Zona urbana. Universidad de Córdoba. Montería | Zona urba. Cerca al Parque la Herradura. Yopal | Barrancabermeja | Villavicencio, Meta"
+54,"Austria (Kärnten, Steiermark, Burgenland, Nieder-Österreich, Ober-Österreich), Poland, S Switzerland, E Germany (Danube river, Brandenburg etc.), Czech Republic (formerly Czechoslo"
+55,"Spain, Portugal, Gibraltar, Andorra, S France, NW Italy"
+56,Papua New Guinea: Solomon Islands
+57,Anatolia & Mediterranean Basin
+58,"New Guinea,"
+59,"Bolivia, Paraguay, Uruguay, W Brazil (Mato Grosso, Mato Grosso do Sul, Rio Grande do Sul, Paraná [HR 27: 216], São Paulo), NE Argentina (Chaco, Corrientes, Entre Rios, Formosa, Mis"
+60,"Sri Lanka, Bhutan"
+61,"SE Canada (Ontario),"
+62,Brussels-Capital Region
+63,Germany
+64,Austria
+65,PacÌfico; Caribe
+66,Leticia
+67,PacÌfico
+68,"Chocó: Istmina, Sipí, San José del Palmar; Valle del Cauca: Buenaventura; Cauca: López de Micay; Risaralda: Pueblo Rico"
+69,Cauca: Timbiquí
+70,Sweden
+71,Andorra
+72,Donana Biosphere Reserve (Spain)
+73,Cabildo Indígena T.I.WA. Leticia
+74,Widespread
+75,"Loboguerrero, municipio de Dagua, Valle del Cauca"
+76,Golden Gate Highlands National Park
+77,Red Sea
+78,"Monte Navegador, Dorsal Yurupari, Colombia"
+79,Madagascar
+80,Portuguese Exclusive Economic Zone (Azores)
+81,Baltic Sea
+82,Black Sea
+83,Afrotropical
+84,Kenya
+85,Orinoco
+86,Palaearctic
+87,Oriental (Indomalaya)
+88,Corvo
+89,Faial
+90,conterminous 48 United States
+91,Flores
+92,Romania
+93,Vermont
+94,"Leticia, Matamata | Villavicencio"
+95,"Corregimiento de Jigualito, municipio de Condoto, Chocó"
+96,Bosque Andino
+97,"Armenia, Universidad del QuindÌo, sendero Cedro Rosado | Leticia, Matamata | Manizales | Villavicencio"
+98,PNN Amacayacu
+99,Montenegro
+100,Serbia
+101,Pico
+102,Villavicencio
+103,Tona
+104,"Distrito Regional de Manejo Integrado (DRMI) Laguna de Sonso, municipio de Guadalajara de Buga, Valle del Cauca, Colombia"
+105,Altay
+106,Beijing
+107,São Miguel
+108,Graciosa
+109,BORBR
+110,"JAW,SUL,SUM"
+111,NWGPN
+112,Cyprus
+113,SAINT BARTHELEMY
+114,Bucaramanga | El Playón | Floridablanca | Los Santos
+115,Rionegro
+116,"Villavicencio, Vereda Barcelona, Universidad de los Llanos, Km 12 vÌa que conduce a Puerto LÛpez-Meta | Yopal"
+117,"Cuenca río Coello: En la cuenca del río Coello se ha encontrado en las localidades Potrerillo (433 msnm), Martínez (905 msnm) y Planadas (1641 msnm)., Cuenca río Amoyá: Vereda San"
+118,"Casa de las Mariposas, Laboratorio de Agricultura Urbana"
+119,"Leticia, EstaciÛn Biologica el Zafire, Campamento | Yopal | Villavicencio, Rio negro"
+120,Parque Nacional Natural Serranía de Chiribiquete (PNNSCh)
+121,Luxembourg province
+122,Oost-Vlaanderen province
+123,Antwerpen province
+124,Brabant Wallon province
+125,Liège province
+126,Terceira
+127,São Jorge
