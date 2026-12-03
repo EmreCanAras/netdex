@@ -6,6 +6,12 @@
 target/
 build/
 .env
+.env.*
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
 
 # Python
 __pycache__/

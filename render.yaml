@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: netdex-wiki
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PORT
+        value: "7860"
+      - key: DATABASE_URL
+        sync: false

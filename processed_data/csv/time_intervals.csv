@@ -1,5 +1,5 @@
 interval_id,interval_name,temporal_extent
-1,Holocene (Present / Modern Era),"0.0117 - 0.0 Ma (11,700 years ago to Present)"
+1,Holocene (Modern / Anthropocene Era),"0.0117 - 0.0 Ma (11,700 years ago to Present)"
 2,Late Pleistocene,0.129 - 0.0117 Ma
 3,Maastrichtian (Late Cretaceous),72.2 - 66.0 Ma
 4,Campanian,83.6 - 72.2 Ma
@@ -36,16 +36,9 @@ interval_id,interval_name,temporal_extent
 35,Valanginian,137.05 - 100.5 Ma
 36,Sinemurian,199.5 - 184.2 Ma
 37,Early Barremian,125.77 - 121.4 Ma
-38,Asselian,298.9 - 290.1 Ma
-39,Sakmarian,293.52 - 290.1 Ma
-40,Danian,66 - 61.66 Ma
-41,Late Miocene,11.63 - 5.333 Ma
-42,Middle Albian,110.1 - 93.9 Ma
-43,Lancian,72.2 - 66 Ma
-44,Zanclean,5.333 - 1.8 Ma
-45,Aquitanian,23.04 - 2.58 Ma
-46,Piacenzian,3.6 - 2.58 Ma
-47,Calabrian,1.8 - 0.129 Ma
-48,Chibanian,0.774 - 0.129 Ma
-49,Holocene,0.0117 - 0 Ma
-50,Langhian,15.98 - 13.82 Ma
+38,Middle Albian,110.1 - 93.9 Ma
+39,Zanclean,4.7 - 1.4 Ma
+40,Aquitanian,23.04 - 5.333 Ma
+41,Blancan,4.7 - 1.4 Ma
+42,Danian,66 - 61.66 Ma
+43,Late Miocene,11.63 - 5.333 Ma

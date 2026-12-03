@@ -377,12 +377,17 @@ CREATE INDEX idx_animal_species_life_status         ON animal_species(life_statu
 
 CREATE INDEX idx_species_common_names_species_id    ON species_common_names(species_id);
 CREATE INDEX idx_species_common_names_common_name   ON species_common_names(common_name);
+CREATE UNIQUE INDEX uq_species_common_names_ci
+    ON species_common_names(species_id, LOWER(common_name), LOWER(language));
 
 CREATE INDEX idx_ecol_interactions_source_species   ON ecological_interactions(source_species_id);
 CREATE INDEX idx_ecol_interactions_target_species   ON ecological_interactions(target_species_id);
 CREATE INDEX idx_ecol_interactions_ecosystem_id     ON ecological_interactions(ecosystem_id);
 CREATE INDEX idx_ecol_interactions_interval_id      ON ecological_interactions(interval_id);
 CREATE INDEX idx_ecol_interactions_rel_type         ON ecological_interactions(relationship_type);
+CREATE UNIQUE INDEX uq_ecological_interactions_edge
+    ON ecological_interactions(source_species_id, target_species_id, relationship_type, ecosystem_id, interval_id)
+    NULLS NOT DISTINCT;
 
 CREATE INDEX idx_species_occurrences_species_id     ON species_occurrences(species_id);
 CREATE INDEX idx_species_occurrences_ecosystem_id   ON species_occurrences(ecosystem_id);

@@ -1,0 +1,387 @@
+import React, { useEffect, useRef, useState } from 'react';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
+import {
+  Compass,
+  GitBranch,
+  Globe,
+  Home,
+  ListTree,
+  Menu,
+  Network,
+  PlusCircle,
+  Search,
+  Shuffle,
+} from 'lucide-react';
+import { wikiApi } from '../api/client';
+import type { SearchResultItem } from '../types/wiki';
+import { entityWikiPath, getLifeStatusMeta } from '../utils/taxonomyAndTime';
+
+export interface TocItem {
+  id: string;
+  label: string;
+  indent?: boolean;
+}
+
+export const WikiLayout: React.FC<{
+  toc?: TocItem[];
+  articleTitle?: string;
+  children: React.ReactNode;
+}> = ({ toc, articleTitle, children }) => {
+  const [sidebarOpen, setSidebarOpen] = useState(true);
+  const [query, setQuery] = useState('');
+  const [results, setResults] = useState<SearchResultItem[]>([]);
+  const [dropdownOpen, setDropdownOpen] = useState(false);
+  const [activeIndex, setActiveIndex] = useState(-1);
+
+  const searchInputRef = useRef<HTMLInputElement>(null);
+  const containerRef = useRef<HTMLDivElement>(null);
+  const navigate = useNavigate();
+  const location = useLocation();
+
+  // Keyboard shortcut '/' to focus Wikipedia search bar
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (
+        e.key === '/' &&
+        document.activeElement?.tagName !== 'INPUT' &&
+        document.activeElement?.tagName !== 'TEXTAREA' &&
+        document.activeElement?.tagName !== 'SELECT'
+      ) {
+        e.preventDefault();
+        searchInputRef.current?.focus();
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
+
+  // Close autocomplete on outside click
+  useEffect(() => {
+    const onClick = (e: MouseEvent) => {
+      if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
+        setDropdownOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', onClick);
+    return () => document.removeEventListener('mousedown', onClick);
+  }, []);
+
+  // Debounced instant search
+  useEffect(() => {
+    const trimmed = query.trim();
+    if (trimmed.length < 2) {
+      setResults([]);
+      return;
+    }
+    const timer = window.setTimeout(async () => {
+      try {
+        const res = await wikiApi.search(trimmed, undefined, 12);
+        setResults(res);
+        setDropdownOpen(true);
+        setActiveIndex(-1);
+      } catch {
+        setResults([]);
+      }
+    }, 160);
+    return () => window.clearTimeout(timer);
+  }, [query]);
+
+  const handleSelectResult = (item: SearchResultItem) => {
+    setDropdownOpen(false);
+    setQuery('');
+    navigate(entityWikiPath(item.entityType, item.id));
+  };
+
+  const handleSearchSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (activeIndex >= 0 && results[activeIndex]) {
+      handleSelectResult(results[activeIndex]);
+    } else if (results.length > 0) {
+      handleSelectResult(results[0]);
+    } else if (query.trim()) {
+      setDropdownOpen(false);
+      navigate(`/wiki/species?q=${encodeURIComponent(query.trim())}`);
+    }
+  };
+
+  const handleRandomSpecies = async () => {
+    try {
+      const { speciesId } = await wikiApi.getRandomSpeciesId();
+      navigate(`/wiki/species/${speciesId}`);
+    } catch {
+      navigate('/wiki/species/1');
+    }
+  };
+
+  return (
+    <div>
+      {/* Top Sticky Vector 2022 Header */}
+      <header className="wiki-header">
+        <button
+          type="button"
+          className="wiki-btn wiki-btn-sm"
+          onClick={() => setSidebarOpen((v) => !v)}
+          title="Toggle navigation sidebar"
+          aria-label="Toggle navigation sidebar"
+        >
+          <Menu size={17} />
+        </button>
+
+        <Link to="/" className="wiki-brand">
+          <div className="wiki-globe">
+            <Globe size={20} />
+          </div>
+          <div className="wiki-wordmark">
+            <span className="wiki-wordmark-title">Netdex</span>
+            <span className="wiki-wordmark-sub">The Ecological Encyclopedia</span>
+          </div>
+        </Link>
+
+        {/* Global Instant Search */}
+        <div className="wiki-search-container" ref={containerRef}>
+          <form className="wiki-search-box" onSubmit={handleSearchSubmit}>
+            <Search size={16} className="wiki-search-icon" />
+            <input
+              ref={searchInputRef}
+              type="text"
+              className="wiki-search-input"
+              placeholder="Search Netdex (species, vernacular names, clades, biomes, epochs)…"
+              value={query}
+              onFocus={() => results.length > 0 && setDropdownOpen(true)}
+              onChange={(e) => setQuery(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === 'ArrowDown') {
+                  e.preventDefault();
+                  setActiveIndex((i) => Math.min(i + 1, results.length - 1));
+                } else if (e.key === 'ArrowUp') {
+                  e.preventDefault();
+                  setActiveIndex((i) => Math.max(i - 1, -1));
+                } else if (e.key === 'Escape') {
+                  setDropdownOpen(false);
+                }
+              }}
+            />
+            <span className="wiki-search-shortcut" title="Press / to search">
+              /
+            </span>
+            <button type="submit" className="wiki-search-btn">
+              Search
+            </button>
+          </form>
+
+          {dropdownOpen && results.length > 0 && (
+            <div className="wiki-search-dropdown">
+              {results.map((item, idx) => {
+                const isSpecies = item.entityType === 'species';
+                const statusMeta = isSpecies ? getLifeStatusMeta(item.badge) : null;
+                return (
+                  <div
+                    key={`${item.entityType}-${item.id}`}
+                    className={`wiki-search-item ${idx === activeIndex ? 'active' : ''}`}
+                    onMouseDown={(e) => {
+                      e.preventDefault();
+                      handleSelectResult(item);
+                    }}
+                  >
+                    <div style={{ minWidth: 0 }}>
+                      <div style={{ fontWeight: 700, fontSize: '0.9rem' }}>
+                        <span style={{ fontStyle: isSpecies ? 'italic' : 'normal' }}>{item.title}</span>
+                        {item.subtitle && item.subtitle !== item.title && (
+                          <span style={{ fontWeight: 400, color: '#54595d', marginLeft: 6 }}>
+                            — {item.subtitle}
+                          </span>
+                        )}
+                      </div>
+                      {item.snippet && (
+                        <div
+                          style={{
+                            fontSize: '0.76rem',
+                            color: '#54595d',
+                            whiteSpace: 'nowrap',
+                            overflow: 'hidden',
+                            textOverflow: 'ellipsis',
+                            maxWidth: 380,
+                          }}
+                        >
+                          {item.snippet}
+                        </div>
+                      )}
+                    </div>
+                    <span
+                      className="status-badge"
+                      style={
+                        statusMeta
+                          ? { background: statusMeta.bg, color: statusMeta.fg }
+                          : { background: '#eaecf0', color: '#3a3f45' }
+                      }
+                    >
+                      {statusMeta ? statusMeta.code : item.entityType.toUpperCase()}
+                    </span>
+                  </div>
+                );
+              })}
+              <div
+                style={{
+                  padding: '7px 12px',
+                  fontSize: '0.78rem',
+                  background: '#f8f9fa',
+                  color: '#3366cc',
+                  cursor: 'pointer',
+                }}
+                onMouseDown={(e) => {
+                  e.preventDefault();
+                  setDropdownOpen(false);
+                  navigate(`/wiki/species?q=${encodeURIComponent(query.trim())}`);
+                }}
+              >
+                Search full species catalog for “{query.trim()}” →
+              </div>
+            </div>
+          )}
+        </div>
+
+        {/* Right Quick Tools */}
+        <div className="wiki-header-actions">
+          <button type="button" className="wiki-btn" onClick={handleRandomSpecies} title="Open a random species article">
+            <Shuffle size={15} />
+            <span>Random species</span>
+          </button>
+          <Link to="/wiki/new" className="wiki-btn wiki-btn-primary">
+            <PlusCircle size={15} />
+            <span>New article</span>
+          </Link>
+        </div>
+      </header>
+
+      {/* Main Two-Column Encyclopedia Shell */}
+      <div className={`wiki-shell ${sidebarOpen ? '' : 'sidebar-collapsed'}`}>
+        {sidebarOpen && (
+          <nav className="wiki-sidebar" aria-label="Encyclopedia navigation">
+            <div className="wiki-sidebar-section">
+              <div className="wiki-sidebar-heading">Navigation</div>
+              <ul className="wiki-nav-list">
+                <li>
+                  <Link
+                    to="/"
+                    className={`wiki-nav-link ${location.pathname === '/' ? 'active' : ''}`}
+                  >
+                    <Home size={15} /> Main page
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/wiki/species"
+                    className={`wiki-nav-link ${location.pathname === '/wiki/species' ? 'active' : ''}`}
+                  >
+                    <ListTree size={15} /> All species A–Z
+                  </Link>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    onClick={handleRandomSpecies}
+                    className="wiki-nav-link"
+                    style={{ width: '100%', background: 'none', border: 'none', cursor: 'pointer', textAlign: 'left' }}
+                  >
+                    <Shuffle size={15} /> Random article
+                  </button>
+                </li>
+                <li>
+                  <Link
+                    to="/wiki/new"
+                    className={`wiki-nav-link ${location.pathname === '/wiki/new' ? 'active' : ''}`}
+                  >
+                    <PlusCircle size={15} /> Contribute species
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            <div className="wiki-sidebar-section">
+              <div className="wiki-sidebar-heading">Interactive Labs</div>
+              <ul className="wiki-nav-list">
+                <li>
+                  <Link
+                    to="/explore/network"
+                    className={`wiki-nav-link ${location.pathname === '/explore/network' ? 'active' : ''}`}
+                  >
+                    <Network size={15} /> Food web studio
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/explore/habitats"
+                    className={`wiki-nav-link ${location.pathname === '/explore/habitats' ? 'active' : ''}`}
+                  >
+                    <Compass size={15} /> Habitat &amp; biome atlas
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    to="/explore/taxonomy"
+                    className={`wiki-nav-link ${location.pathname === '/explore/taxonomy' ? 'active' : ''}`}
+                  >
+                    <GitBranch size={15} /> Tree of life
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            {toc && toc.length > 0 && (
+              <div className="wiki-sidebar-section">
+                <div className="wiki-sidebar-heading">Contents</div>
+                <ul className="wiki-nav-list">
+                  {articleTitle && (
+                    <li>
+                      <a
+                        href="#top"
+                        className="wiki-nav-link"
+                        style={{ fontWeight: 600, color: '#202122' }}
+                      >
+                        (Top)
+                      </a>
+                    </li>
+                  )}
+                  {toc.map((item) => (
+                    <li key={item.id}>
+                      <a
+                        href={`#${item.id}`}
+                        className="wiki-nav-link"
+                        style={item.indent ? { paddingLeft: 18, fontSize: '0.82rem' } : undefined}
+                      >
+                        {item.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </nav>
+        )}
+
+        <main id="top" className="wiki-paper">
+          {children}
+          <footer
+            style={{
+              marginTop: 42,
+              paddingTop: 14,
+              borderTop: '1px solid #eaecf0',
+              fontSize: '0.78rem',
+              color: '#54595d',
+              display: 'flex',
+              justifyContent: 'space-between',
+              flexWrap: 'wrap',
+              gap: 8,
+            }}
+          >
+            <div>
+              <strong>Netdex</strong> — Kingdom Animalia 3NF Relational Encyclopedia (PostgreSQL 16 + Spring Boot JDBC).
+              Data reconciled from Catalogue of Life XR, GBIF, Wikidata, IUCN GET v2.1, PBDB, GloBI &amp; Mangal.
+            </div>
+            <div>Hover any internal blue link for a live Wikipedia Page Preview.</div>
+          </footer>
+        </main>
+      </div>
+    </div>
+  );
+};

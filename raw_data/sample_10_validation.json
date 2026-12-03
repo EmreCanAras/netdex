@@ -1,788 +1,1031 @@
 {
-  "timestamp": "2026-11-28T20:28:39Z",
+  "timestamp": "2026-12-02T12:09:06Z",
+  "col_xr_dataset_key": "317037",
   "species_count": 10,
   "results": {
     "Panthera leo": {
       "is_extinct": false,
-      "gbif": {
+      "col_xr": {
         "status": 200,
-        "usageKey": 5219404,
-        "matchType": "EXACT",
-        "scientificName": "Panthera leo (Linnaeus, 1758)",
-        "canonicalName": "Panthera leo",
-        "rank": "SPECIES",
-        "hierarchy": {
-          "KINGDOM": "Animalia",
-          "PHYLUM": "Chordata",
-          "CLASS": "Mammalia",
-          "ORDER": "Carnivora",
-          "FAMILY": "Felidae",
-          "GENUS": "Panthera"
+        "matched": true,
+        "col_id": "4CGXP",
+        "usage_status": "accepted",
+        "normalized_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Chordata"
+          ],
+          [
+            "SUBPHYLUM",
+            "Vertebrata"
+          ],
+          [
+            "CLASS",
+            "Mammalia"
+          ],
+          [
+            "SUBCLASS",
+            "Theria"
+          ],
+          [
+            "ORDER",
+            "Carnivora"
+          ],
+          [
+            "SUBORDER",
+            "Feliformia"
+          ],
+          [
+            "FAMILY",
+            "Felidae"
+          ],
+          [
+            "SUBFAMILY",
+            "Pantherinae"
+          ],
+          [
+            "GENUS",
+            "Panthera"
+          ]
+        ],
+        "synonyms": [
+          "Felis leo",
+          "Panthera leo"
+        ],
+        "vernaculars": {
+          "en": [
+            "African Lion",
+            "Lion",
+            "Lioness"
+          ],
+          "de": [
+            "Afrikanischer Löwe"
+          ],
+          "tr": [
+            "Aslan"
+          ],
+          "pt": [
+            "Leao",
+            "Leão"
+          ],
+          "it": [
+            "Leone"
+          ],
+          "es": [
+            "León",
+            "León Africano"
+          ],
+          "fr": [
+            "Lion",
+            "Lionne"
+          ],
+          "ar": [
+            "أسد",
+            "أسد (ʾĀsad)",
+            "أَسَدٌ",
+            "حيدر",
+            "سبع",
+            "ليث",
+            "لَيْثٌ",
+            "وائل"
+          ],
+          "ja": [
+            "ライオン",
+            "ライオン (Raion)"
+          ],
+          "zh": [
+            "獅"
+          ]
         },
-        "vernacular_names_en": [
-          "African Lion",
-          "African lion",
-          "Lion",
-          "Lioness"
-        ],
-        "vernacular_names_tr": [
-          "Aslan"
-        ],
-        "iucn_red_list_category": "VULNERABLE",
-        "habitats": [
-          "Terrestrial"
-        ],
         "distributions": [
           "Africa",
           "Southern Asia",
-          "Global",
-          "BW",
-          "CO",
-          "EC",
-          "Witu forest reserve",
-          "MZ",
-          "NA",
-          "SZ",
-          "ZW"
+          "Global"
         ]
       },
       "wikidata": {
         "status": 200,
         "qid": "Q140",
+        "crosswalk_ids": {
+          "col": "4CGXP",
+          "gbif": "5219404",
+          "iucn": "15951",
+          "pbdb": "49734"
+        },
         "label_en": "lion",
         "label_tr": "aslan",
         "desc_en": "species of big cat",
-        "desc_tr": "Afrika ve Asya'ya özgü büyük bir kedi",
         "iucn_status": "vulnerable",
-        "habitats": [],
-        "time_periods": []
+        "habitats": []
+      },
+      "iucn_gbif": {
+        "status": 200,
+        "gbif_usage_key": 5219404,
+        "iucn_category": "VULNERABLE",
+        "iucn_taxon_id": "15951",
+        "iucn_citation": "Nicholson, S., Bauer, H., Strampelli, P., Ikanda, D., Tumenta, P.F., Asfaw, T., Venkataraman, M. & Loveridge, A. 2025. Panthera leo (Linnaeus, 1758). The IUCN Red List of Threatened Species 2025: https://doi.org/10.2305/IUCN.UK.2025-2.RLTS.T15951A280792135.en"
       },
       "globi": {
         "status": 200,
-        "interaction_count": 50,
-        "sample_interactions": [
-          {
-            "source": "Panthera leo",
-            "interaction_type": "interactsWith",
-            "target": "Syncerus caffer",
-            "citation": null
-          },
-          {
-            "source": "Panthera leo",
-            "interaction_type": "interactsWith",
-            "target": "MAM.009569",
-            "citation": null
-          },
-          {
-            "source": "Panthera leo",
-            "interaction_type": "interactsWith",
-            "target": "MAM.003217",
-            "citation": null
-          },
-          {
-            "source": "Panthera leo",
-            "interaction_type": "interactsWith",
-            "target": "MAM.009570.001",
-            "citation": null
-          },
-          {
-            "source": "Panthera leo",
-            "interaction_type": "interactsWith",
-            "target": "Equus",
-            "citation": null
-          },
-          {
-            "source": "Panthera leo",
-            "interaction_type": "interactsWith",
-            "target": "Carnivora",
-            "citation": null
-          },
-          {
-            "source": "Panthera leo",
-            "interaction_type": "interactsWith",
-            "target": "Kobus thomasi",
-            "citation": null
-          },
-          {
-            "source": "Panthera leo",
-            "interaction_type": "interactsWith",
-            "target": "Acinonyx jubatus jubatus",
-            "citation": null
-          },
-          {
-            "source": "Panthera leo",
-            "interaction_type": "interactsWith",
-            "target": "Equus quagga burchellii",
-            "citation": null
-          },
-          {
-            "source": "Panthera leo",
-            "interaction_type": "interactsWith",
-            "target": "Oreotragus oreotragus schillingsi",
-            "citation": null
-          }
-        ]
+        "animalia_interactions": 0,
+        "rejected_non_animal_targets": 32,
+        "sample": []
+      },
+      "mangal": {
+        "status": 200,
+        "matched": false,
+        "interactions": 0
       },
       "pbdb": {
         "taxon_status": 200,
         "occ_status": 200,
-        "taxa_found": 1,
-        "occurrences_found": 20,
-        "intervals": [
-          {
-            "name": "Zanclean",
-            "early_ma": 5.333,
-            "late_ma": 1.8
-          },
-          {
-            "name": "Late Pleistocene",
-            "early_ma": 0.129,
-            "late_ma": 0
-          },
-          {
-            "name": "Irvingtonian",
-            "early_ma": 1.4,
-            "late_ma": 0.21
-          },
-          {
-            "name": "Pleistocene",
-            "early_ma": 2.58,
-            "late_ma": 0.0117
-          },
-          {
-            "name": "Middle Pleistocene",
-            "early_ma": 0.774,
-            "late_ma": 0.129
-          }
+        "normalized_pbdb_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Chordata"
+          ],
+          [
+            "SUBPHYLUM",
+            "Vertebrata"
+          ],
+          [
+            "SUPERCLASS",
+            "Gnathostomata"
+          ],
+          [
+            "CLASS",
+            "Osteichthyes"
+          ],
+          [
+            "SUBCLASS",
+            "Sarcopterygii"
+          ],
+          [
+            "INFRAORDER",
+            "Cynodontia"
+          ],
+          [
+            "SUPERFAMILY",
+            "Feloidea"
+          ],
+          [
+            "FAMILY",
+            "Felidae"
+          ],
+          [
+            "SUBFAMILY",
+            "Felinae"
+          ],
+          [
+            "GENUS",
+            "Panthera"
+          ]
         ],
-        "regions": [],
-        "environments": [
-          "terrestrial",
-          "fluvial indet.",
-          "sinkhole",
-          "terrestrial indet.",
-          "cave"
-        ],
-        "references": [
-          "M.V.A. Sastry, D.C. Dassarma, and S. Biswas. 1976. Quaternary geology of Bankura District, West Bengal, India. Records of the Geological Survey of India 107:176-185",
-          "G. E. Schultz. 1969. Geology and paleontology of a late Pleistocene basin in southwest kansas. Geological Society of America Special Paper 105:1-85",
-          "O. Mooser and W. W. Dalquest. 1975. Pleistocene mammals from Aguascalientes, central Mexico. Journal of Mammalogy 56(4):781-820",
-          "S. G. Lucas. 2008. Late Cenozoic fossil mammals from the Chapala rift basin, Jalisco, Mexico. New Mexico Museum of Natural History and Science Bulletin 44:39-49",
-          "C. W. Hibbard and D. W. Taylor. 1960. Two Late Pleistocene Faunas from Southwestern Kansas. Contributions from the Museum of Paleontology, University of Michigan 16(1):1-223"
-        ]
+        "occurrences_found": 15
       }
     },
     "Canis lupus": {
       "is_extinct": false,
-      "gbif": {
+      "col_xr": {
         "status": 200,
-        "usageKey": 5219173,
-        "matchType": "EXACT",
-        "scientificName": "Canis lupus Linnaeus, 1758",
-        "canonicalName": "Canis lupus",
-        "rank": "SPECIES",
-        "hierarchy": {
-          "KINGDOM": "Animalia",
-          "PHYLUM": "Chordata",
-          "CLASS": "Mammalia",
-          "ORDER": "Carnivora",
-          "FAMILY": "Canidae",
-          "GENUS": "Canis"
+        "matched": true,
+        "col_id": "QLXL",
+        "usage_status": "accepted",
+        "normalized_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Chordata"
+          ],
+          [
+            "SUBPHYLUM",
+            "Vertebrata"
+          ],
+          [
+            "CLASS",
+            "Mammalia"
+          ],
+          [
+            "SUBCLASS",
+            "Theria"
+          ],
+          [
+            "ORDER",
+            "Carnivora"
+          ],
+          [
+            "SUBORDER",
+            "Caniformia"
+          ],
+          [
+            "FAMILY",
+            "Canidae"
+          ],
+          [
+            "GENUS",
+            "Canis"
+          ]
+        ],
+        "synonyms": [
+          "Lupus lupus",
+          "Canis karanorensis",
+          "Canis lupus",
+          "Canis niger",
+          "Lupus laniger"
+        ],
+        "vernaculars": {
+          "en": [
+            "American Wolf",
+            "Black Wolf",
+            "Common Wolf",
+            "Gray Wolf",
+            "Grey Wolf",
+            "Large Wolf",
+            "Timber Wolf",
+            "Western Wolf",
+            "White Wolf",
+            "Wolf"
+          ],
+          "tr": [
+            "Avrasya Kurdu",
+            "Kurt"
+          ],
+          "ar": [
+            "Dheeb",
+            "الذئب",
+            "الذئب العربي",
+            "ذئب رمادي",
+            "ذئب رمادي، ذئب"
+          ],
+          "es": [
+            "Lobo",
+            "Lobo gris"
+          ],
+          "fr": [
+            "Loup Vulgaire",
+            "Loup gris",
+            "loup"
+          ],
+          "it": [
+            "Lupo",
+            "Lupo grigio"
+          ],
+          "ru": [
+            "Обыкновенный волк",
+            "Серый волк"
+          ],
+          "ja": [
+            "オオカミ",
+            "タイリクオオカミ"
+          ],
+          "zh": [
+            "灰狼"
+          ]
         },
-        "vernacular_names_en": [
-          "American Wolf",
-          "Arctic Wolf",
-          "Black Wolf",
-          "Common Wolf",
-          "Gray Wolf",
-          "Grey Wolf",
-          "Grey wolf",
-          "Large Wolf",
-          "Lobo"
-        ],
-        "vernacular_names_tr": [
-          "Avrasya Kurdu",
-          "Kurt"
-        ],
-        "iucn_red_list_category": "LEAST_CONCERN",
-        "habitats": [
-          "Terrestrial",
-          "terrestrial"
-        ],
         "distributions": [
-          "Galápagos Islands",
           "Australia",
           "Europe & Northern Asia (excluding China)",
           "Middle America",
           "North America",
           "Southern Asia",
-          "Global",
-          "AG",
-          "Anguilla",
-          "AR",
-          "AU",
-          "Belgium",
-          "Flemish Region",
-          "Walloon Region",
-          "Flanders",
-          "BO",
-          "BS",
-          "CK",
-          "CL",
-          "CO",
-          "CU",
-          "DK",
-          "DO",
-          "EC"
+          "Taiwan",
+          "Denmark",
+          "Sweden",
+          "Norway",
+          "Global"
         ]
       },
       "wikidata": {
         "status": 200,
         "qid": "Q18498",
+        "crosswalk_ids": {
+          "col": "QLXL",
+          "gbif": "5219173",
+          "iucn": "3746",
+          "pbdb": "44860"
+        },
         "label_en": "grey wolf",
         "label_tr": "kurt",
         "desc_en": "species of mammal",
-        "desc_tr": "Avrasya ve Kuzey Amerika'ya özgü memeli",
         "iucn_status": "least concern",
-        "habitats": [],
-        "time_periods": []
+        "habitats": []
+      },
+      "iucn_gbif": {
+        "status": 200,
+        "gbif_usage_key": 5219173,
+        "iucn_category": "LEAST_CONCERN",
+        "iucn_taxon_id": "3746",
+        "iucn_citation": "Boitani, L., Werhahn, G. & Smith, D.W. 2026. Canis lupus Linnaeus, 1758. The IUCN Red List of Threatened Species 2026: https://doi.org/10.2305/IUCN.UK.2026-1.RLTS.T3746A226161232.en"
       },
       "globi": {
         "status": 200,
-        "interaction_count": 50,
-        "sample_interactions": [
-          {
-            "source": "Canis familiaris",
-            "interaction_type": "interactsWith",
-            "target": "Ctenocephalides felis",
-            "citation": null
-          },
-          {
-            "source": "Canis familiaris",
-            "interaction_type": "interactsWith",
-            "target": "MAM.009673",
-            "citation": null
-          },
-          {
-            "source": "Canis familiaris",
-            "interaction_type": "interactsWith",
-            "target": "Capra hircus",
-            "citation": null
-          },
-          {
-            "source": "Canis familiaris",
-            "interaction_type": "interactsWith",
-            "target": "Gazella bennettii",
-            "citation": null
-          },
-          {
-            "source": "Canis familiaris",
-            "interaction_type": "interactsWith",
-            "target": "Lepus californicus",
-            "citation": null
-          },
-          {
-            "source": "Canis familiaris",
-            "interaction_type": "interactsWith",
-            "target": "Pecari tajacu",
-            "citation": null
-          },
-          {
-            "source": "Canis familiaris",
-            "interaction_type": "interactsWith",
-            "target": "Coendou quichua",
-            "citation": null
-          },
-          {
-            "source": "Canis familiaris",
-            "interaction_type": "interactsWith",
-            "target": "Castor fiber",
-            "citation": null
-          },
-          {
-            "source": "Canis familiaris",
-            "interaction_type": "interactsWith",
-            "target": "Philantomba monticola",
-            "citation": null
-          },
-          {
-            "source": "Canis familiaris",
-            "interaction_type": "interactsWith",
-            "target": "Columba livia",
-            "citation": null
-          }
+        "animalia_interactions": 0,
+        "rejected_non_animal_targets": 12,
+        "sample": []
+      },
+      "mangal": {
+        "status": 200,
+        "matched": true,
+        "taxonomy_id": 7037,
+        "interactions": 3,
+        "methods": [
+          "field observation"
         ]
       },
       "pbdb": {
         "taxon_status": 200,
         "occ_status": 200,
-        "taxa_found": 1,
-        "occurrences_found": 20,
-        "intervals": [
-          {
-            "name": "Piacenzian",
-            "early_ma": 3.6,
-            "late_ma": 2.58
-          },
-          {
-            "name": "Pleistocene",
-            "early_ma": 2.58,
-            "late_ma": 0.0117
-          },
-          {
-            "name": "Irvingtonian",
-            "early_ma": 1.4,
-            "late_ma": 0.21
-          },
-          {
-            "name": "Late Pleistocene",
-            "early_ma": 0.129,
-            "late_ma": 0.0117
-          },
-          {
-            "name": "Early Pleistocene",
-            "early_ma": 2.58,
-            "late_ma": 0.774
-          }
+        "normalized_pbdb_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Chordata"
+          ],
+          [
+            "SUBPHYLUM",
+            "Vertebrata"
+          ],
+          [
+            "SUPERCLASS",
+            "Gnathostomata"
+          ],
+          [
+            "CLASS",
+            "Osteichthyes"
+          ],
+          [
+            "SUBCLASS",
+            "Sarcopterygii"
+          ],
+          [
+            "INFRAORDER",
+            "Cynodontia"
+          ],
+          [
+            "FAMILY",
+            "Canidae"
+          ],
+          [
+            "SUBFAMILY",
+            "Caninae"
+          ],
+          [
+            "GENUS",
+            "Canis"
+          ]
         ],
-        "regions": [],
-        "environments": [
-          "terrestrial",
-          "terrestrial indet.",
-          "fluvial-lacustrine indet.",
-          "fissure fill",
-          "fluvial indet."
-        ],
-        "references": [
-          "S. G. Lucas. 2008. Late Cenozoic fossil mammals from the Chapala rift basin, Jalisco, Mexico. New Mexico Museum of Natural History and Science Bulletin 44:39-49",
-          "R. M. Nowak. 1979. North American Quaternary Canis. Monograph of the Museum of Natural History, University of Kansas 6:1-154",
-          "A. V. Jopling, W. N. Irving, and B. F. Beebe. 1981. Stratigraphic, Sedimentological and Faunal Evidence for the Occurrence of Pre-Sangamonian Artefacts in Northern Yukon. Arctic 34(1):3-33",
-          "R. S. Rhodes, II and H. A. Semken, Jr. 1986. Proceedings of the Iowa Academy of Sciences 93(3)",
-          "C. R. Harington. 1990. Vertebrates of the Last Interglaciation in Canada: A Review, with New Data. Geographie physique et Quaternaire 44(3)"
-        ]
+        "occurrences_found": 15
       }
     },
     "Aquila chrysaetos": {
       "is_extinct": false,
-      "gbif": {
+      "col_xr": {
         "status": 200,
-        "usageKey": 2480506,
-        "matchType": "EXACT",
-        "scientificName": "Aquila chrysaetos (Linnaeus, 1758)",
-        "canonicalName": "Aquila chrysaetos",
-        "rank": "SPECIES",
-        "hierarchy": {
-          "KINGDOM": "Animalia",
-          "PHYLUM": "Chordata",
-          "CLASS": "Aves",
-          "ORDER": "Accipitriformes",
-          "FAMILY": "Accipitridae",
-          "GENUS": "Aquila"
-        },
-        "vernacular_names_en": [
-          "American War Bird",
-          "Bird of Jupiter",
-          "Calumet Bird",
-          "GOEA",
-          "Golden Eagle",
-          "Jackrabbit Eagle",
-          "King of Birds",
-          "Mountain Eagle",
-          "Royal Eagle",
-          "golden eagle"
+        "matched": true,
+        "col_id": "FZLP",
+        "usage_status": "accepted",
+        "normalized_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Chordata"
+          ],
+          [
+            "SUBPHYLUM",
+            "Vertebrata"
+          ],
+          [
+            "CLASS",
+            "Aves"
+          ],
+          [
+            "ORDER",
+            "Accipitriformes"
+          ],
+          [
+            "FAMILY",
+            "Accipitridae"
+          ],
+          [
+            "GENUS",
+            "Aquila"
+          ]
         ],
-        "vernacular_names_tr": [],
-        "iucn_red_list_category": "LEAST_CONCERN",
-        "habitats": [],
+        "synonyms": [
+          "Falco chrysaetos",
+          "Aquila aurea",
+          "Aquila chryaetus",
+          "Aquila chrysea",
+          "Aquila daphanea",
+          "Aquila fulva",
+          "Aquila germana",
+          "Aquila pyrenaica",
+          "Aquila regalis",
+          "Aquila sarmatica"
+        ],
+        "vernaculars": {
+          "fr": [
+            "Aigle doré",
+            "Aigle fauve",
+            "Aigle royal"
+          ],
+          "tr": [
+            "Altın Kartal",
+            "kaya kartali"
+          ],
+          "en": [
+            "American War Bird",
+            "Bird of Jupiter",
+            "Calumet Bird",
+            "GOEA",
+            "Golden Eagle",
+            "Jackrabbit Eagle",
+            "King of Birds",
+            "Mountain Eagle",
+            "Royal Eagle"
+          ],
+          "de": [
+            "Steinadler"
+          ],
+          "it": [
+            "aquila reale"
+          ],
+          "es": [
+            "Águila real"
+          ],
+          "pt": [
+            "águia-real"
+          ],
+          "ru": [
+            "Холзан"
+          ],
+          "ar": [
+            "العقاب الذهبي",
+            "العقاب الذهبي عقاب",
+            "عقاب ذهبية"
+          ],
+          "ja": [
+            "イヌワシ"
+          ],
+          "zh": [
+            "金雕",
+            "金鵰"
+          ]
+        },
         "distributions": [
-          "Middle America",
-          "North America",
-          "PAL",
           "Africa",
           "Europe & Northern Asia (excluding China)",
+          "Middle America",
+          "North America",
           "Oceania",
           "Southern Asia",
-          "Global",
           "Gulf of Maine",
           "North West Atlantic",
-          "Belgium",
-          "Flemish Region",
-          "Walloon Region",
-          "DK",
-          "Donana Biosphere Reserve (Spain)",
-          "NO",
-          "Yuganskiy Nature Reserve",
-          "SE"
+          "northern British Isles and Scandinavia southward to Iberian Peninsula and northwestern Africa, eastward through Arabian Peninsula, central Asia, and Himalayas to Kamchatka and Korean peninsulas and Japan, and Alaska to west-central Mexico and coastal northeastern USA",
+          "NA, MA, PAL (widespread)"
         ]
       },
       "wikidata": {
         "status": 200,
         "qid": "Q41181",
+        "crosswalk_ids": {
+          "col": "FZLP",
+          "gbif": "2480506",
+          "iucn": "22696060",
+          "pbdb": "94489"
+        },
         "label_en": "Golden Eagle",
         "label_tr": "kaya kartalı",
         "desc_en": "species of bird of prey",
-        "desc_tr": "kuş türü",
         "iucn_status": "least concern",
-        "habitats": [],
-        "time_periods": []
+        "habitats": []
+      },
+      "iucn_gbif": {
+        "status": 200,
+        "gbif_usage_key": 2480506,
+        "iucn_category": "LEAST_CONCERN",
+        "iucn_taxon_id": "22696060",
+        "iucn_citation": "BirdLife International 2021. Aquila chrysaetos (Linnaeus, 1758). The IUCN Red List of Threatened Species 2021: https://doi.org/10.2305/IUCN.UK.2021-3.RLTS.T22696060A202078899.en"
       },
       "globi": {
         "status": 200,
-        "interaction_count": 50,
-        "sample_interactions": [
-          {
-            "source": "Aquila chrysaetos",
-            "interaction_type": "interactsWith",
-            "target": "Alectoris chukar",
-            "citation": null
-          },
-          {
-            "source": "Aquila chrysaetos",
-            "interaction_type": "interactsWith",
-            "target": "Buteo",
-            "citation": null
-          },
-          {
-            "source": "Aquila chrysaetos",
-            "interaction_type": "interactsWith",
-            "target": "Corvus",
-            "citation": null
-          },
-          {
-            "source": "Aquila chrysaetos",
-            "interaction_type": "interactsWith",
-            "target": "Otospermophilus beecheyi",
-            "citation": null
-          },
-          {
-            "source": "Aquila chrysaetos",
-            "interaction_type": "interactsWith",
-            "target": "Pyrrhocorax graculus",
-            "citation": null
-          },
-          {
-            "source": "Aquila chrysaetos",
-            "interaction_type": "interactsWith",
-            "target": "Corvus cornix",
-            "citation": null
-          },
-          {
-            "source": "Aquila chrysaetos",
-            "interaction_type": "interactsWith",
-            "target": "Falco rusticolus",
-            "citation": null
-          },
-          {
-            "source": "Aquila chrysaetos",
-            "interaction_type": "interactsWith",
-            "target": "Haliaeetus albicilla",
-            "citation": null
-          },
-          {
-            "source": "Aquila chrysaetos",
-            "interaction_type": "interactsWith",
-            "target": "no name",
-            "citation": null
-          },
-          {
-            "source": "Aquila chrysaetos",
-            "interaction_type": "interactsWith",
-            "target": "Ursus arctos",
-            "citation": null
-          }
-        ]
+        "animalia_interactions": 0,
+        "rejected_non_animal_targets": 0,
+        "sample": []
+      },
+      "mangal": {
+        "status": 200,
+        "matched": false,
+        "interactions": 0
       },
       "pbdb": {
         "taxon_status": 200,
         "occ_status": 200,
-        "taxa_found": 1,
-        "occurrences_found": 20,
-        "intervals": [
-          {
-            "name": "Piacenzian",
-            "early_ma": 3.55,
-            "late_ma": 1.8
-          },
-          {
-            "name": "Pleistocene",
-            "early_ma": 2.58,
-            "late_ma": 0.0117
-          },
-          {
-            "name": "Villafranchian",
-            "early_ma": 3.55,
-            "late_ma": 1.8
-          },
-          {
-            "name": "Rancholabrean",
-            "early_ma": 0.21,
-            "late_ma": 0.014
-          },
-          {
-            "name": "Middle Pleistocene",
-            "early_ma": 0.774,
-            "late_ma": 0.129
-          }
+        "normalized_pbdb_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Chordata"
+          ],
+          [
+            "SUBPHYLUM",
+            "Vertebrata"
+          ],
+          [
+            "SUPERCLASS",
+            "Gnathostomata"
+          ],
+          [
+            "CLASS",
+            "Osteichthyes"
+          ],
+          [
+            "SUBCLASS",
+            "Sarcopterygii"
+          ],
+          [
+            "ORDER",
+            "Accipitriformes"
+          ],
+          [
+            "FAMILY",
+            "Accipitridae"
+          ],
+          [
+            "GENUS",
+            "Aquila"
+          ]
         ],
-        "regions": [],
-        "environments": [
-          "terrestrial",
-          "fluvial indet.",
-          "fissure fill",
-          "cave",
-          "tar"
-        ],
-        "references": [
-          "F. Wendorf and R. Schild. 1976. Prehistory of the Nile Valley. New York: Academic Press.",
-          "C. S. Churcher and P.E.L. Smith. 1972. Kom Ombo: Preliminary Report on the Fauna of Late Paleolithic Sites in Upper Egypt. Science 177:259-261",
-          "D. Janossy. 1986. Pleistocene vertebrate faunas of Hungary. Developments in Palaeontology and Stratigraphy, 8. Elsevier, Amsterdam",
-          "J. I. Mead, A. Baez, and S. L. Swift, M. C. Carpenter, M. Hollenshead, N. J. Czaplewski, D. W. Steadman, J. Bright, J. Arroyo-Cabrales. 2006. Tropical marsh and savanna of the late Pleistocene in northeastern Sonora, Mexico. Southwestern Naturalist 51(2):226-239",
-          "M. Salotti, S. Bailon, and M.-F. Bonifay, J.-Y. Courtois, J.-N. Dubois, J. Ferrandini, J.-C. La Milza, C. Mourer-Chauvire, J.-B. Popelard, Y. Quinif, A.-M. Real-Testud, C. Miniconi, E. Pereira, C. Persiani. 1997. Castiglione 3, un nouveau remplissage fosilifere d'age Pleistocene moyen dans le karst de la region d'Oletta (Haute-Corse). Comptes Rendus de l'Academie des Sciences, Paris, Serie IIa 324:67-74"
-        ]
+        "occurrences_found": 15
       }
     },
     "Delphinus delphis": {
       "is_extinct": false,
-      "gbif": {
+      "col_xr": {
         "status": 200,
-        "usageKey": 8324617,
-        "matchType": "EXACT",
-        "scientificName": "Delphinus delphis Linnaeus, 1758",
-        "canonicalName": "Delphinus delphis",
-        "rank": "SPECIES",
-        "hierarchy": {
-          "KINGDOM": "Animalia",
-          "PHYLUM": "Chordata",
-          "CLASS": "Mammalia",
-          "ORDER": "Cetacea",
-          "FAMILY": "Delphinidae",
-          "GENUS": "Delphinus"
-        },
-        "vernacular_names_en": [
-          "Atlantic Dolphin",
-          "Baja-neritic common dolphin",
-          "Black Sea Common Dolphin",
-          "Common Dolphin",
-          "Criss-cross Dolphin",
-          "Dauphin Commun",
-          "Delfin De Hocico Corto",
-          "Gewohnlicher Delfin",
-          "Indian long-nosed dolphin",
-          "Pacific Dolphin",
-          "Panglobal Common Dolphin",
-          "Ponticus",
-          "Saddle-backed Dolphin",
-          "Saddleback Dolphin",
-          "Short-beaked Common Dolphin",
-          "Short-beaked Common Dolphin, Common Dolphin",
-          "Short-beaked Saddle-backed Dolphin",
-          "Short-beaked Saddleback Dolphin",
-          "Short-beaked common dolphin, Common Dolphin",
-          "White-bellied Porpoise",
-          "White-bellied Porpoise; Black Sea Common Dolphin (ponticus)"
+        "matched": true,
+        "col_id": "34JWM",
+        "usage_status": "accepted",
+        "normalized_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Chordata"
+          ],
+          [
+            "SUBPHYLUM",
+            "Vertebrata"
+          ],
+          [
+            "CLASS",
+            "Mammalia"
+          ],
+          [
+            "SUBCLASS",
+            "Theria"
+          ],
+          [
+            "ORDER",
+            "Cetacea"
+          ],
+          [
+            "SUBORDER",
+            "Odontoceti"
+          ],
+          [
+            "FAMILY",
+            "Delphinidae"
+          ],
+          [
+            "GENUS",
+            "Delphinus"
+          ]
         ],
-        "vernacular_names_tr": [],
-        "iucn_red_list_category": "LEAST_CONCERN",
-        "habitats": [],
+        "synonyms": [
+          "Delphinus albimanus",
+          "Delphinus algeriensis",
+          "Delphinus bairdi",
+          "Delphinus capensis",
+          "Delphinus delphis",
+          "Delphinus forsteri",
+          "Delphinus frithii",
+          "Delphinus fulvofasciatus",
+          "Delphinus longirostris",
+          "Delphinus loriger"
+        ],
+        "vernaculars": {
+          "ar": [
+            "Al-dolpheen",
+            "Al-sha'eh",
+            "الدلفين الشائع",
+            "دلفين شائع طويل المنقار",
+            "دلفين شائع قصير المنقار"
+          ],
+          "en": [
+            "Atlantic Dolphin",
+            "Baja-neritic common dolphin",
+            "Indian long-nosed dolphin",
+            "Pacific Dolphin",
+            "Panglobal Common Dolphin",
+            "Saddleback Dolphin",
+            "Short-beaked Common Dolphin",
+            "Short-beaked Saddleback Dolphin",
+            "common dolphin",
+            "long-beaked common dolphin",
+            "long-beaked saddle-back dolphin",
+            "saddle-back dolphin",
+            "saddle-backed dolphin",
+            "sea porpoise",
+            "short-beaked saddle-backed dolphin",
+            "whitebelly porpoise"
+          ],
+          "fr": [
+            "Dauphin commun à bec court",
+            "Dauphin commun à bec long",
+            "bec d'oie",
+            "camus",
+            "dauphin",
+            "dauphin commun",
+            "dauphin commun à long bec",
+            "dauphin commun à petit bec",
+            "dauphin delphis",
+            "dauphin ordinaire",
+            "dauphin vulgaire",
+            "dauphin à bande fauve"
+          ],
+          "de": [
+            "Delfin",
+            "Delphin",
+            "Gemeiner Delfin",
+            "Gewöhnlicher Delfin",
+            "Langschnäuziger Gemeiner Delfin",
+            "gemeiner Delphin",
+            "kurzschnäuziger gemeiner Delphin"
+          ],
+          "it": [
+            "Delfino comune a becco lungo",
+            "delfino",
+            "delfino comune",
+            "tombarello"
+          ],
+          "es": [
+            "Delfín común",
+            "Delfín común de pico corto",
+            "Delfín de rostro largo",
+            "delfin panza blanca",
+            "delfin rayado",
+            "delfin tollino",
+            "delfín común de rostro corto",
+            "delfín común de rostro largo",
+            "tonino de mar"
+          ],
+          "pt": [
+            "Golfinho-comum",
+            "Golfinho-comum-de-bico-curto",
+            "golfinho",
+            "golfinho-comum-de-bico-longo",
+            "toninha comum"
+          ],
+          "ja": [
+            "Hase iruka",
+            "ma iruka",
+            "suzume-iruka",
+            "tobi iruka",
+            "ハセイルカ",
+            "マイルカ",
+            "マイルカ属"
+          ],
+          "zh": [
+            "Putong haitun",
+            "真海豚",
+            "長吻真海豚"
+          ],
+          "ru": [
+            "byelobochka",
+            "byelobochka (Black Sea)",
+            "obyknovennyi delfin",
+            "Дельфин-белобочка",
+            "Длиннорылая Белобочка",
+            "дельфин белобочка",
+            "обыкновенный дельфин"
+          ],
+          "tr": [
+            "tirtak",
+            "tirtak yunus",
+            "tyrtak",
+            "uzun burunlu bayağı yunus",
+            "yunus"
+          ]
+        },
         "distributions": [
           "East Pacific",
           "Eastern Atlantic Ocean",
           "Indo-West Pacific",
           "Western Atlantic Ocean",
-          "Global",
+          "Koksijde",
           "Westerschelde",
           "Mediterranean Sea",
           "North West Atlantic",
           "European Marine Waters",
-          "Gulf of Maine",
-          "Ionian Sea",
-          "Gulf of Saint Lawrence",
-          "Portuguese Exclusive Economic Zone (Azores)",
-          "Western Indian Ocean",
-          "Koksijde",
-          "Belgian Exclusive Economic Zone",
-          "Belgium",
-          "Flemish Region",
-          "Flanders",
-          "St. Lawrence Estuary",
-          "Monte Navegador, Dorsal Yurupari, Colombia",
-          "Cauca | Chocó | Nariño | Valle del Cauca",
-          "CO"
+          "Wimereux"
         ]
       },
       "wikidata": {
         "status": 200,
         "qid": "Q207114",
+        "crosswalk_ids": {
+          "col": "34JWM",
+          "gbif": "2440640",
+          "iucn": "134817215",
+          "pbdb": "64534"
+        },
         "label_en": "Short-beaked Common Dolphin",
         "label_tr": "Tırtak",
         "desc_en": "species of mammal",
-        "desc_tr": "Memeli türü",
         "iucn_status": "least concern",
-        "habitats": [],
-        "time_periods": []
+        "habitats": []
+      },
+      "iucn_gbif": {
+        "status": 200,
+        "gbif_usage_key": 8324617,
+        "iucn_category": "LEAST_CONCERN",
+        "iucn_taxon_id": "134817215",
+        "iucn_citation": "Braulik, G.T., Jefferson, T.A. & Bearzi, G. 2025. Delphinus delphis Linnaeus, 1758. The IUCN Red List of Threatened Species 2025: https://doi.org/10.2305/IUCN.UK.2025-2.RLTS.T134817215A286179278.en"
       },
       "globi": {
         "status": 200,
-        "interaction_count": 31,
-        "sample_interactions": [
+        "animalia_interactions": 5,
+        "rejected_non_animal_targets": 17,
+        "sample": [
           {
-            "source": "Delphinus delphis bairdii",
-            "interaction_type": "hasParasite",
-            "target": "Anisakis simplex",
-            "citation": null
-          },
-          {
-            "source": "Delphinus delphis bairdii",
-            "interaction_type": "hostOf",
+            "source": "Delphinus delphis",
+            "relationship_type": "PARASITISM",
             "target": "Anisakis simplex",
             "citation": null
           },
           {
             "source": "Delphinus delphis",
-            "interaction_type": "interactsWith",
-            "target": "Alosa sapidissima",
+            "relationship_type": "PARASITISM",
+            "target": "Anisakis simplex",
             "citation": null
           },
           {
             "source": "Delphinus delphis",
-            "interaction_type": "interactsWith",
-            "target": "Stenella attenuata",
-            "citation": null
-          },
-          {
-            "source": "Delphinus delphis",
-            "interaction_type": "hasPathogen",
-            "target": "Cetacean morbillivirus",
-            "citation": null
-          },
-          {
-            "source": "Delphinus delphis",
-            "interaction_type": "hasParasite",
-            "target": "Phyllobothrium",
-            "citation": null
-          },
-          {
-            "source": "Delphinus delphis",
-            "interaction_type": "hostOf",
-            "target": "Brucella melitensis",
-            "citation": null
-          },
-          {
-            "source": "Delphinus delphis",
-            "interaction_type": "hostOf",
-            "target": "Helicobacter cetorum",
-            "citation": null
-          },
-          {
-            "source": "Delphinus delphis",
-            "interaction_type": "hostOf",
-            "target": "Giardia intestinalis",
-            "citation": null
-          },
-          {
-            "source": "Delphinus delphis",
-            "interaction_type": "hostOf",
+            "relationship_type": "PARASITISM",
             "target": "Anisakis pegreffii",
+            "citation": null
+          },
+          {
+            "source": "Delphinus delphis",
+            "relationship_type": "PARASITISM",
+            "target": "Anisakis pegreffii",
+            "citation": null
+          },
+          {
+            "source": "Delphinus delphis",
+            "relationship_type": "PARASITISM",
+            "target": "Brachycladium atlanticum",
             "citation": null
           }
         ]
+      },
+      "mangal": {
+        "status": 200,
+        "matched": false,
+        "interactions": 0
       },
       "pbdb": {
         "taxon_status": 200,
         "occ_status": 200,
-        "taxa_found": 1,
-        "occurrences_found": 20,
-        "intervals": [
-          {
-            "name": "Zanclean",
-            "early_ma": 5.333,
-            "late_ma": 3
-          },
-          {
-            "name": "Early Pleistocene",
-            "early_ma": 2.58,
-            "late_ma": 0.774
-          },
-          {
-            "name": "Waipipian",
-            "early_ma": 3.7,
-            "late_ma": 3
-          },
-          {
-            "name": "Holocene",
-            "early_ma": 0.0117,
-            "late_ma": 0
-          },
-          {
-            "name": "Pliocene",
-            "early_ma": 5.333,
-            "late_ma": 2.58
-          }
+        "normalized_pbdb_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Chordata"
+          ],
+          [
+            "SUBPHYLUM",
+            "Vertebrata"
+          ],
+          [
+            "SUPERCLASS",
+            "Gnathostomata"
+          ],
+          [
+            "CLASS",
+            "Osteichthyes"
+          ],
+          [
+            "SUBCLASS",
+            "Sarcopterygii"
+          ],
+          [
+            "INFRAORDER",
+            "Cynodontia"
+          ],
+          [
+            "SUPERFAMILY",
+            "Delphinoidea"
+          ],
+          [
+            "FAMILY",
+            "Delphinidae"
+          ],
+          [
+            "SUBFAMILY",
+            "Delphininae"
+          ],
+          [
+            "GENUS",
+            "Delphinus"
+          ]
         ],
-        "regions": [],
-        "environments": [
-          "marine,freshwater",
-          "fluvial-lacustrine indet.",
-          "offshore shelf",
-          "marine indet.",
-          "coastal indet."
-        ],
-        "references": [
-          "I. A. Dubrovo and A. N. Nigarov. 1990. Plio-Pleistocene Fossil Vertebrate Localities of South-Western Turkmenia, U.S.S.R. Quatarpalaontologie 8:35-45",
-          "J. W. A. McKee. 1994. Geology and vertebrate palaeontology of the Tangahoe Formation, South Taranaki Coast, New Zealand. Geological Society of New Zealand Miscellaneous Publication 80B:63-91",
-          "T. Hiraguchi. 1987. Fossil atlases of dolphins from the Mawaki Site, Noto Peninsula. Nihon kaiiki Kenkyujo hokoku 19:181-206",
-          "D. P. Bosscha Erdbrink. 1988. Contribution to the record of fossil mammals from the Meuse Levels. Proceedings of the Royal Society B 91(4):321-338",
-          "A. N. Riabinin. 1908. Les restes des dauphins du Pliocène de l'île Celeken dans la mer Caspienne. Izvest. geol. Kom 27:517-521"
-        ]
+        "occurrences_found": 15
       }
     },
     "Apis mellifera": {
       "is_extinct": false,
-      "gbif": {
+      "col_xr": {
         "status": 200,
-        "usageKey": 1341976,
-        "matchType": "EXACT",
-        "scientificName": "Apis mellifera Linnaeus, 1758",
-        "canonicalName": "Apis mellifera",
-        "rank": "SPECIES",
-        "hierarchy": {
-          "KINGDOM": "Animalia",
-          "PHYLUM": "Arthropoda",
-          "CLASS": "Insecta",
-          "ORDER": "Hymenoptera",
-          "FAMILY": "Apidae",
-          "GENUS": "Apis"
+        "matched": true,
+        "col_id": "FN46",
+        "usage_status": "accepted",
+        "normalized_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Arthropoda"
+          ],
+          [
+            "SUBPHYLUM",
+            "Hexapoda"
+          ],
+          [
+            "CLASS",
+            "Insecta"
+          ],
+          [
+            "ORDER",
+            "Hymenoptera"
+          ],
+          [
+            "SUBORDER",
+            "Apocrita"
+          ],
+          [
+            "INFRAORDER",
+            "Aculeata"
+          ],
+          [
+            "SUPERFAMILY",
+            "Apoidea"
+          ],
+          [
+            "FAMILY",
+            "Apidae"
+          ],
+          [
+            "SUBFAMILY",
+            "Apinae"
+          ],
+          [
+            "TRIBE",
+            "Apini"
+          ],
+          [
+            "GENUS",
+            "Apis"
+          ]
+        ],
+        "synonyms": [
+          "Apis mellifica",
+          "Apis adansonii",
+          "Apis aenigmaticus",
+          "Apis australis",
+          "Apis caffra",
+          "Apis cerifera",
+          "Apis daurica",
+          "Apis gregaria",
+          "Apis intermissa",
+          "Apis mellica"
+        ],
+        "vernaculars": {
+          "fr": [
+            "Abeille européenne",
+            "Abeille à miel",
+            "abeille domestique"
+          ],
+          "es": [
+            "Abeja doméstica europea",
+            "Abeja melífera",
+            "Abeja melífera europea"
+          ],
+          "pt": [
+            "Abelha-do-mel",
+            "Abelha-doméstica",
+            "Abelha-europeia",
+            "Italiana"
+          ],
+          "en": [
+            "Africanized honey bee",
+            "Domestic Honey Bee",
+            "Drone-bee",
+            "European Honey Bee",
+            "Killer Bee",
+            "Western Honey Bee",
+            "honey bee"
+          ],
+          "it": [
+            "Ape europea"
+          ],
+          "tr": [
+            "Bal arısı"
+          ],
+          "de": [
+            "Europäische Honigbiene",
+            "Honigbiene",
+            "Westliche Honigbiene"
+          ],
+          "ru": [
+            "Медоносная пчела"
+          ],
+          "ar": [
+            "نحل العسل الغربي"
+          ],
+          "ja": [
+            "セイヨウミツバチ"
+          ],
+          "zh": [
+            "意大利蜂",
+            "西方蜜蜂"
+          ]
         },
-        "vernacular_names_en": [
-          "Africanized honey bee",
-          "Domestic Honey Bee",
-          "Drone-bee",
-          "European Honey Bee",
-          "Honey Bee",
-          "Honey bee",
-          "Killer Bee",
-          "Western Honey Bee",
-          "honey bee",
-          "western honey bee"
-        ],
-        "vernacular_names_tr": [
-          "Bal arısı"
-        ],
-        "iucn_red_list_category": "NOT_EVALUATED",
-        "habitats": [
-          "terrestrial",
-          "Terrestrial"
-        ],
         "distributions": [
-          "Corvo",
-          "Faial",
-          "Flores",
-          "Graciosa",
-          "Pico",
-          "São Jorge",
-          "São Miguel",
-          "Santa Maria",
-          "Terceira",
           "Africa",
           "Australia",
           "Caribbean",
@@ -792,884 +1035,1131 @@
           "Oceania",
           "South America",
           "Southern Asia",
-          "Casa de las Mariposas, Laboratorio de Agricultura Urbana",
-          "Armenia, Universidad del QuindÌo, bloque de EducaciÛn | Barrancabermeja | MonterÌa | Yopal | Pasto | Villavicencio | Manizales",
-          "Colombia"
+          "Taiwan"
         ]
       },
       "wikidata": {
         "status": 200,
-        "qid": "Q30034",
+        "qid": "Q142207773",
+        "crosswalk_ids": {
+          "gbif": "1341976",
+          "col": "FN46",
+          "iucn": "42463639",
+          "pbdb": "283625"
+        },
         "label_en": "Apis mellifera",
         "label_tr": "Bal arısı",
         "desc_en": "species of insect",
-        "desc_tr": "böcek türü",
         "iucn_status": "Data Deficient",
-        "habitats": [],
-        "time_periods": []
+        "habitats": []
+      },
+      "iucn_gbif": {
+        "status": 200,
+        "gbif_usage_key": 1341976,
+        "iucn_category": "NOT_EVALUATED",
+        "iucn_taxon_id": null,
+        "iucn_citation": null
       },
       "globi": {
         "status": 200,
-        "interaction_count": 50,
-        "sample_interactions": [
-          {
-            "source": "Apis mellifera",
-            "interaction_type": "interactsWith",
-            "target": "Bidens pilosa",
-            "citation": null
-          },
-          {
-            "source": "Apis mellifera",
-            "interaction_type": "interactsWith",
-            "target": "no orchid pollen",
-            "citation": null
-          },
-          {
-            "source": "Apis mellifera",
-            "interaction_type": "interactsWith",
-            "target": "Gaillardia pulchella",
-            "citation": null
-          },
-          {
-            "source": "Apis mellifera",
-            "interaction_type": "interactsWith",
-            "target": "Eriogonum douglasii",
-            "citation": null
-          },
-          {
-            "source": "Apis mellifera",
-            "interaction_type": "interactsWith",
-            "target": "Free-caught",
-            "citation": null
-          },
-          {
-            "source": "Apis mellifera",
-            "interaction_type": "interactsWith",
-            "target": "Nama carnosa",
-            "citation": null
-          },
-          {
-            "source": "Apis mellifera",
-            "interaction_type": "interactsWith",
-            "target": "Golden rod",
-            "citation": null
-          },
-          {
-            "source": "Apis mellifera",
-            "interaction_type": "interactsWith",
-            "target": "Trifolium",
-            "citation": null
-          },
-          {
-            "source": "Apis mellifera",
-            "interaction_type": "interactsWith",
-            "target": "Borrichia",
-            "citation": null
-          },
-          {
-            "source": "Apis mellifera",
-            "interaction_type": "interactsWith",
-            "target": "Pontideria",
-            "citation": null
-          }
+        "animalia_interactions": 0,
+        "rejected_non_animal_targets": 72,
+        "sample": []
+      },
+      "mangal": {
+        "status": 200,
+        "matched": true,
+        "taxonomy_id": 1608,
+        "interactions": 3,
+        "methods": [
+          "field observations"
         ]
       },
       "pbdb": {
         "taxon_status": 200,
         "occ_status": 200,
-        "taxa_found": 1,
-        "occurrences_found": 2,
-        "intervals": [
-          {
-            "name": "Holocene",
-            "early_ma": 0.0117,
-            "late_ma": 0
-          }
+        "normalized_pbdb_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Arthropoda"
+          ],
+          [
+            "SUPERCLASS",
+            "Allotriocarida"
+          ],
+          [
+            "CLASS",
+            "Insecta"
+          ],
+          [
+            "SUBCLASS",
+            "Pterygota"
+          ],
+          [
+            "ORDER",
+            "Hymenoptera"
+          ],
+          [
+            "SUBORDER",
+            "Apocrita"
+          ],
+          [
+            "SUPERFAMILY",
+            "Apoidea"
+          ],
+          [
+            "FAMILY",
+            "Apidae"
+          ],
+          [
+            "SUBFAMILY",
+            "Apinae"
+          ],
+          [
+            "TRIBE",
+            "Apini"
+          ],
+          [
+            "GENUS",
+            "Apis"
+          ]
         ],
-        "regions": [],
-        "environments": [
-          "terrestrial",
-          "terrestrial indet."
-        ],
-        "references": [
-          "T. D. A. Cockerell. 1909. Some European fossil bees. The Entomologist 42:313-317",
-          "F. E. Zeuner and F. J. Manning. 1976. A monograph on fossil bees (Hymenoptera: Apoidea). Bulletin of the British Museum (Natural History), Geology 27(3):149-268"
-        ]
+        "occurrences_found": 2
       }
     },
     "Caretta caretta": {
       "is_extinct": false,
-      "gbif": {
+      "col_xr": {
         "status": 200,
-        "usageKey": 8894817,
-        "matchType": "EXACT",
-        "scientificName": "Caretta caretta (Linnaeus, 1758)",
-        "canonicalName": "Caretta caretta",
-        "rank": "SPECIES",
-        "hierarchy": {
-          "KINGDOM": "Animalia",
-          "PHYLUM": "Chordata",
-          "CLASS": "Testudines",
-          "ORDER": null,
-          "FAMILY": "Cheloniidae",
-          "GENUS": "Caretta"
+        "matched": true,
+        "col_id": "69BHK",
+        "usage_status": "accepted",
+        "normalized_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Chordata"
+          ],
+          [
+            "SUBPHYLUM",
+            "Vertebrata"
+          ],
+          [
+            "CLASS",
+            "Reptilia"
+          ],
+          [
+            "ORDER",
+            "Testudines"
+          ],
+          [
+            "SUBORDER",
+            "Cryptodira"
+          ],
+          [
+            "SUPERFAMILY",
+            "Chelonioidea"
+          ],
+          [
+            "FAMILY",
+            "Cheloniidae"
+          ],
+          [
+            "GENUS",
+            "Caretta"
+          ]
+        ],
+        "synonyms": [
+          "Chelonia caretta",
+          "Testudo caretta",
+          "Thalassochelys caretta",
+          "Caouana elongata",
+          "Caretta atra",
+          "Caretta caretta",
+          "Caretta cephalo",
+          "Caretta gigas",
+          "Caretta nasicornis",
+          "Caretta nasuta"
+        ],
+        "vernaculars": {
+          "tr": [
+            "Adi Deniz Kaplumbağası",
+            "Caretta caretta",
+            "deniz kaplumbagasi",
+            "deniz kaplumbağası",
+            "iribasli deniz kamlumbagasi",
+            "iribaşlı deniz kaplumbağası",
+            "İribaş Deniz Kaplumbağası",
+            "İribaşlı deniz kaplumbağası"
+          ],
+          "en": [
+            "Atlantic Loggerhead Sea Turtle",
+            "Common Loggerhead Turtle",
+            "Indo-Pacific Loggerhead Sea Turtle",
+            "Loggerhead",
+            "Loggerhead (Sea) Turtle",
+            "Loggerhead Seaturtle",
+            "loggerhead turtle"
+          ],
+          "pt": [
+            "Avó-de-Aruanã",
+            "Cabeça-Grande",
+            "Cabeçuda",
+            "Careba Amarela",
+            "Careba-Amarela",
+            "Careba-Dura",
+            "Carebadura",
+            "Tartaruga",
+            "Tartaruga Cabeçuda",
+            "Tartaruga Comum",
+            "Tartaruga Vermelha",
+            "Tartaruga-Amarela",
+            "Tartaruga-Avó",
+            "Tartaruga-Cabeçuda",
+            "Tartaruga-Carei",
+            "Tartaruga-Marinha-Comum",
+            "Tartaruga-Mestiça",
+            "Tartaruga-boba",
+            "Tartaruga-comum",
+            "Tartatura-Meio-Pente"
+          ],
+          "es": [
+            "Caguama",
+            "Tortuga Cabezona",
+            "Tortuga Careta",
+            "Tortuga Comun",
+            "Tortuga caguama",
+            "Tortuga-marina caguama",
+            "tortuga boba"
+          ],
+          "fr": [
+            "Tortue Grosse Tête",
+            "caouanne",
+            "tortue Caouanne"
+          ],
+          "de": [
+            "Unechte Karette",
+            "Unechte Karettschildkröte"
+          ],
+          "it": [
+            "tartaruga caretta",
+            "tartaruga comune",
+            "tartaruga marina"
+          ],
+          "ru": [
+            "Головастая морская черепаха",
+            "Головастая черепаха",
+            "Логгерхед",
+            "или головастая черепаха"
+          ],
+          "ar": [
+            "الحَنْفَاء",
+            "اللجأة مُكتَّلة الرأس",
+            "سلحفاة بحرية ضخمة الرأس",
+            "سلحفاة حنفاء",
+            "سلحفاة ضخمة الرأس"
+          ],
+          "ja": [
+            "アカウミガメ"
+          ],
+          "zh": [
+            "紅海龜",
+            "红海龟",
+            "蠵龜",
+            "赤蠵龜",
+            "赤蠵龜巨型亞種"
+          ]
         },
-        "vernacular_names_en": [
-          "Atlantic Loggerhead Sea Turtle",
-          "Common Loggerhead Turtle",
-          "Indo-Pacific Loggerhead Sea Turtle",
-          "Loggerhead",
-          "Loggerhead (Sea) Turtle",
-          "Loggerhead (sea) Turtle",
-          "Loggerhead Sea Turtle",
-          "Loggerhead Seaturtle",
-          "Loggerhead Turtle"
-        ],
-        "vernacular_names_tr": [
-          "Adi Deniz Kaplumbağası",
-          "Caretta caretta"
-        ],
-        "iucn_red_list_category": "VULNERABLE",
-        "habitats": [
-          "MARINHO"
-        ],
         "distributions": [
-          "Africa",
-          "Australia",
-          "Caribbean",
-          "East Pacific",
-          "Eastern Atlantic Ocean",
-          "Europe & Northern Asia (excluding China)",
-          "Indo-West Pacific",
-          "Middle America",
-          "North America",
-          "Oceania",
-          "South America",
-          "Southern Asia",
-          "Western Atlantic Ocean",
           "Nesting:",
-          "Global",
           "North West Atlantic",
           "European Marine Waters",
           "Mediterranean Sea",
+          "Wimereux",
+          "Belgian Exclusive Economic Zone",
           "Gulf of Maine",
+          "New Zealand Exclusive Economic Zone",
           "Gulf of Mexico",
-          "Portuguese Exclusive Economic Zone (Azores)",
-          "Western Indian Ocean",
-          "OSPAR Region IV",
-          "OSPAR Region V",
-          "PacÌfico",
-          "Manaure | Riohacha",
-          "AE"
+          "Irish Exclusive economic Zone"
         ]
       },
       "wikidata": {
         "status": 200,
         "qid": "Q192095",
+        "crosswalk_ids": {
+          "col": "69BHK",
+          "gbif": "8894817",
+          "iucn": "3897",
+          "pbdb": "173404"
+        },
         "label_en": "loggerhead sea turtle",
         "label_tr": "Caretta caretta",
         "desc_en": "species of turtle",
-        "desc_tr": "deniz kaplumbağası türü",
         "iucn_status": "vulnerable",
-        "habitats": [],
-        "time_periods": []
+        "habitats": []
+      },
+      "iucn_gbif": {
+        "status": 200,
+        "gbif_usage_key": 8894817,
+        "iucn_category": "VULNERABLE",
+        "iucn_taxon_id": "3897",
+        "iucn_citation": "Casale, P. & Tucker, A.D. 2017. Caretta caretta (Linnaeus, 1758). The IUCN Red List of Threatened Species 2017: https://doi.org/10.2305/IUCN.UK.2017-2.RLTS.T3897A119333622.en"
       },
       "globi": {
         "status": 200,
-        "interaction_count": 50,
-        "sample_interactions": [
+        "animalia_interactions": 20,
+        "rejected_non_animal_targets": 12,
+        "sample": [
           {
             "source": "Caretta caretta",
-            "interaction_type": "interactsWith",
-            "target": "Chelonibia testudinaria",
+            "relationship_type": "PARASITISM",
+            "target": "Anisakis pegreffii",
             "citation": null
           },
           {
             "source": "Caretta caretta",
-            "interaction_type": "interactsWith",
-            "target": "IZ.111064",
+            "relationship_type": "PARASITISM",
+            "target": "Ozobranchus margoi",
             "citation": null
           },
           {
             "source": "Caretta caretta",
-            "interaction_type": "interactsWith",
-            "target": "IZ.111056",
+            "relationship_type": "PARASITISM",
+            "target": "Plesiochorus cymbiformis",
             "citation": null
           },
           {
             "source": "Caretta caretta",
-            "interaction_type": "interactsWith",
-            "target": "IZ.111063",
+            "relationship_type": "PARASITISM",
+            "target": "Sulcascaris sulcata",
             "citation": null
           },
           {
             "source": "Caretta caretta",
-            "interaction_type": "interactsWith",
-            "target": "IZ.111065",
+            "relationship_type": "PARASITISM",
+            "target": "Neospirorchis pricei",
             "citation": null
           },
           {
             "source": "Caretta caretta",
-            "interaction_type": "interactsWith",
-            "target": "IZ.111055",
-            "citation": null
-          },
-          {
-            "source": "Caretta caretta",
-            "interaction_type": "interactsWith",
-            "target": "Chelonibiidae",
-            "citation": null
-          },
-          {
-            "source": "Caretta caretta",
-            "interaction_type": "interactsWith",
-            "target": "Cirripedia",
-            "citation": null
-          },
-          {
-            "source": "Caretta caretta",
-            "interaction_type": "interactsWith",
-            "target": "Sargassum",
-            "citation": null
-          },
-          {
-            "source": "Caretta caretta",
-            "interaction_type": "interactsWith",
-            "target": "Crustacea",
+            "relationship_type": "PARASITISM",
+            "target": "Hapalotrema mistroides",
             "citation": null
           }
+        ]
+      },
+      "mangal": {
+        "status": 200,
+        "matched": true,
+        "taxonomy_id": 4457,
+        "interactions": 6,
+        "methods": [
+          "model"
         ]
       },
       "pbdb": {
         "taxon_status": 200,
         "occ_status": 200,
-        "taxa_found": 1,
-        "occurrences_found": 6,
-        "intervals": [
-          {
-            "name": "Calabrian",
-            "early_ma": 1.8,
-            "late_ma": 0.774
-          },
-          {
-            "name": "Holocene",
-            "early_ma": 0.0117,
-            "late_ma": 0
-          },
-          {
-            "name": "Late Pleistocene",
-            "early_ma": 0.129,
-            "late_ma": 0.0117
-          },
-          {
-            "name": "Irvingtonian",
-            "early_ma": 1.4,
-            "late_ma": 0.21
-          }
+        "normalized_pbdb_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Chordata"
+          ],
+          [
+            "SUBPHYLUM",
+            "Vertebrata"
+          ],
+          [
+            "SUPERCLASS",
+            "Gnathostomata"
+          ],
+          [
+            "CLASS",
+            "Osteichthyes"
+          ],
+          [
+            "SUBCLASS",
+            "Sarcopterygii"
+          ],
+          [
+            "ORDER",
+            "Testudines"
+          ],
+          [
+            "SUBORDER",
+            "Cryptodira"
+          ],
+          [
+            "SUPERFAMILY",
+            "Chelonioidea"
+          ],
+          [
+            "FAMILY",
+            "Cheloniidae"
+          ],
+          [
+            "SUBFAMILY",
+            "Carettinae"
+          ],
+          [
+            "GENUS",
+            "Caretta"
+          ]
         ],
-        "regions": [],
-        "environments": [
-          "marine",
-          "estuary/bay",
-          "\"channel\"",
-          "marine indet.",
-          "cave"
-        ],
-        "references": [
-          "Australian Heritage Commission. 1986. Tropical Rainforests of North Queensland: Their Conservation Significance. Special Australian Heritage Publication, Series 3",
-          "P. A. Meylan. 1995. Pleistocene amphibians and reptiles from the Leisey Shell Pit, Hillsborough County, Florida. Bulletin of the Florida Museum of Natural History 37(9):273-297",
-          "O. P. Hay. 1917. Vertebrata mostly from Stratum No. 3, at Vero, Florida, together with descriptions of new species. Florida State Geological Survey Annual Report 9:43-68",
-          "G. S. Morgan and R. W. Portell. 1996. The Tucker Borrow Pit: Paleontology and Stratigraphy of a Plio-Pleistocene fossil site in Brevard County, Florida. Papers in Florida Paleontology 7:1-22",
-          "M. A. Mannino, S. Talamo, and A. Tagliacozzo, I. Fiore, O. Nehlich, M. Piperno, S. Tusa, C. Collina, R. Di Salvo, V. Schimmenti, M. P. Richards. 2015. Climate-driven environmental changes around 8,200 years ago favoured increases in cetacean strandings and Mediterranean hunter-gatherers exploited them. Scientific Reports 5:16288"
-        ]
+        "occurrences_found": 6
       }
     },
-    "Ursus arctos": {
+    "Panthera uncia": {
       "is_extinct": false,
-      "gbif": {
+      "col_xr": {
         "status": 200,
-        "usageKey": 2433433,
-        "matchType": "EXACT",
-        "scientificName": "Ursus arctos Linnaeus, 1758",
-        "canonicalName": "Ursus arctos",
-        "rank": "SPECIES",
-        "hierarchy": {
-          "KINGDOM": "Animalia",
-          "PHYLUM": "Chordata",
-          "CLASS": "Mammalia",
-          "ORDER": "Carnivora",
-          "FAMILY": "Ursidae",
-          "GENUS": "Ursus"
+        "matched": true,
+        "col_id": "4CGXT",
+        "usage_status": "accepted",
+        "normalized_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Chordata"
+          ],
+          [
+            "SUBPHYLUM",
+            "Vertebrata"
+          ],
+          [
+            "CLASS",
+            "Mammalia"
+          ],
+          [
+            "SUBCLASS",
+            "Theria"
+          ],
+          [
+            "ORDER",
+            "Carnivora"
+          ],
+          [
+            "SUBORDER",
+            "Feliformia"
+          ],
+          [
+            "FAMILY",
+            "Felidae"
+          ],
+          [
+            "SUBFAMILY",
+            "Pantherinae"
+          ],
+          [
+            "GENUS",
+            "Panthera"
+          ]
+        ],
+        "synonyms": [
+          "Felis uncia",
+          "Panthera unica",
+          "Uncia uncia",
+          "Felis irbis",
+          "Felis uncioides",
+          "Panthera uncia"
+        ],
+        "vernaculars": {
+          "tr": [
+            "Kar parsı",
+            "kar leoparı"
+          ],
+          "es": [
+            "Leopardo de las nieves",
+            "Pantera de la Nieves",
+            "pantera de las nieves"
+          ],
+          "it": [
+            "Leopardo delle nevi"
+          ],
+          "pt": [
+            "Leopardo-das-neves"
+          ],
+          "fr": [
+            "Léopard des neiges",
+            "Once",
+            "Panthère des neiges",
+            "panthère de neige"
+          ],
+          "en": [
+            "Ounce",
+            "Snow Leopard"
+          ],
+          "de": [
+            "Schneeleopard"
+          ],
+          "ru": [
+            "Snezhniy bars",
+            "Снежный барс",
+            "Снежный леопард"
+          ],
+          "zh": [
+            "Xue bào",
+            "艾葉豹",
+            "草豹",
+            "荷葉豹",
+            "雪豹"
+          ],
+          "ar": [
+            "فهد ثلجي",
+            "نمر الثلوج",
+            "نمر ثلجي",
+            "نَمِرُ الثُّلُوجِ"
+          ],
+          "ja": [
+            "ユキヒョウ"
+          ]
         },
-        "vernacular_names_en": [
-          "Brown Bear",
-          "Brown bear",
-          "Grizzly Bear",
-          "Kodiak Bear",
-          "brown bear"
-        ],
-        "vernacular_names_tr": [
-          "Boz Ayı"
-        ],
-        "iucn_red_list_category": "LEAST_CONCERN",
-        "habitats": [
-          "TERRESTRE"
-        ],
         "distributions": [
           "Europe & Northern Asia (excluding China)",
-          "North America",
           "Southern Asia",
-          "Global",
-          "Flanders",
-          "Corse (Corsica)",
-          "KG",
-          "KZ",
-          "MX",
-          "NO",
-          "Yuganskiy Nature Reserve",
-          "SE",
-          "TJ",
-          "TM",
-          "UA",
-          "UZ"
+          "Global"
         ]
       },
       "wikidata": {
         "status": 200,
-        "qid": "Q36341",
-        "label_en": "brown bear",
-        "label_tr": "Boz ayı",
-        "desc_en": "species of mammal",
-        "desc_tr": "Avrasya ve Kuzey Amerika'da bulunan büyük ayı türü",
-        "iucn_status": "least concern",
+        "qid": "Q30197",
+        "crosswalk_ids": {
+          "col": "4CGXT",
+          "gbif": "5787213",
+          "iucn": "22732",
+          "pbdb": "224097"
+        },
+        "label_en": "snow leopard",
+        "label_tr": "Kar parsı",
+        "desc_en": "large felid native to the mountains of Central and South Asia",
+        "iucn_status": "vulnerable",
         "habitats": [
-          "taiga",
-          "grassland",
-          "shrubland",
-          "wetland",
-          "desert",
-          "forest"
-        ],
-        "time_periods": []
+          "forest",
+          "mountain"
+        ]
+      },
+      "iucn_gbif": {
+        "status": 200,
+        "gbif_usage_key": 2435238,
+        "iucn_category": "VULNERABLE",
+        "iucn_taxon_id": "22732_2",
+        "iucn_citation": null
       },
       "globi": {
         "status": 200,
-        "interaction_count": 50,
-        "sample_interactions": [
+        "animalia_interactions": 35,
+        "rejected_non_animal_targets": 2,
+        "sample": [
           {
-            "source": "Ursus arctos",
-            "interaction_type": "interactsWith",
-            "target": "Canis lupus",
+            "source": "Panthera uncia",
+            "relationship_type": "PARASITISM",
+            "target": "Toxascaris leonina",
             "citation": null
           },
           {
-            "source": "Ursus arctos",
-            "interaction_type": "interactsWith",
-            "target": "With two yearlings",
+            "source": "Panthera uncia",
+            "relationship_type": "PARASITISM",
+            "target": "Toxascaris leonina",
             "citation": null
           },
           {
-            "source": "Ursus arctos",
-            "interaction_type": "interactsWith",
-            "target": "Haliaeetus leucocephalus",
+            "source": "Panthera uncia",
+            "relationship_type": "PREDATION",
+            "target": "Gazella subgutturosa",
             "citation": null
           },
           {
-            "source": "Ursus arctos",
-            "interaction_type": "interactsWith",
-            "target": "Bos bison",
+            "source": "Panthera uncia",
+            "relationship_type": "PREDATION",
+            "target": "Pseudois nayaur",
             "citation": null
           },
           {
-            "source": "Ursus arctos",
-            "interaction_type": "interactsWith",
-            "target": "Megaptera novaeangliae",
+            "source": "Panthera uncia",
+            "relationship_type": "PREDATION",
+            "target": "Przewalskium albirostre",
             "citation": null
           },
           {
-            "source": "Ursus arctos",
-            "interaction_type": "interactsWith",
-            "target": "Marmota caligata",
-            "citation": null
-          },
-          {
-            "source": "Ursus arctos",
-            "interaction_type": "interactsWith",
-            "target": "Pinus sylvestris",
-            "citation": null
-          },
-          {
-            "source": "Ursus arctos",
-            "interaction_type": "interactsWith",
-            "target": "Canis latrans",
-            "citation": null
-          },
-          {
-            "source": "Ursus arctos",
-            "interaction_type": "interactsWith",
-            "target": "Rangifer tarandus",
-            "citation": null
-          },
-          {
-            "source": "Ursus arctos",
-            "interaction_type": "interactsWith",
-            "target": "Cervus canadensis",
+            "source": "Panthera uncia",
+            "relationship_type": "PREDATION",
+            "target": "Canis familiaris",
             "citation": null
           }
         ]
+      },
+      "mangal": {
+        "status": 200,
+        "matched": false,
+        "interactions": 0
       },
       "pbdb": {
         "taxon_status": 200,
         "occ_status": 200,
-        "taxa_found": 1,
-        "occurrences_found": 20,
-        "intervals": [
-          {
-            "name": "Gelasian",
-            "early_ma": 2.58,
-            "late_ma": 0.774
-          },
-          {
-            "name": "Pleistocene",
-            "early_ma": 2.58,
-            "late_ma": 0
-          },
-          {
-            "name": "Middle Pleistocene",
-            "early_ma": 0.774,
-            "late_ma": 0.129
-          },
-          {
-            "name": "Late Pleistocene",
-            "early_ma": 0.129,
-            "late_ma": 0.0117
-          },
-          {
-            "name": "Early Pleistocene",
-            "early_ma": 2.58,
-            "late_ma": 0.774
-          }
+        "normalized_pbdb_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Chordata"
+          ],
+          [
+            "SUBPHYLUM",
+            "Vertebrata"
+          ],
+          [
+            "SUPERCLASS",
+            "Gnathostomata"
+          ],
+          [
+            "CLASS",
+            "Osteichthyes"
+          ],
+          [
+            "SUBCLASS",
+            "Sarcopterygii"
+          ],
+          [
+            "INFRAORDER",
+            "Cynodontia"
+          ],
+          [
+            "SUPERFAMILY",
+            "Feloidea"
+          ],
+          [
+            "FAMILY",
+            "Felidae"
+          ],
+          [
+            "SUBFAMILY",
+            "Felinae"
+          ],
+          [
+            "GENUS",
+            "Panthera"
+          ]
         ],
-        "regions": [],
-        "environments": [
-          "terrestrial",
-          "cave",
-          "terrestrial indet.",
-          "fluvial indet.",
-          "marginal marine indet."
-        ],
-        "references": [
-          "B. Howe, C. Arambourg, and L. C. Briggs. 1967. The Palaeolithic of Tangier, Morocco. Harvard University Bulletin 22",
-          "D Janossy. 1977. New microstratigraphic horizons in the vertebrate chronology of the Hungarian Pleistocene. Foldrajzi Kozlemenyek 107(1-3):161-174",
-          "M. C. Stiner, G. Arsebuk, and F. C. Howell. 1996. Cave bears and paleolithic artifacts in Yarimburgaz Cave, Turkey: Dissecting a palimpsest. Geoarchaeology 11(4):279-327",
-          "M. Bon, G. Piccoli, and B. Sala. 1991. I giacimenti Quaternari di vertebrati fossili nell'Italia Nord-Orientale. Memorie degli Instituti di Geologia e Mineralogia dell'Universita di Padova 47:185-231",
-          "H.-D. Kahlke. 1958. Die jungpleistozänen Säugetierfaunen aus dem Travertingebiet von Taubach-Weimar-Ehringsdorf (The Early Plestocene mammalian fauna from the travetin-area of Taubach-Weimar-Ehringsdorf). Alt-Thüringen 3:97-130"
-        ]
+        "occurrences_found": 1
       }
     },
     "Tyrannosaurus rex": {
       "is_extinct": true,
-      "gbif": {
+      "col_xr": {
         "status": 200,
-        "usageKey": 4822633,
-        "matchType": "EXACT",
-        "scientificName": "Tyrannosaurus rex Osborn, 1905",
-        "canonicalName": "Tyrannosaurus rex",
-        "rank": "SPECIES",
-        "hierarchy": {
-          "KINGDOM": "Animalia",
-          "PHYLUM": "Chordata",
-          "CLASS": null,
-          "ORDER": null,
-          "FAMILY": "Tyrannosauridae",
-          "GENUS": "Tyrannosaurus"
+        "matched": true,
+        "col_id": "TPJ7K",
+        "usage_status": "provisionally accepted",
+        "normalized_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Chordata"
+          ],
+          [
+            "SUBPHYLUM",
+            "Vertebrata"
+          ],
+          [
+            "SUPERORDER",
+            "Dinosauria"
+          ],
+          [
+            "ORDER",
+            "Saurischia"
+          ],
+          [
+            "FAMILY",
+            "Tyrannosauridae"
+          ],
+          [
+            "GENUS",
+            "Tyrannosaurus"
+          ]
+        ],
+        "synonyms": [
+          "Albertosaurus megagracilis",
+          "Dinotyrannus megagracilis"
+        ],
+        "vernaculars": {
+          "it": [
+            "Tirannosauro"
+          ],
+          "es": [
+            "Tiranosaurio",
+            "Tiranosaurio rex"
+          ],
+          "pt": [
+            "Tiranossauro"
+          ],
+          "tr": [
+            "Tiranozor"
+          ],
+          "ru": [
+            "Тиранноза́вр",
+            "Тираннозавр"
+          ],
+          "ar": [
+            "التيرانوصوروس ركس"
+          ],
+          "ja": [
+            "ティラノサウルス・レックス"
+          ],
+          "zh": [
+            "暴龍"
+          ]
         },
-        "vernacular_names_en": [
-          "tyrant lizard king"
-        ],
-        "vernacular_names_tr": [
-          "Tiranozor"
-        ],
-        "iucn_red_list_category": "NOT_EVALUATED",
-        "habitats": [],
         "distributions": []
       },
       "wikidata": {
         "status": 200,
         "qid": "Q13098211",
+        "crosswalk_ids": {
+          "gbif": "4822633",
+          "pbdb": "54833"
+        },
         "label_en": "Tyrannosaurus rex",
         "label_tr": null,
         "desc_en": "large carnivorous species of dinosaur, one of the most popular species of fossil taxa known by the general public",
-        "desc_tr": null,
         "iucn_status": null,
-        "habitats": [],
-        "time_periods": []
+        "habitats": []
+      },
+      "iucn_gbif": {
+        "status": 200,
+        "gbif_usage_key": 4822633,
+        "iucn_category": "EXTINCT",
+        "iucn_taxon_id": null,
+        "iucn_citation": null
       },
       "globi": {
         "status": 200,
-        "interaction_count": 10,
-        "sample_interactions": [
+        "animalia_interactions": 1,
+        "rejected_non_animal_targets": 0,
+        "sample": [
           {
             "source": "Tyrannosaurus rex",
-            "interaction_type": "coOccursWith",
-            "target": "Dinosauria",
-            "citation": null
-          },
-          {
-            "source": "Tyrannosaurus rex",
-            "interaction_type": "coOccursWith",
-            "target": "Theropoda",
-            "citation": null
-          },
-          {
-            "source": "Tyrannosaurus rex",
-            "interaction_type": "eats",
-            "target": "Edmontosaurus",
-            "citation": null
-          },
-          {
-            "source": "Tyrannosaurus rex",
-            "interaction_type": "eats",
-            "target": "Triceratops",
-            "citation": null
-          },
-          {
-            "source": "Tyrannosaurus rex",
-            "interaction_type": "eats",
-            "target": "unidentified",
-            "citation": null
-          },
-          {
-            "source": "Tyrannosaurus rex",
-            "interaction_type": "interactsWith",
-            "target": "VPPU.012463",
-            "citation": null
-          },
-          {
-            "source": "Tyrannosaurus rex",
-            "interaction_type": "interactsWith",
-            "target": "VP.001897",
-            "citation": null
-          },
-          {
-            "source": "Tyrannosaurus rex",
-            "interaction_type": "preysOn",
-            "target": "Edmontosaurus",
-            "citation": null
-          },
-          {
-            "source": "Tyrannosaurus rex",
-            "interaction_type": "preysOn",
+            "relationship_type": "PREDATION",
             "target": "Claosaurus annectens",
-            "citation": null
-          },
-          {
-            "source": "Tyrannosaurus rex",
-            "interaction_type": "preysOn",
-            "target": "Dinosauria",
             "citation": null
           }
         ]
+      },
+      "mangal": {
+        "status": 200,
+        "matched": false,
+        "interactions": 0
       },
       "pbdb": {
         "taxon_status": 200,
         "occ_status": 200,
-        "taxa_found": 1,
-        "occurrences_found": 20,
-        "intervals": [
-          {
-            "name": "Campanian",
-            "early_ma": 83.6,
-            "late_ma": 72.2
-          },
-          {
-            "name": "Late Maastrichtian",
-            "early_ma": 72.2,
-            "late_ma": 66
-          },
-          {
-            "name": "Late Campanian",
-            "early_ma": 83.6,
-            "late_ma": 72.2
-          },
-          {
-            "name": "Lancian",
-            "early_ma": 72.2,
-            "late_ma": 66
-          },
-          {
-            "name": "Maastrichtian",
-            "early_ma": 72.2,
-            "late_ma": 66
-          }
+        "normalized_pbdb_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Chordata"
+          ],
+          [
+            "SUBPHYLUM",
+            "Vertebrata"
+          ],
+          [
+            "SUPERCLASS",
+            "Gnathostomata"
+          ],
+          [
+            "CLASS",
+            "Osteichthyes"
+          ],
+          [
+            "SUBCLASS",
+            "Sarcopterygii"
+          ],
+          [
+            "SUPERFAMILY",
+            "Tyrannosauroidea"
+          ],
+          [
+            "FAMILY",
+            "Tyrannosauridae"
+          ],
+          [
+            "SUBFAMILY",
+            "Tyrannosaurinae"
+          ],
+          [
+            "TRIBE",
+            "Tyrannosaurini"
+          ],
+          [
+            "GENUS",
+            "Tyrannosaurus"
+          ]
         ],
-        "regions": [],
-        "environments": [
-          "terrestrial",
-          "\"channel\"",
-          "terrestrial indet.",
-          "channel lag",
-          "\"floodplain\""
-        ],
-        "references": [
-          "D. A. Eberth, P. J. Currie, and D. B. Brinkman, M. J. Ryan, D. R. Braman, J. D. Gardner, V. D. Lam, D. N. Spivak, A. G. Neuman. 2001. Alberta's dinosaurs and other fossil vertebrates: Judith River and Edmonton groups (Campanian-Maastrichtian). In C. L. Hill (ed), Society of Vertebrate Paleontology, 61st Annual Meeting, Bozeman. Guidebook for the Field Trips: Mesozoic and Cenozoic Paleontology in the Western Plains and Rocky Mountains, Museum of the Rockies Occasional Paper 3:49-75",
-          "D. A. Russell. 1970. Tyrannosaurs from the Late Cretaceous of western Canada. National Museum of Natural Sciences, Publications in Paleontology 1:1-34",
-          "J. M. Wood, R.G. Thomas, and J. Visser. 1988. Fluvial processes and vertebrate taphonomy: the Upper Cretaceous Judith River Formation, south-central Dinosaur Provincial Park, Alberta, Canada. Palaeogeography, Palaeoclimatology, Palaeoecology 66:127-143",
-          "K. Derstler. 1995. The Dragons' Grave: an Edmontosaurus bonebed containing theropod egg shells and juveniles, Lance Formation (uppermost Cretaceous), Niobrara County, Wyoming. Journal of Vertebrate Paleontology 15(3, suppl.):26A",
-          "K. Carpenter. 1979. Vertebrate fauna of the Laramie Formation (Maestrichtian), Weld County, Colorado. Contributions to Geology, University of Wyoming 17(1):37-49"
-        ]
+        "occurrences_found": 15
       }
     },
     "Mammuthus primigenius": {
       "is_extinct": true,
-      "gbif": {
+      "col_xr": {
         "status": 200,
-        "usageKey": 4825833,
-        "matchType": "EXACT",
-        "scientificName": "Mammuthus primigenius (Blumenbach, 1799)",
-        "canonicalName": "Mammuthus primigenius",
-        "rank": "SPECIES",
-        "hierarchy": {
-          "KINGDOM": "Animalia",
-          "PHYLUM": "Chordata",
-          "CLASS": "Mammalia",
-          "ORDER": "Proboscidea",
-          "FAMILY": "Elephantidae",
-          "GENUS": "Mammuthus"
+        "matched": true,
+        "col_id": "QKRYK",
+        "usage_status": "accepted",
+        "normalized_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Chordata"
+          ],
+          [
+            "SUBPHYLUM",
+            "Vertebrata"
+          ],
+          [
+            "CLASS",
+            "Mammalia"
+          ],
+          [
+            "SUBCLASS",
+            "Theria"
+          ],
+          [
+            "ORDER",
+            "Proboscidea"
+          ],
+          [
+            "FAMILY",
+            "Elephantidae"
+          ],
+          [
+            "GENUS",
+            "Mammuthus"
+          ]
+        ],
+        "synonyms": [
+          "Elephas primigenius"
+        ],
+        "vernaculars": {
+          "de": [
+            "Fellmammut",
+            "Wollhaarmammut",
+            "Wollmammut"
+          ],
+          "ru": [
+            "Mammontokovast",
+            "Шерстистый мамонт"
+          ],
+          "fr": [
+            "Mammouth",
+            "Mammouth laineux"
+          ],
+          "it": [
+            "Mammut lanoso"
+          ],
+          "es": [
+            "Mamut lanudo"
+          ],
+          "pt": [
+            "Mamute-lanoso",
+            "Mamute-lanudo"
+          ],
+          "tr": [
+            "Tüylü Mamut"
+          ],
+          "en": [
+            "Woolly Mammoth",
+            "Wooly mammoth"
+          ],
+          "ar": [
+            "الماموث الصُوفي",
+            "ماموث صوفي"
+          ],
+          "zh": [
+            "真猛瑪象"
+          ]
         },
-        "vernacular_names_en": [
-          "Woolly Mammoth",
-          "Wooly mammoth",
-          "wooly mammoth"
-        ],
-        "vernacular_names_tr": [
-          "Tüylü Mamut"
-        ],
-        "iucn_red_list_category": "NOT_EVALUATED",
-        "habitats": [],
         "distributions": []
       },
       "wikidata": {
         "status": 200,
         "qid": "Q3699044",
+        "crosswalk_ids": {
+          "gbif": "4825833",
+          "pbdb": "47880"
+        },
         "label_en": "Woolly Mammoth",
         "label_tr": "Tüylü mamut",
         "desc_en": "extinct species of mammoth (Mammuthus)",
-        "desc_tr": "tüylü mamut",
         "iucn_status": null,
-        "habitats": [],
-        "time_periods": []
+        "habitats": []
+      },
+      "iucn_gbif": {
+        "status": 200,
+        "gbif_usage_key": 4825833,
+        "iucn_category": "EXTINCT",
+        "iucn_taxon_id": null,
+        "iucn_citation": null
       },
       "globi": {
         "status": 200,
-        "interaction_count": 12,
-        "sample_interactions": [
+        "animalia_interactions": 8,
+        "rejected_non_animal_targets": 3,
+        "sample": [
           {
             "source": "Mammuthus primigenius",
-            "interaction_type": "preyedUponBy",
+            "relationship_type": "PREDATION",
             "target": "Homo sapiens",
             "citation": null
           },
           {
             "source": "Mammuthus primigenius",
-            "interaction_type": "preyedUponBy",
+            "relationship_type": "PREDATION",
             "target": "Vulpes lagopus",
             "citation": null
           },
           {
             "source": "Mammuthus primigenius",
-            "interaction_type": "preyedUponBy",
+            "relationship_type": "PREDATION",
             "target": "Ursus arctos",
             "citation": null
           },
           {
             "source": "Mammuthus primigenius",
-            "interaction_type": "preyedUponBy",
+            "relationship_type": "PREDATION",
             "target": "Gulo gulo",
             "citation": null
           },
           {
             "source": "Mammuthus primigenius",
-            "interaction_type": "preyedUponBy",
+            "relationship_type": "PREDATION",
             "target": "Canis lupus",
             "citation": null
           },
           {
             "source": "Mammuthus primigenius",
-            "interaction_type": "preyedUponBy",
+            "relationship_type": "PREDATION",
             "target": "Lynx lynx",
-            "citation": null
-          },
-          {
-            "source": "Mammuthus primigenius",
-            "interaction_type": "preyedUponBy",
-            "target": "Panthera spelaea",
-            "citation": null
-          },
-          {
-            "source": "Mammuthus primigenius",
-            "interaction_type": "preyedUponBy",
-            "target": "Crocuta crocuta",
-            "citation": null
-          },
-          {
-            "source": "Mammuthus primigenius",
-            "interaction_type": "preyedUponBy",
-            "target": "Vulpes vulpes",
-            "citation": null
-          },
-          {
-            "source": "Mammuthus primigenius",
-            "interaction_type": "eats",
-            "target": "Bryophyta",
             "citation": null
           }
         ]
       },
+      "mangal": {
+        "status": 200,
+        "matched": false,
+        "interactions": 0
+      },
       "pbdb": {
         "taxon_status": 200,
         "occ_status": 200,
-        "taxa_found": 1,
-        "occurrences_found": 20,
-        "intervals": [
-          {
-            "name": "Messinian",
-            "early_ma": 7.246,
-            "late_ma": 2.58
-          },
-          {
-            "name": "Irvingtonian",
-            "early_ma": 1.4,
-            "late_ma": 0.21
-          },
-          {
-            "name": "Late Pleistocene",
-            "early_ma": 0.129,
-            "late_ma": 0.0117
-          },
-          {
-            "name": "Pleistocene",
-            "early_ma": 2.58,
-            "late_ma": 0.0117
-          },
-          {
-            "name": "Middle Pleistocene",
-            "early_ma": 0.774,
-            "late_ma": 0.0117
-          }
+        "normalized_pbdb_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Chordata"
+          ],
+          [
+            "SUBPHYLUM",
+            "Vertebrata"
+          ],
+          [
+            "SUPERCLASS",
+            "Gnathostomata"
+          ],
+          [
+            "CLASS",
+            "Osteichthyes"
+          ],
+          [
+            "SUBCLASS",
+            "Sarcopterygii"
+          ],
+          [
+            "INFRAORDER",
+            "Cynodontia"
+          ],
+          [
+            "SUPERFAMILY",
+            "Elephantoidea"
+          ],
+          [
+            "FAMILY",
+            "Elephantidae"
+          ],
+          [
+            "SUBFAMILY",
+            "Elephantinae"
+          ],
+          [
+            "TRIBE",
+            "Elephantini"
+          ],
+          [
+            "GENUS",
+            "Mammuthus"
+          ]
         ],
-        "regions": [],
-        "environments": [
-          "terrestrial",
-          "terrestrial indet.",
-          "marine indet.",
-          "loess",
-          "fluvial indet."
-        ],
-        "references": [
-          "C. L. Hill. 2001. Pleistocene mammals of Montana and their geologic context. Museum of the Rockies Occasional Paper 3:127-144",
-          "E. Nielsen, C. S. Churcher, and G. E. Lammers. 1988. A woolly mammoth (Proboscidea, Mammuthus primigenius) molar from the Hudson Bay Lowland of Manitoba. Canadian Journal of Earth Sciences 25(6):933-938",
-          "C. R. Harington. 1990. Vertebrates of the Last Interglaciation in Canada: A Review, with New Data. Geographie physique et Quaternaire 44(3)",
-          "G. R. Coope and A. M. Lister. 1987. Late-glacial mammoth skeletons from Condover, Shropshire, England. Nature 330:472-474",
-          "W. Lang. 1979. Ein pleistozaner Bisonschadel aus der Niederterasse der Stever bei Haltern/Westfalen. Aufschluss Vereinigung der Freunde der Mineralogie und Geologie 30:266-268"
-        ]
+        "occurrences_found": 15
       }
     },
     "Smilodon fatalis": {
       "is_extinct": true,
-      "gbif": {
+      "col_xr": {
         "status": 200,
-        "usageKey": 5847305,
-        "matchType": "EXACT",
-        "scientificName": "Smilodon fatalis (Leidy, 1868)",
-        "canonicalName": "Smilodon fatalis",
-        "rank": "SPECIES",
-        "hierarchy": {
-          "KINGDOM": "Animalia",
-          "PHYLUM": "Chordata",
-          "CLASS": "Mammalia",
-          "ORDER": "Carnivora",
-          "FAMILY": "Felidae",
-          "GENUS": "Smilodon"
-        },
-        "vernacular_names_en": [],
-        "vernacular_names_tr": [],
-        "iucn_red_list_category": "NOT_EVALUATED",
-        "habitats": [],
-        "distributions": []
+        "matched": false
       },
       "wikidata": {
         "status": 200,
         "qid": "Q1956565",
+        "crosswalk_ids": {
+          "gbif": "5847305",
+          "pbdb": "51613"
+        },
         "label_en": "Smilodon fatalis",
         "label_tr": null,
         "desc_en": "species of mammal",
-        "desc_tr": null,
         "iucn_status": null,
-        "habitats": [],
-        "time_periods": [
-          "Pleistocene"
-        ]
+        "habitats": []
+      },
+      "iucn_gbif": {
+        "status": 200,
+        "gbif_usage_key": 9475553,
+        "iucn_category": "EXTINCT",
+        "iucn_taxon_id": null,
+        "iucn_citation": null
       },
       "globi": {
         "status": 200,
-        "interaction_count": 1,
-        "sample_interactions": [
-          {
-            "source": "Felis fatalis",
-            "interaction_type": "coOccursWith",
-            "target": "Homo",
-            "citation": null
-          }
-        ]
+        "animalia_interactions": 0,
+        "rejected_non_animal_targets": 0,
+        "sample": []
+      },
+      "mangal": {
+        "status": 200,
+        "matched": false,
+        "interactions": 0
       },
       "pbdb": {
         "taxon_status": 200,
         "occ_status": 200,
-        "taxa_found": 1,
-        "occurrences_found": 20,
-        "intervals": [
-          {
-            "name": "Gelasian",
-            "early_ma": 2.58,
-            "late_ma": 0.21
-          },
-          {
-            "name": "Irvingtonian",
-            "early_ma": 1.4,
-            "late_ma": 0.21
-          },
-          {
-            "name": "Pleistocene",
-            "early_ma": 2.58,
-            "late_ma": 0.0117
-          },
-          {
-            "name": "Late Pleistocene",
-            "early_ma": 0.129,
-            "late_ma": 0.0117
-          },
-          {
-            "name": "Middle Pleistocene",
-            "early_ma": 0.774,
-            "late_ma": 0.129
-          }
+        "normalized_pbdb_ranks": [
+          [
+            "DOMAIN",
+            "Eukaryota"
+          ],
+          [
+            "KINGDOM",
+            "Animalia"
+          ],
+          [
+            "PHYLUM",
+            "Chordata"
+          ],
+          [
+            "SUBPHYLUM",
+            "Vertebrata"
+          ],
+          [
+            "SUPERCLASS",
+            "Gnathostomata"
+          ],
+          [
+            "CLASS",
+            "Osteichthyes"
+          ],
+          [
+            "SUBCLASS",
+            "Sarcopterygii"
+          ],
+          [
+            "INFRAORDER",
+            "Cynodontia"
+          ],
+          [
+            "SUPERFAMILY",
+            "Feloidea"
+          ],
+          [
+            "FAMILY",
+            "Felidae"
+          ],
+          [
+            "SUBFAMILY",
+            "Machairodontinae"
+          ],
+          [
+            "TRIBE",
+            "Smilodontini"
+          ],
+          [
+            "GENUS",
+            "Smilodon"
+          ]
         ],
-        "regions": [],
-        "environments": [
-          "terrestrial",
-          "terrestrial indet.",
-          "cave",
-          "marine indet.",
-          "fissure fill"
-        ],
-        "references": [
-          "G. T. Jefferson. 1991. A catalogue of late Quaternary Vertebrates from California: Part Two, Mammals. Natural History Museum of Los Angeles County Technical Reports 7:1-129",
-          "O. Mooser and W. W. Dalquest. 1975. Pleistocene mammals from Aguascalientes, central Mexico. Journal of Mammalogy 56(4):781-820",
-          "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
-          "J. E. Guilday. 1971. The Pleistocene history of the Appalachian mammal fauna. Research Division Monograph, Virginia Polytechnic Institute and State University 4:233-262",
-          "L. D. Martin, C. B. Schultz, and M. R. Schult. 1988. Saber-toothed cats from the Plio-Pleistocene of Nebraska. Transactions of the Nebraska Academy of Sciences 16:53-64"
-        ]
+        "occurrences_found": 15
       }
     }
   }

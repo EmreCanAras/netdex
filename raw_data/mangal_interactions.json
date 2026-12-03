@@ -1,0 +1,1351 @@
+{
+  "matched_taxa_count": 100,
+  "networks_scanned": 217,
+  "edges_count": 84,
+  "edges": [
+    {
+      "network_id": 922,
+      "network_description": "Food web of the Tage estuary",
+      "source_canonical": "Conger conger",
+      "target_canonical": "Engraulis encrasicolus",
+      "type": "predation",
+      "method": null,
+      "direction": "directed",
+      "reference": {
+        "ref_id": 37,
+        "doi": null,
+        "first_author": "l. saldanha",
+        "year": "1980",
+        "bibtex": "@article{saldanha_1980, title = {Estudio Ambiental do Estuario do Tejo}, author = {L. Saldanha}, year = {1980}, publisher = {(CNA/Tejo, Lisbon, 1980)}}"
+      }
+    },
+    {
+      "network_id": 922,
+      "network_description": "Food web of the Tage estuary",
+      "source_canonical": "Conger conger",
+      "target_canonical": "Sardina pilchardus",
+      "type": "predation",
+      "method": null,
+      "direction": "directed",
+      "reference": {
+        "ref_id": 37,
+        "doi": null,
+        "first_author": "l. saldanha",
+        "year": "1980",
+        "bibtex": "@article{saldanha_1980, title = {Estudio Ambiental do Estuario do Tejo}, author = {L. Saldanha}, year = {1980}, publisher = {(CNA/Tejo, Lisbon, 1980)}}"
+      }
+    },
+    {
+      "network_id": 926,
+      "network_description": "Food web of the Costal lagoon",
+      "source_canonical": "Salvelinus alpinus",
+      "target_canonical": "Salmo trutta",
+      "type": "unspecified",
+      "method": null,
+      "direction": "directed",
+      "reference": {
+        "ref_id": 53,
+        "doi": null,
+        "first_author": "yanez-arancibia, alejandro",
+        "year": "1978",
+        "bibtex": "@book{yanez_1978, Author = {Yáñez-Arancibia, Alejandro}, Editor = {Universidad Nacional Autónoma de México, Centro de Ciencias del Mar y Limnología. Ciudad Universitaria, México, D.F. -- 1a ed.},Title = {Taxonomía, ecología y estructura de las comunidades de peces en lagunas costeras con bocas efímeras del Pacífico de México}, Year = {1978}}"
+      }
+    },
+    {
+      "network_id": 927,
+      "network_description": "Food web of the Brackish lagoon",
+      "source_canonical": "Salvelinus alpinus",
+      "target_canonical": "Salmo trutta",
+      "type": "unspecified",
+      "method": null,
+      "direction": "directed",
+      "reference": {
+        "ref_id": 53,
+        "doi": null,
+        "first_author": "yanez-arancibia, alejandro",
+        "year": "1978",
+        "bibtex": "@book{yanez_1978, Author = {Yáñez-Arancibia, Alejandro}, Editor = {Universidad Nacional Autónoma de México, Centro de Ciencias del Mar y Limnología. Ciudad Universitaria, México, D.F. -- 1a ed.},Title = {Taxonomía, ecología y estructura de las comunidades de peces en lagunas costeras con bocas efímeras del Pacífico de México}, Year = {1978}}"
+      }
+    },
+    {
+      "network_id": 930,
+      "network_description": "Food web of the Ross Sea continental shelf ecosystem",
+      "source_canonical": "Hydrurga leptonyx",
+      "target_canonical": "Pygoscelis adeliae",
+      "type": "predation",
+      "method": "literature",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 26,
+        "doi": "10.1098/rstb.2006.1956",
+        "first_author": "walker o smith",
+        "year": "2006",
+        "bibtex": "@article{Smith_2006, doi = {10.1098/rstb.2006.1956}, url = {https://doi.org/10.1098%2Frstb.2006.1956}, year = 2006, month = {jan}, publisher = {The Royal Society}, volume = {362}, number = {1477}, pages = {95--111}, author = {Walker O Smith and David G Ainley and Riccardo Cattaneo-Vietti}, title = {Trophic interactions within the Ross Sea continental shelf ecosystem}, journal = {Philosophical Transactions of the Royal Society B: Biological Sciences}}"
+      }
+    },
+    {
+      "network_id": 1021,
+      "network_description": "Food web in arctic and subarctic marine zones",
+      "source_canonical": "Somniosus microcephalus",
+      "target_canonical": "Phoca vitulina",
+      "type": "predation",
+      "method": "literature",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 56,
+        "doi": "10.14430/arctic3869",
+        "first_author": "m. j. dunbar",
+        "year": "1953",
+        "bibtex": "@article{Dunbar_1953, doi = {10.14430/arctic3869}, url = {https://doi.org/10.14430%2Farctic3869}, year = 1953, month = {jan}, publisher = {The Arctic Institute of North America}, volume = {6}, number = {2}, author = {M.J. Dunbar}, title = {Arctic and Subarctic Marine Ecology: Immediate Problems}, journal = {{ARCTIC}}}"
+      }
+    },
+    {
+      "network_id": 1021,
+      "network_description": "Food web in arctic and subarctic marine zones",
+      "source_canonical": "Somniosus microcephalus",
+      "target_canonical": "Gadus morhua",
+      "type": "predation",
+      "method": "literature",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 56,
+        "doi": "10.14430/arctic3869",
+        "first_author": "m. j. dunbar",
+        "year": "1953",
+        "bibtex": "@article{Dunbar_1953, doi = {10.14430/arctic3869}, url = {https://doi.org/10.14430%2Farctic3869}, year = 1953, month = {jan}, publisher = {The Arctic Institute of North America}, volume = {6}, number = {2}, author = {M.J. Dunbar}, title = {Arctic and Subarctic Marine Ecology: Immediate Problems}, journal = {{ARCTIC}}}"
+      }
+    },
+    {
+      "network_id": 1216,
+      "network_description": "Food web of pelagic communities of small lakes and ponds of the Alford Lake.",
+      "source_canonical": "Salvelinus fontinalis",
+      "target_canonical": "Ameiurus nebulosus",
+      "type": "predation",
+      "method": "literature",
+      "direction": "unknown",
+      "reference": {
+        "ref_id": 15,
+        "doi": "10.1126/science.257.5073.1107",
+        "first_author": "karl havens",
+        "year": "1992",
+        "bibtex": "@article{Havens_1992, doi = {10.1126/science.257.5073.1107}, url = {https://doi.org/10.1126%2Fscience.257.5073.1107}, year = 1992, month = {aug}, publisher = {American Association for the Advancement of Science ({AAAS})}, volume = {257}, number = {5073}, pages = {1107--1109}, author = {K. Havens}, title = {Scale and Structure in Natural Food Webs}, journal = {Science}}"
+      }
+    },
+    {
+      "network_id": 1219,
+      "network_description": "Food web of pelagic communities of small lakes and ponds of the Beaver Lake.",
+      "source_canonical": "Salvelinus fontinalis",
+      "target_canonical": "Salmo trutta",
+      "type": "predation",
+      "method": "literature",
+      "direction": "unknown",
+      "reference": {
+        "ref_id": 15,
+        "doi": "10.1126/science.257.5073.1107",
+        "first_author": "karl havens",
+        "year": "1992",
+        "bibtex": "@article{Havens_1992, doi = {10.1126/science.257.5073.1107}, url = {https://doi.org/10.1126%2Fscience.257.5073.1107}, year = 1992, month = {aug}, publisher = {American Association for the Advancement of Science ({AAAS})}, volume = {257}, number = {5073}, pages = {1107--1109}, author = {K. Havens}, title = {Scale and Structure in Natural Food Webs}, journal = {Science}}"
+      }
+    },
+    {
+      "network_id": 1219,
+      "network_description": "Food web of pelagic communities of small lakes and ponds of the Beaver Lake.",
+      "source_canonical": "Salvelinus fontinalis",
+      "target_canonical": "Ameiurus nebulosus",
+      "type": "predation",
+      "method": "literature",
+      "direction": "unknown",
+      "reference": {
+        "ref_id": 15,
+        "doi": "10.1126/science.257.5073.1107",
+        "first_author": "karl havens",
+        "year": "1992",
+        "bibtex": "@article{Havens_1992, doi = {10.1126/science.257.5073.1107}, url = {https://doi.org/10.1126%2Fscience.257.5073.1107}, year = 1992, month = {aug}, publisher = {American Association for the Advancement of Science ({AAAS})}, volume = {257}, number = {5073}, pages = {1107--1109}, author = {K. Havens}, title = {Scale and Structure in Natural Food Webs}, journal = {Science}}"
+      }
+    },
+    {
+      "network_id": 1219,
+      "network_description": "Food web of pelagic communities of small lakes and ponds of the Beaver Lake.",
+      "source_canonical": "Salmo trutta",
+      "target_canonical": "Salvelinus fontinalis",
+      "type": "predation",
+      "method": "literature",
+      "direction": "unknown",
+      "reference": {
+        "ref_id": 15,
+        "doi": "10.1126/science.257.5073.1107",
+        "first_author": "karl havens",
+        "year": "1992",
+        "bibtex": "@article{Havens_1992, doi = {10.1126/science.257.5073.1107}, url = {https://doi.org/10.1126%2Fscience.257.5073.1107}, year = 1992, month = {aug}, publisher = {American Association for the Advancement of Science ({AAAS})}, volume = {257}, number = {5073}, pages = {1107--1109}, author = {K. Havens}, title = {Scale and Structure in Natural Food Webs}, journal = {Science}}"
+      }
+    },
+    {
+      "network_id": 1219,
+      "network_description": "Food web of pelagic communities of small lakes and ponds of the Beaver Lake.",
+      "source_canonical": "Salmo trutta",
+      "target_canonical": "Ameiurus nebulosus",
+      "type": "predation",
+      "method": "literature",
+      "direction": "unknown",
+      "reference": {
+        "ref_id": 15,
+        "doi": "10.1126/science.257.5073.1107",
+        "first_author": "karl havens",
+        "year": "1992",
+        "bibtex": "@article{Havens_1992, doi = {10.1126/science.257.5073.1107}, url = {https://doi.org/10.1126%2Fscience.257.5073.1107}, year = 1992, month = {aug}, publisher = {American Association for the Advancement of Science ({AAAS})}, volume = {257}, number = {5073}, pages = {1107--1109}, author = {K. Havens}, title = {Scale and Structure in Natural Food Webs}, journal = {Science}}"
+      }
+    },
+    {
+      "network_id": 1220,
+      "network_description": "Food web of pelagic communities of small lakes and ponds of the BigHope Lake.",
+      "source_canonical": "Salvelinus fontinalis",
+      "target_canonical": "Ameiurus nebulosus",
+      "type": "predation",
+      "method": "literature",
+      "direction": "unknown",
+      "reference": {
+        "ref_id": 15,
+        "doi": "10.1126/science.257.5073.1107",
+        "first_author": "karl havens",
+        "year": "1992",
+        "bibtex": "@article{Havens_1992, doi = {10.1126/science.257.5073.1107}, url = {https://doi.org/10.1126%2Fscience.257.5073.1107}, year = 1992, month = {aug}, publisher = {American Association for the Advancement of Science ({AAAS})}, volume = {257}, number = {5073}, pages = {1107--1109}, author = {K. Havens}, title = {Scale and Structure in Natural Food Webs}, journal = {Science}}"
+      }
+    },
+    {
+      "network_id": 1222,
+      "network_description": "Food web of pelagic communities of small lakes and ponds of the Bridge Brook Lake.",
+      "source_canonical": "Salvelinus fontinalis",
+      "target_canonical": "Ameiurus nebulosus",
+      "type": "predation",
+      "method": "literature",
+      "direction": "unknown",
+      "reference": {
+        "ref_id": 15,
+        "doi": "10.1126/science.257.5073.1107",
+        "first_author": "karl havens",
+        "year": "1992",
+        "bibtex": "@article{Havens_1992, doi = {10.1126/science.257.5073.1107}, url = {https://doi.org/10.1126%2Fscience.257.5073.1107}, year = 1992, month = {aug}, publisher = {American Association for the Advancement of Science ({AAAS})}, volume = {257}, number = {5073}, pages = {1107--1109}, author = {K. Havens}, title = {Scale and Structure in Natural Food Webs}, journal = {Science}}"
+      }
+    },
+    {
+      "network_id": 1225,
+      "network_description": "Food web of pelagic communities of small lakes and ponds of the Cascade Lake.",
+      "source_canonical": "Salvelinus fontinalis",
+      "target_canonical": "Ameiurus nebulosus",
+      "type": "predation",
+      "method": "literature",
+      "direction": "unknown",
+      "reference": {
+        "ref_id": 15,
+        "doi": "10.1126/science.257.5073.1107",
+        "first_author": "karl havens",
+        "year": "1992",
+        "bibtex": "@article{Havens_1992, doi = {10.1126/science.257.5073.1107}, url = {https://doi.org/10.1126%2Fscience.257.5073.1107}, year = 1992, month = {aug}, publisher = {American Association for the Advancement of Science ({AAAS})}, volume = {257}, number = {5073}, pages = {1107--1109}, author = {K. Havens}, title = {Scale and Structure in Natural Food Webs}, journal = {Science}}"
+      }
+    },
+    {
+      "network_id": 1228,
+      "network_description": "Food web of pelagic communities of small lakes and ponds of the Connery Lake.",
+      "source_canonical": "Salvelinus fontinalis",
+      "target_canonical": "Ameiurus nebulosus",
+      "type": "predation",
+      "method": "literature",
+      "direction": "unknown",
+      "reference": {
+        "ref_id": 15,
+        "doi": "10.1126/science.257.5073.1107",
+        "first_author": "karl havens",
+        "year": "1992",
+        "bibtex": "@article{Havens_1992, doi = {10.1126/science.257.5073.1107}, url = {https://doi.org/10.1126%2Fscience.257.5073.1107}, year = 1992, month = {aug}, publisher = {American Association for the Advancement of Science ({AAAS})}, volume = {257}, number = {5073}, pages = {1107--1109}, author = {K. Havens}, title = {Scale and Structure in Natural Food Webs}, journal = {Science}}"
+      }
+    },
+    {
+      "network_id": 1236,
+      "network_description": "Food web of pelagic communities of small lakes and ponds of the Grass Lake.",
+      "source_canonical": "Salvelinus fontinalis",
+      "target_canonical": "Ameiurus nebulosus",
+      "type": "predation",
+      "method": "literature",
+      "direction": "unknown",
+      "reference": {
+        "ref_id": 15,
+        "doi": "10.1126/science.257.5073.1107",
+        "first_author": "karl havens",
+        "year": "1992",
+        "bibtex": "@article{Havens_1992, doi = {10.1126/science.257.5073.1107}, url = {https://doi.org/10.1126%2Fscience.257.5073.1107}, year = 1992, month = {aug}, publisher = {American Association for the Advancement of Science ({AAAS})}, volume = {257}, number = {5073}, pages = {1107--1109}, author = {K. Havens}, title = {Scale and Structure in Natural Food Webs}, journal = {Science}}"
+      }
+    },
+    {
+      "network_id": 1244,
+      "network_description": "Food web of pelagic communities of small lakes and ponds of the Long Lake.",
+      "source_canonical": "Salvelinus fontinalis",
+      "target_canonical": "Ameiurus nebulosus",
+      "type": "predation",
+      "method": "literature",
+      "direction": "unknown",
+      "reference": {
+        "ref_id": 15,
+        "doi": "10.1126/science.257.5073.1107",
+        "first_author": "karl havens",
+        "year": "1992",
+        "bibtex": "@article{Havens_1992, doi = {10.1126/science.257.5073.1107}, url = {https://doi.org/10.1126%2Fscience.257.5073.1107}, year = 1992, month = {aug}, publisher = {American Association for the Advancement of Science ({AAAS})}, volume = {257}, number = {5073}, pages = {1107--1109}, author = {K. Havens}, title = {Scale and Structure in Natural Food Webs}, journal = {Science}}"
+      }
+    },
+    {
+      "network_id": 1245,
+      "network_description": "Food web of pelagic communities of small lakes and ponds of the Loon Lake.",
+      "source_canonical": "Salvelinus fontinalis",
+      "target_canonical": "Ameiurus nebulosus",
+      "type": "predation",
+      "method": "literature",
+      "direction": "unknown",
+      "reference": {
+        "ref_id": 15,
+        "doi": "10.1126/science.257.5073.1107",
+        "first_author": "karl havens",
+        "year": "1992",
+        "bibtex": "@article{Havens_1992, doi = {10.1126/science.257.5073.1107}, url = {https://doi.org/10.1126%2Fscience.257.5073.1107}, year = 1992, month = {aug}, publisher = {American Association for the Advancement of Science ({AAAS})}, volume = {257}, number = {5073}, pages = {1107--1109}, author = {K. Havens}, title = {Scale and Structure in Natural Food Webs}, journal = {Science}}"
+      }
+    },
+    {
+      "network_id": 1252,
+      "network_description": "Food web of pelagic communities of small lakes and ponds of the Rat Lake.",
+      "source_canonical": "Salvelinus fontinalis",
+      "target_canonical": "Salmo trutta",
+      "type": "predation",
+      "method": "literature",
+      "direction": "unknown",
+      "reference": {
+        "ref_id": 15,
+        "doi": "10.1126/science.257.5073.1107",
+        "first_author": "karl havens",
+        "year": "1992",
+        "bibtex": "@article{Havens_1992, doi = {10.1126/science.257.5073.1107}, url = {https://doi.org/10.1126%2Fscience.257.5073.1107}, year = 1992, month = {aug}, publisher = {American Association for the Advancement of Science ({AAAS})}, volume = {257}, number = {5073}, pages = {1107--1109}, author = {K. Havens}, title = {Scale and Structure in Natural Food Webs}, journal = {Science}}"
+      }
+    },
+    {
+      "network_id": 1252,
+      "network_description": "Food web of pelagic communities of small lakes and ponds of the Rat Lake.",
+      "source_canonical": "Salmo trutta",
+      "target_canonical": "Salvelinus fontinalis",
+      "type": "predation",
+      "method": "literature",
+      "direction": "unknown",
+      "reference": {
+        "ref_id": 15,
+        "doi": "10.1126/science.257.5073.1107",
+        "first_author": "karl havens",
+        "year": "1992",
+        "bibtex": "@article{Havens_1992, doi = {10.1126/science.257.5073.1107}, url = {https://doi.org/10.1126%2Fscience.257.5073.1107}, year = 1992, month = {aug}, publisher = {American Association for the Advancement of Science ({AAAS})}, volume = {257}, number = {5073}, pages = {1107--1109}, author = {K. Havens}, title = {Scale and Structure in Natural Food Webs}, journal = {Science}}"
+      }
+    },
+    {
+      "network_id": 1256,
+      "network_description": "Food web of pelagic communities of small lakes and ponds of the Safford Lake.",
+      "source_canonical": "Salvelinus fontinalis",
+      "target_canonical": "Ameiurus nebulosus",
+      "type": "predation",
+      "method": "literature",
+      "direction": "unknown",
+      "reference": {
+        "ref_id": 15,
+        "doi": "10.1126/science.257.5073.1107",
+        "first_author": "karl havens",
+        "year": "1992",
+        "bibtex": "@article{Havens_1992, doi = {10.1126/science.257.5073.1107}, url = {https://doi.org/10.1126%2Fscience.257.5073.1107}, year = 1992, month = {aug}, publisher = {American Association for the Advancement of Science ({AAAS})}, volume = {257}, number = {5073}, pages = {1107--1109}, author = {K. Havens}, title = {Scale and Structure in Natural Food Webs}, journal = {Science}}"
+      }
+    },
+    {
+      "network_id": 1257,
+      "network_description": "Food web of pelagic communities of small lakes and ponds of the Sand Lake.",
+      "source_canonical": "Salvelinus fontinalis",
+      "target_canonical": "Ameiurus nebulosus",
+      "type": "predation",
+      "method": "literature",
+      "direction": "unknown",
+      "reference": {
+        "ref_id": 15,
+        "doi": "10.1126/science.257.5073.1107",
+        "first_author": "karl havens",
+        "year": "1992",
+        "bibtex": "@article{Havens_1992, doi = {10.1126/science.257.5073.1107}, url = {https://doi.org/10.1126%2Fscience.257.5073.1107}, year = 1992, month = {aug}, publisher = {American Association for the Advancement of Science ({AAAS})}, volume = {257}, number = {5073}, pages = {1107--1109}, author = {K. Havens}, title = {Scale and Structure in Natural Food Webs}, journal = {Science}}"
+      }
+    },
+    {
+      "network_id": 1263,
+      "network_description": "Food web of pelagic communities of small lakes and ponds of the Twelfth Tee Lake.",
+      "source_canonical": "Salvelinus fontinalis",
+      "target_canonical": "Ameiurus nebulosus",
+      "type": "predation",
+      "method": "literature",
+      "direction": "unknown",
+      "reference": {
+        "ref_id": 15,
+        "doi": "10.1126/science.257.5073.1107",
+        "first_author": "karl havens",
+        "year": "1992",
+        "bibtex": "@article{Havens_1992, doi = {10.1126/science.257.5073.1107}, url = {https://doi.org/10.1126%2Fscience.257.5073.1107}, year = 1992, month = {aug}, publisher = {American Association for the Advancement of Science ({AAAS})}, volume = {257}, number = {5073}, pages = {1107--1109}, author = {K. Havens}, title = {Scale and Structure in Natural Food Webs}, journal = {Science}}"
+      }
+    },
+    {
+      "network_id": 1522,
+      "network_description": "Food web structure of the subalpine lake Ovre Heimdalsvatn, Norway",
+      "source_canonical": "Mustela erminea",
+      "target_canonical": "Salmo trutta",
+      "type": "predation",
+      "method": "gut content and literature",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 137,
+        "doi": null,
+        "first_author": "larsson",
+        "year": "1978",
+        "bibtex": "@article{larsson1978lake, title={The lake ecosystem of Ovre Heimdalsvatn}, author={Larsson, Petter and Brittain, John E and Lien, Leif and Lillehammer, Albert and Tangen, Karl}, journal={Ecography}, volume={1}, number={2-3}, pages={304--320}, year={1978}, publisher={Wiley Online Library}}"
+      }
+    },
+    {
+      "network_id": 1523,
+      "network_description": "Food web structure of amphibian community within woodland ponds, Edwin S. George Reserve, Michigan",
+      "source_canonical": "Ambystoma maculatum",
+      "target_canonical": "Lithobates sylvaticus",
+      "type": "competition",
+      "method": "field observation, gut content and literature",
+      "direction": "undirected",
+      "reference": {
+        "ref_id": 138,
+        "doi": "10.2307/1935707",
+        "first_author": "wilbur",
+        "year": "1972",
+        "bibtex": "@article{Wilbur_1972, doi = {10.2307/1935707}, url = {https://doi.org/10.2307%2F1935707}, year = 1972, month = {jan}, publisher = {Wiley}, volume = {53}, number = {1}, pages = {3--21}, author = {Henry M. Wilbur}, title = {Competition, Predation, and the Structure of the Ambystoma-Rana Sylvatica Community}, journal = {Ecology}}"
+      }
+    },
+    {
+      "network_id": 1523,
+      "network_description": "Food web structure of amphibian community within woodland ponds, Edwin S. George Reserve, Michigan",
+      "source_canonical": "Ambystoma tigrinum",
+      "target_canonical": "Lithobates sylvaticus",
+      "type": "predation",
+      "method": "field observation, gut content and literature",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 138,
+        "doi": "10.2307/1935707",
+        "first_author": "wilbur",
+        "year": "1972",
+        "bibtex": "@article{Wilbur_1972, doi = {10.2307/1935707}, url = {https://doi.org/10.2307%2F1935707}, year = 1972, month = {jan}, publisher = {Wiley}, volume = {53}, number = {1}, pages = {3--21}, author = {Henry M. Wilbur}, title = {Competition, Predation, and the Structure of the Ambystoma-Rana Sylvatica Community}, journal = {Ecology}}"
+      }
+    },
+    {
+      "network_id": 1523,
+      "network_description": "Food web structure of amphibian community within woodland ponds, Edwin S. George Reserve, Michigan",
+      "source_canonical": "Ambystoma tigrinum",
+      "target_canonical": "Ambystoma maculatum",
+      "type": "predation",
+      "method": "field observation, gut content and literature",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 138,
+        "doi": "10.2307/1935707",
+        "first_author": "wilbur",
+        "year": "1972",
+        "bibtex": "@article{Wilbur_1972, doi = {10.2307/1935707}, url = {https://doi.org/10.2307%2F1935707}, year = 1972, month = {jan}, publisher = {Wiley}, volume = {53}, number = {1}, pages = {3--21}, author = {Henry M. Wilbur}, title = {Competition, Predation, and the Structure of the Ambystoma-Rana Sylvatica Community}, journal = {Ecology}}"
+      }
+    },
+    {
+      "network_id": 1563,
+      "network_description": "Food web structure in term of diet composition of Braco Morto Abaixo (MAB model), Pantanal Plain, Paraguay River basin, Brazil",
+      "source_canonical": "Serrasalmus rhombeus",
+      "target_canonical": "Astyanax mexicanus",
+      "type": "predation",
+      "method": "gut content and model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 150,
+        "doi": "10.1016/j.ecolmodel.2013.01.001",
+        "first_author": "angelini",
+        "year": "2013",
+        "bibtex": "@article{Angelini_2013, doi = {10.1016/j.ecolmodel.2013.01.001}, url = {https://doi.org/10.1016%2Fj.ecolmodel.2013.01.001}, year = 2013, month = {mar}, publisher = {Elsevier {BV}}, volume = {253}, pages = {82--96}, author = {Ronaldo Angelini and Ronny Jos{'{e}} de Morais and Agostinho Carlos Catella and Emiko Kawakami Resende and Simone Libralato}, title = {Aquatic food webs of the oxbow lakes in the Pantanal: A new site for fisheries guaranteed by alternated control?}, journal = {Ecological Modelling}}"
+      }
+    },
+    {
+      "network_id": 2470,
+      "network_description": "Food web of the Northern California Current in 2003",
+      "source_canonical": "Oncorhynchus kisutch",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2470,
+      "network_description": "Food web of the Northern California Current in 2003",
+      "source_canonical": "Oncorhynchus tshawytscha",
+      "target_canonical": "Oncorhynchus kisutch",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2470,
+      "network_description": "Food web of the Northern California Current in 2003",
+      "source_canonical": "Oncorhynchus tshawytscha",
+      "target_canonical": "Oncorhynchus kisutch",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2470,
+      "network_description": "Food web of the Northern California Current in 2003",
+      "source_canonical": "Oncorhynchus kisutch",
+      "target_canonical": "Alosa sapidissima",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2470,
+      "network_description": "Food web of the Northern California Current in 2003",
+      "source_canonical": "Oncorhynchus kisutch",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2470,
+      "network_description": "Food web of the Northern California Current in 2003",
+      "source_canonical": "Oncorhynchus kisutch",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2470,
+      "network_description": "Food web of the Northern California Current in 2003",
+      "source_canonical": "Oncorhynchus tshawytscha",
+      "target_canonical": "Alosa sapidissima",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2470,
+      "network_description": "Food web of the Northern California Current in 2003",
+      "source_canonical": "Oncorhynchus tshawytscha",
+      "target_canonical": "Oncorhynchus kisutch",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2470,
+      "network_description": "Food web of the Northern California Current in 2003",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Alosa sapidissima",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2470,
+      "network_description": "Food web of the Northern California Current in 2003",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Oncorhynchus kisutch",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2470,
+      "network_description": "Food web of the Northern California Current in 2003",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2470,
+      "network_description": "Food web of the Northern California Current in 2003",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2471,
+      "network_description": "Food web of the Northern California Current in 2004",
+      "source_canonical": "Oncorhynchus kisutch",
+      "target_canonical": "Alosa sapidissima",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2471,
+      "network_description": "Food web of the Northern California Current in 2004",
+      "source_canonical": "Oncorhynchus kisutch",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2471,
+      "network_description": "Food web of the Northern California Current in 2004",
+      "source_canonical": "Oncorhynchus tshawytscha",
+      "target_canonical": "Oncorhynchus kisutch",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2471,
+      "network_description": "Food web of the Northern California Current in 2004",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Oncorhynchus kisutch",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2471,
+      "network_description": "Food web of the Northern California Current in 2004",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2471,
+      "network_description": "Food web of the Northern California Current in 2004",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Alosa sapidissima",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2471,
+      "network_description": "Food web of the Northern California Current in 2004",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2472,
+      "network_description": "Food web of the Northern California Current in 2005",
+      "source_canonical": "Oncorhynchus kisutch",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2472,
+      "network_description": "Food web of the Northern California Current in 2005",
+      "source_canonical": "Oncorhynchus tshawytscha",
+      "target_canonical": "Oncorhynchus kisutch",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2472,
+      "network_description": "Food web of the Northern California Current in 2005",
+      "source_canonical": "Oncorhynchus kisutch",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2472,
+      "network_description": "Food web of the Northern California Current in 2005",
+      "source_canonical": "Oncorhynchus tshawytscha",
+      "target_canonical": "Oncorhynchus kisutch",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2472,
+      "network_description": "Food web of the Northern California Current in 2005",
+      "source_canonical": "Oncorhynchus kisutch",
+      "target_canonical": "Alosa sapidissima",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2472,
+      "network_description": "Food web of the Northern California Current in 2005",
+      "source_canonical": "Oncorhynchus kisutch",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2472,
+      "network_description": "Food web of the Northern California Current in 2005",
+      "source_canonical": "Oncorhynchus tshawytscha",
+      "target_canonical": "Oncorhynchus kisutch",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2472,
+      "network_description": "Food web of the Northern California Current in 2005",
+      "source_canonical": "Oncorhynchus tshawytscha",
+      "target_canonical": "Alosa sapidissima",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2472,
+      "network_description": "Food web of the Northern California Current in 2005",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Alosa sapidissima",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2472,
+      "network_description": "Food web of the Northern California Current in 2005",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Oncorhynchus kisutch",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2472,
+      "network_description": "Food web of the Northern California Current in 2005",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2472,
+      "network_description": "Food web of the Northern California Current in 2005",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2473,
+      "network_description": "Food web of the Northern California Current in 2006",
+      "source_canonical": "Oncorhynchus kisutch",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2473,
+      "network_description": "Food web of the Northern California Current in 2006",
+      "source_canonical": "Oncorhynchus tshawytscha",
+      "target_canonical": "Oncorhynchus kisutch",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2473,
+      "network_description": "Food web of the Northern California Current in 2006",
+      "source_canonical": "Oncorhynchus tshawytscha",
+      "target_canonical": "Oncorhynchus kisutch",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2473,
+      "network_description": "Food web of the Northern California Current in 2006",
+      "source_canonical": "Oncorhynchus kisutch",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2473,
+      "network_description": "Food web of the Northern California Current in 2006",
+      "source_canonical": "Oncorhynchus tshawytscha",
+      "target_canonical": "Alosa sapidissima",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2473,
+      "network_description": "Food web of the Northern California Current in 2006",
+      "source_canonical": "Oncorhynchus tshawytscha",
+      "target_canonical": "Oncorhynchus kisutch",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2473,
+      "network_description": "Food web of the Northern California Current in 2006",
+      "source_canonical": "Oncorhynchus kisutch",
+      "target_canonical": "Alosa sapidissima",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2473,
+      "network_description": "Food web of the Northern California Current in 2006",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2473,
+      "network_description": "Food web of the Northern California Current in 2006",
+      "source_canonical": "Oncorhynchus kisutch",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2473,
+      "network_description": "Food web of the Northern California Current in 2006",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2473,
+      "network_description": "Food web of the Northern California Current in 2006",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Alosa sapidissima",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2473,
+      "network_description": "Food web of the Northern California Current in 2006",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Oncorhynchus kisutch",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2474,
+      "network_description": "Food web of the Northern California Current in 2007",
+      "source_canonical": "Oncorhynchus tshawytscha",
+      "target_canonical": "Alosa sapidissima",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2474,
+      "network_description": "Food web of the Northern California Current in 2007",
+      "source_canonical": "Oncorhynchus kisutch",
+      "target_canonical": "Alosa sapidissima",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2474,
+      "network_description": "Food web of the Northern California Current in 2007",
+      "source_canonical": "Oncorhynchus kisutch",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2474,
+      "network_description": "Food web of the Northern California Current in 2007",
+      "source_canonical": "Oncorhynchus tshawytscha",
+      "target_canonical": "Oncorhynchus kisutch",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2474,
+      "network_description": "Food web of the Northern California Current in 2007",
+      "source_canonical": "Oncorhynchus tshawytscha",
+      "target_canonical": "Oncorhynchus kisutch",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2474,
+      "network_description": "Food web of the Northern California Current in 2007",
+      "source_canonical": "Oncorhynchus kisutch",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2474,
+      "network_description": "Food web of the Northern California Current in 2007",
+      "source_canonical": "Oncorhynchus kisutch",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2474,
+      "network_description": "Food web of the Northern California Current in 2007",
+      "source_canonical": "Oncorhynchus tshawytscha",
+      "target_canonical": "Oncorhynchus kisutch",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2474,
+      "network_description": "Food web of the Northern California Current in 2007",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Oncorhynchus kisutch",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2474,
+      "network_description": "Food web of the Northern California Current in 2007",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2474,
+      "network_description": "Food web of the Northern California Current in 2007",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Alosa sapidissima",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    },
+    {
+      "network_id": 2474,
+      "network_description": "Food web of the Northern California Current in 2007",
+      "source_canonical": "Squalus acanthias",
+      "target_canonical": "Oncorhynchus tshawytscha",
+      "type": "predation",
+      "method": "model",
+      "direction": "directed",
+      "reference": {
+        "ref_id": 79,
+        "doi": "10.1016/j.pocean.2012.02.002",
+        "first_author": "rd brodeur",
+        "year": "2012",
+        "bibtex": "@article{Ruzicka_2012, doi = {10.1016/j.pocean.2012.02.002}, url = {https://doi.org/10.1016%2Fj.pocean.2012.02.002}, year = 2012, month = {sep}, publisher = {Elsevier {BV}}, volume = {102}, pages = {19--41}, author = {James J. Ruzicka and Richard D. Brodeur and Robert L. Emmett and John H. Steele and Jeannette E. Zamon and Cheryl A. Morgan and Andrew C. Thomas and Thomas C. Wainwright}, title = {Interannual variability in the Northern California Current food web structure: Changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish}, journal = {Progress in Oceanography}}"
+      }
+    }
+  ]
+}
