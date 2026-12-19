@@ -16,6 +16,21 @@ export interface DbStats {
   referenceSourceCount: number;
 }
 
+export interface SpeciesMediaItem {
+  mediaId: number;
+  imageUrl: string;
+  thumbUrl: string | null;
+  mediaRole: string;
+  caption: string | null;
+  attribution: string | null;
+  licenseCode: string | null;
+  sourceUrl: string | null;
+  sourceProvider: string | null;
+  widthPx: number | null;
+  heightPx: number | null;
+  isPrimary: boolean;
+}
+
 export interface SpeciesSummary {
   speciesId: number;
   scientificName: string;
@@ -28,6 +43,7 @@ export interface SpeciesSummary {
   snippet: string;
   interactionCount: number;
   occurrenceCount: number;
+  primaryThumbUrl?: string | null;
 }
 
 export interface DailyFactEntry {
@@ -208,6 +224,8 @@ export interface SpeciesArticleDto {
   speciesCitationIds: number[];
   references: CitationRef[];
   autoLinkTargets: WikiLinkTarget[];
+  primaryMedia?: SpeciesMediaItem | null;
+  media?: SpeciesMediaItem[];
 }
 
 export interface NetworkNodeDto {

@@ -178,6 +178,20 @@ export const SpeciesDirectoryPage: React.FC = () => {
                   return (
                     <Link key={sp.speciesId} to={`/wiki/species/${sp.speciesId}`} className="dex-tile">
                       <div>
+                        {sp.primaryThumbUrl && (
+                          <div className="dex-tile-thumb-wrap">
+                            <img
+                              src={sp.primaryThumbUrl}
+                              alt={sp.scientificName}
+                              className="dex-tile-thumb"
+                              loading="lazy"
+                              onError={(e) => {
+                                const wrap = e.currentTarget.parentElement;
+                                if (wrap) wrap.style.display = 'none';
+                              }}
+                            />
+                          </div>
+                        )}
                         <div className="dex-tile-sci">
                           {st.isExtinct ? '†' : ''}
                           {sp.scientificName}

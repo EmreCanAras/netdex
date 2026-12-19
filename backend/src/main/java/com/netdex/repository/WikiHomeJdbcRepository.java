@@ -93,9 +93,11 @@ public class WikiHomeJdbcRepository {
                 (SELECT COUNT(*)::INT FROM ecological_interactions ei
                  WHERE ei.source_species_id = v.species_id OR ei.target_species_id = v.species_id) AS interaction_count,
                 (SELECT COUNT(*)::INT FROM species_occurrences so
-                 WHERE so.species_id = v.species_id) AS occurrence_count
+                 WHERE so.species_id = v.species_id) AS occurrence_count,
+                pm.thumb_url AS primary_thumb_url
             FROM v_species_full_profile v
             JOIN target t ON t.species_id = v.species_id
+            LEFT JOIN v_species_primary_media pm ON pm.species_id = v.species_id
             """;
         return jdbc.sql(sql)
                 .param("speciesId", speciesId)
@@ -133,8 +135,10 @@ public class WikiHomeJdbcRepository {
                 (SELECT COUNT(*)::INT FROM ecological_interactions ei
                  WHERE ei.source_species_id = v.species_id OR ei.target_species_id = v.species_id) AS interaction_count,
                 (SELECT COUNT(*)::INT FROM species_occurrences so
-                 WHERE so.species_id = v.species_id) AS occurrence_count
+                 WHERE so.species_id = v.species_id) AS occurrence_count,
+                pm.thumb_url AS primary_thumb_url
             FROM v_species_full_profile v
+            LEFT JOIN v_species_primary_media pm ON pm.species_id = v.species_id
             WHERE v.species_id IN (
                 (SELECT species_id FROM animal_species WHERE life_status = 'EXTINCT' ORDER BY species_id LIMIT 3)
                 UNION
@@ -708,7 +712,8 @@ public class WikiHomeJdbcRepository {
                 rs.getString("parent_taxonomic_rank"),
                 rs.getString("snippet"),
                 rs.getInt("interaction_count"),
-                rs.getInt("occurrence_count")
+                rs.getInt("occurrence_count"),
+                rs.getString("primary_thumb_url")
         );
     }
 }

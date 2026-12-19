@@ -49,6 +49,9 @@ public class StandalonePostgresConfig {
 
         Path schemaPath = resolvePath(schemaSqlPath, "database/01_schema.sql");
         Path seedPath = resolvePath(seedSqlPath, "database/02_seed.sql");
+        Path dbDir = schemaPath.getParent();
+        Path mediaMigrationPath = dbDir.resolve("03_species_media_migration.sql");
+        Path mediaSeedPath = dbDir.resolve("04_species_media_seed.sql");
 
         log.info("Initializing schema from {} and seed from {}...", schemaPath, seedPath);
         try (var conn = ds.getConnection(); var stmt = conn.createStatement()) {
@@ -56,6 +59,14 @@ public class StandalonePostgresConfig {
             stmt.execute(schemaSql);
             String seedSql = Files.readString(seedPath, StandardCharsets.UTF_8);
             stmt.execute(seedSql);
+            if (Files.exists(mediaMigrationPath)) {
+                log.info("Applying species_media migration from {}...", mediaMigrationPath);
+                stmt.execute(Files.readString(mediaMigrationPath, StandardCharsets.UTF_8));
+            }
+            if (Files.exists(mediaSeedPath)) {
+                log.info("Loading species_media seed from {}...", mediaSeedPath);
+                stmt.execute(Files.readString(mediaSeedPath, StandardCharsets.UTF_8));
+            }
         } catch (Exception e) {
             throw new IllegalStateException("Failed to initialize standalone PostgreSQL from SQL scripts", e);
         }

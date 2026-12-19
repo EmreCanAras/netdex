@@ -215,7 +215,20 @@ export const MainPage: React.FC = () => {
                     </span>
                   </div>
 
-                  <p style={{ margin: '10px 0 12px', fontSize: '0.92rem' }}>{data.featuredSpecies.snippet}</p>
+                  <div style={{ display: 'flex', gap: 14, alignItems: 'flex-start', margin: '10px 0 12px' }}>
+                    {data.featuredSpecies.primaryThumbUrl && (
+                      <img
+                        src={data.featuredSpecies.primaryThumbUrl}
+                        alt={data.featuredSpecies.scientificName}
+                        className="featured-species-thumb"
+                        loading="lazy"
+                        onError={(e) => {
+                          e.currentTarget.style.display = 'none';
+                        }}
+                      />
+                    )}
+                    <p style={{ margin: 0, fontSize: '0.92rem' }}>{data.featuredSpecies.snippet}</p>
+                  </div>
 
                   <div
                     style={{
@@ -341,6 +354,20 @@ export const MainPage: React.FC = () => {
                         className="dex-tile"
                       >
                         <div>
+                          {sp.primaryThumbUrl && (
+                            <div className="dex-tile-thumb-wrap">
+                              <img
+                                src={sp.primaryThumbUrl}
+                                alt={sp.scientificName}
+                                className="dex-tile-thumb"
+                                loading="lazy"
+                                onError={(e) => {
+                                  const wrap = e.currentTarget.parentElement;
+                                  if (wrap) wrap.style.display = 'none';
+                                }}
+                              />
+                            </div>
+                          )}
                           <div className="dex-tile-sci">
                             {st.isExtinct ? '†' : ''}
                             {sp.scientificName}

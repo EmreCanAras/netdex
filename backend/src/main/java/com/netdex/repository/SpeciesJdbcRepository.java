@@ -70,8 +70,10 @@ public class SpeciesJdbcRepository {
                 (SELECT COUNT(*)::INT FROM ecological_interactions ei
                  WHERE ei.source_species_id = v.species_id OR ei.target_species_id = v.species_id) AS interaction_count,
                 (SELECT COUNT(*)::INT FROM species_occurrences so
-                 WHERE so.species_id = v.species_id) AS occurrence_count
+                 WHERE so.species_id = v.species_id) AS occurrence_count,
+                pm.thumb_url AS primary_thumb_url
             FROM v_species_full_profile v
+            LEFT JOIN v_species_primary_media pm ON pm.species_id = v.species_id
             WHERE (:searchPattern::TEXT IS NULL
                    OR v.scientific_name ILIKE :searchPattern::TEXT
                    OR EXISTS (SELECT 1 FROM species_common_names scn
@@ -115,7 +117,8 @@ public class SpeciesJdbcRepository {
                         rs.getString("parent_taxonomic_rank"),
                         rs.getString("snippet"),
                         rs.getInt("interaction_count"),
-                        rs.getInt("occurrence_count")
+                        rs.getInt("occurrence_count"),
+                        rs.getString("primary_thumb_url")
                 )).list();
     }
 
@@ -181,8 +184,10 @@ public class SpeciesJdbcRepository {
                 '' AS snippet,
                 (SELECT COUNT(*)::INT FROM ecological_interactions ei
                  WHERE ei.source_species_id = s.species_id OR ei.target_species_id = s.species_id) AS interaction_count,
-                (SELECT COUNT(*)::INT FROM species_occurrences so WHERE so.species_id = s.species_id) AS occurrence_count
+                (SELECT COUNT(*)::INT FROM species_occurrences so WHERE so.species_id = s.species_id) AS occurrence_count,
+                pm.thumb_url AS primary_thumb_url
             FROM animal_species s
+            LEFT JOIN v_species_primary_media pm ON pm.species_id = s.species_id
             WHERE s.genus_id = :genusId AND s.species_id <> :speciesId
             ORDER BY s.scientific_name ASC
             LIMIT 24
@@ -201,7 +206,8 @@ public class SpeciesJdbcRepository {
                         null,
                         "",
                         rs.getInt("interaction_count"),
-                        rs.getInt("occurrence_count")
+                        rs.getInt("occurrence_count"),
+                        rs.getString("primary_thumb_url")
                 )).list();
 
         // 3. Common names
@@ -533,6 +539,31 @@ public class SpeciesJdbcRepository {
                 .sorted(Comparator.comparingInt((WikiLinkTarget w) -> w.term().length()).reversed())
                 .toList();
 
+        List<SpeciesMediaItem> media = jdbc.sql("""
+            SELECT media_id, image_url, COALESCE(thumb_url, image_url) AS thumb_url,
+                   media_role, caption, attribution, license_code, source_url,
+                   source_provider, width_px, height_px, is_primary
+            FROM species_media
+            WHERE species_id = :speciesId
+            ORDER BY is_primary DESC, display_order ASC, media_id ASC
+            """)
+                .param("speciesId", speciesId)
+                .query((rs, rn) -> new SpeciesMediaItem(
+                        rs.getLong("media_id"),
+                        rs.getString("image_url"),
+                        rs.getString("thumb_url"),
+                        rs.getString("media_role"),
+                        rs.getString("caption"),
+                        rs.getString("attribution"),
+                        rs.getString("license_code"),
+                        rs.getString("source_url"),
+                        rs.getString("source_provider"),
+                        rs.getObject("width_px", Integer.class),
+                        rs.getObject("height_px", Integer.class),
+                        rs.getBoolean("is_primary")
+                )).list();
+        SpeciesMediaItem primaryMedia = media.isEmpty() ? null : media.get(0);
+
         return new SpeciesArticleDto(
                 base.id(),
                 base.scientificName(),
@@ -552,7 +583,9 @@ public class SpeciesJdbcRepository {
                 targetRefNums.getOrDefault("SPECIES:" + speciesId, List.of()),
                 targetCitIds.getOrDefault("SPECIES:" + speciesId, List.of()),
                 references,
-                autoLinks
+                autoLinks,
+                primaryMedia,
+                media
         );
     }
 

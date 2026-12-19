@@ -11,6 +11,8 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 SCHEMA_SQL="${ROOT_DIR}/database/01_schema.sql"
 SEED_SQL="${ROOT_DIR}/database/02_seed.sql"
+MEDIA_MIGRATION_SQL="${ROOT_DIR}/database/03_species_media_migration.sql"
+MEDIA_SEED_SQL="${ROOT_DIR}/database/04_species_media_seed.sql"
 
 if [[ -z "${DATABASE_URL:-}" ]]; then
   echo "ERROR: Please set DATABASE_URL to your Supabase Session Pooler (port 5432) or Direct URI." >&2
@@ -22,6 +24,16 @@ psql -v ON_ERROR_STOP=1 "${DATABASE_URL}" -f "${SCHEMA_SQL}"
 
 echo "==> 2/3 Streaming Seed Dataset (02_seed.sql) to Supabase..."
 grep -v "(3346, 319," "${SEED_SQL}" | psql -v ON_ERROR_STOP=1 "${DATABASE_URL}"
+
+if [[ -f "${MEDIA_MIGRATION_SQL}" ]]; then
+  echo "==> Applying species_media migration (03_species_media_migration.sql)..."
+  psql -v ON_ERROR_STOP=1 "${DATABASE_URL}" -f "${MEDIA_MIGRATION_SQL}"
+fi
+
+if [[ -f "${MEDIA_SEED_SQL}" ]]; then
+  echo "==> Loading species_media seed (04_species_media_seed.sql)..."
+  psql -v ON_ERROR_STOP=1 "${DATABASE_URL}" -f "${MEDIA_SEED_SQL}"
+fi
 
 echo "==> 3/3 Verifying Supabase row counts:"
 psql "${DATABASE_URL}" -c "

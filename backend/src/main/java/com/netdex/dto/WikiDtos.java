@@ -23,6 +23,21 @@ public final class WikiDtos {
             long referenceSourceCount
     ) {}
 
+    public record SpeciesMediaItem(
+            long mediaId,
+            String imageUrl,
+            String thumbUrl,
+            String mediaRole,
+            String caption,
+            String attribution,
+            String licenseCode,
+            String sourceUrl,
+            String sourceProvider,
+            Integer widthPx,
+            Integer heightPx,
+            boolean isPrimary
+    ) {}
+
     public record SpeciesSummary(
             long speciesId,
             String scientificName,
@@ -34,7 +49,8 @@ public final class WikiDtos {
             String parentTaxonomicRank,
             String snippet,
             int interactionCount,
-            int occurrenceCount
+            int occurrenceCount,
+            String primaryThumbUrl
     ) {}
 
     public record DailyFactEntry(
@@ -218,7 +234,9 @@ public final class WikiDtos {
             List<Integer> speciesCitationNumbers,
             List<Long> speciesCitationIds,
             List<CitationRef> references,
-            List<WikiLinkTarget> autoLinkTargets
+            List<WikiLinkTarget> autoLinkTargets,
+            SpeciesMediaItem primaryMedia,
+            List<SpeciesMediaItem> media
     ) {}
 
     // --- Interactive Ecological Network Graph ---

@@ -13,7 +13,9 @@ import { WikiLink } from './WikiLink';
 
 export const Taxobox: React.FC<{ article: SpeciesArticleDto }> = ({ article }) => {
   const [showAllLangs, setShowAllLangs] = useState(false);
+  const [imgFailed, setImgFailed] = useState(false);
   const statusMeta = getLifeStatusMeta(article.lifeStatus);
+  const primaryMedia = article.primaryMedia;
 
   const temporalSpan = useMemo(
     () => computeTemporalSpan(article.occurrences.map((o) => o.temporalExtent)),
@@ -97,6 +99,37 @@ export const Taxobox: React.FC<{ article: SpeciesArticleDto }> = ({ article }) =
           </div>
         )}
       </div>
+
+      {/* Specimen Media Plate */}
+      {primaryMedia && !imgFailed && (
+        <div className="wiki-taxobox-media">
+          <a
+            href={primaryMedia.sourceUrl || primaryMedia.imageUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            title="View full-resolution specimen image & license"
+          >
+            <img
+              src={primaryMedia.thumbUrl || primaryMedia.imageUrl}
+              alt={article.primaryCommonName ? `${article.primaryCommonName} (${article.scientificName})` : article.scientificName}
+              loading="lazy"
+              onError={() => setImgFailed(true)}
+            />
+          </a>
+          {primaryMedia.caption && (
+            <div className="wiki-taxobox-media-caption">
+              {primaryMedia.caption.length > 130 ? primaryMedia.caption.slice(0, 127) + '…' : primaryMedia.caption}
+            </div>
+          )}
+          {(primaryMedia.attribution || primaryMedia.licenseCode) && (
+            <div className="wiki-taxobox-media-credit">
+              {primaryMedia.attribution && <span>{primaryMedia.attribution}</span>}
+              {primaryMedia.attribution && primaryMedia.licenseCode && ' • '}
+              {primaryMedia.licenseCode && <span>{primaryMedia.licenseCode}</span>}
+            </div>
+          )}
+        </div>
+      )}
 
       {/* Authentic Wikipedia Phanerozoic Period Strip */}
       {temporalSpan && markerPosition && (

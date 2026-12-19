@@ -10,6 +10,8 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 NETDEX_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
 SCHEMA_SQL="${NETDEX_DIR}/database/01_schema.sql"
 SEED_SQL="${NETDEX_DIR}/database/02_seed.sql"
+MEDIA_MIGRATION_SQL="${NETDEX_DIR}/database/03_species_media_migration.sql"
+MEDIA_SEED_SQL="${NETDEX_DIR}/database/04_species_media_seed.sql"
 
 DB_HOST="${DB_HOST:-localhost}"
 DB_PORT="${DB_PORT:-5432}"
@@ -52,6 +54,16 @@ PGPASSWORD="${DB_PASSWORD}" psql -v ON_ERROR_STOP=1 -h "${DB_HOST}" -p "${DB_POR
 
 echo "==> Loading seed data: ${SEED_SQL}"
 PGPASSWORD="${DB_PASSWORD}" psql -v ON_ERROR_STOP=1 -h "${DB_HOST}" -p "${DB_PORT}" -U "${DB_USER}" -d "${DB_NAME}" -f "${SEED_SQL}"
+
+if [[ -f "${MEDIA_MIGRATION_SQL}" ]]; then
+    echo "==> Applying species_media migration: ${MEDIA_MIGRATION_SQL}"
+    PGPASSWORD="${DB_PASSWORD}" psql -v ON_ERROR_STOP=1 -h "${DB_HOST}" -p "${DB_PORT}" -U "${DB_USER}" -d "${DB_NAME}" -f "${MEDIA_MIGRATION_SQL}"
+fi
+
+if [[ -f "${MEDIA_SEED_SQL}" ]]; then
+    echo "==> Loading species_media seed: ${MEDIA_SEED_SQL}"
+    PGPASSWORD="${DB_PASSWORD}" psql -v ON_ERROR_STOP=1 -h "${DB_HOST}" -p "${DB_PORT}" -U "${DB_USER}" -d "${DB_NAME}" -f "${MEDIA_SEED_SQL}"
+fi
 
 echo "==> Verifying loaded row counts:"
 PGPASSWORD="${DB_PASSWORD}" psql -h "${DB_HOST}" -p "${DB_PORT}" -U "${DB_USER}" -d "${DB_NAME}" -c "

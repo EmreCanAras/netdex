@@ -8,9 +8,11 @@
 -- 1. CLEANUP / DROPS (Reverse Dependency Order)
 -- =============================================================================
 
+DROP VIEW IF EXISTS v_species_primary_media;
 DROP VIEW IF EXISTS v_ecological_network;
 DROP VIEW IF EXISTS v_species_full_profile;
 
+DROP TABLE IF EXISTS species_media CASCADE;
 DROP TABLE IF EXISTS fact_subjects CASCADE;
 DROP TABLE IF EXISTS entity_citations CASCADE;
 DROP TABLE IF EXISTS daily_fact_items CASCADE;
