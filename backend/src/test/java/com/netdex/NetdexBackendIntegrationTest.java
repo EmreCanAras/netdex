@@ -36,6 +36,19 @@ class NetdexBackendIntegrationTest {
                 .andExpect(jsonPath("$[0].entityType", is("species")))
                 .andExpect(jsonPath("$[0].title", is("Tyrannosaurus rex")));
 
+        // Multilingual & diacritic-insensitive search (Turkish, Russian, ASCII-folded)
+        mockMvc.perform(get("/api/search").param("q", "çita"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$[0].title", is("Acinonyx jubatus")));
+
+        mockMvc.perform(get("/api/search").param("q", "тираннозавр"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$[0].title", is("Tyrannosaurus rex")));
+
+        mockMvc.perform(get("/api/search").param("q", "tuylu mamut"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$[0].title", is("Mammuthus primigenius")));
+
         mockMvc.perform(get("/api/preview/species/1"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.title", is("Tyrannosaurus rex")))

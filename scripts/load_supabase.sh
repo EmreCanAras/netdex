@@ -13,6 +13,7 @@ SCHEMA_SQL="${ROOT_DIR}/database/01_schema.sql"
 SEED_SQL="${ROOT_DIR}/database/02_seed.sql"
 MEDIA_MIGRATION_SQL="${ROOT_DIR}/database/03_species_media_migration.sql"
 MEDIA_SEED_SQL="${ROOT_DIR}/database/04_species_media_seed.sql"
+SEARCH_MIGRATION_SQL="${ROOT_DIR}/database/05_multilingual_search_migration.sql"
 
 if [[ -z "${DATABASE_URL:-}" ]]; then
   echo "ERROR: Please set DATABASE_URL to your Supabase Session Pooler (port 5432) or Direct URI." >&2
@@ -33,6 +34,11 @@ fi
 if [[ -f "${MEDIA_SEED_SQL}" ]]; then
   echo "==> Loading species_media seed (04_species_media_seed.sql)..."
   psql -v ON_ERROR_STOP=1 "${DATABASE_URL}" -f "${MEDIA_SEED_SQL}"
+fi
+
+if [[ -f "${SEARCH_MIGRATION_SQL}" ]]; then
+  echo "==> Applying multilingual search migration (05_multilingual_search_migration.sql)..."
+  psql -v ON_ERROR_STOP=1 "${DATABASE_URL}" -f "${SEARCH_MIGRATION_SQL}"
 fi
 
 echo "==> 3/3 Verifying Supabase row counts:"

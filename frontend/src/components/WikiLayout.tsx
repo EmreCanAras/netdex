@@ -77,7 +77,7 @@ export const WikiLayout: React.FC<{
   // Debounced instant search
   useEffect(() => {
     const trimmed = query.trim();
-    if (trimmed.length < 2) {
+    if (trimmed.length === 0 || (trimmed.length < 2 && /^[\x00-\x7F]+$/.test(trimmed))) {
       setResults([]);
       return;
     }

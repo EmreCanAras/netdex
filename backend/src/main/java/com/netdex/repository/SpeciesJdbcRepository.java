@@ -30,7 +30,7 @@ public class SpeciesJdbcRepository {
             int limit,
             int offset
     ) {
-        String searchPattern = (q != null && !q.isBlank()) ? "%" + q.trim() + "%" : null;
+        String searchQuery = (q != null && !q.isBlank()) ? q.trim() : null;
         String orderClause = switch (sort == null ? "scientific" : sort) {
             case "interactions" -> "interaction_count DESC, v.scientific_name ASC";
             case "occurrences" -> "occurrence_count DESC, v.scientific_name ASC";
@@ -74,10 +74,11 @@ public class SpeciesJdbcRepository {
                 pm.thumb_url AS primary_thumb_url
             FROM v_species_full_profile v
             LEFT JOIN v_species_primary_media pm ON pm.species_id = v.species_id
-            WHERE (:searchPattern::TEXT IS NULL
-                   OR v.scientific_name ILIKE :searchPattern::TEXT
+            WHERE (:searchQuery::TEXT IS NULL
+                   OR natdex_norm(v.scientific_name) LIKE '%%' || natdex_norm(:searchQuery::TEXT) || '%%'
                    OR EXISTS (SELECT 1 FROM species_common_names scn
-                              WHERE scn.species_id = v.species_id AND scn.common_name ILIKE :searchPattern::TEXT))
+                              WHERE scn.species_id = v.species_id
+                                AND natdex_norm(scn.common_name) LIKE '%%' || natdex_norm(:searchQuery::TEXT) || '%%'))
               AND (:lifeStatus::TEXT IS NULL OR v.life_status = :lifeStatus::TEXT)
               AND (:taxonId::BIGINT IS NULL OR v.genus_id IN (SELECT taxon_id FROM clade))
               AND (:ecosystemId::BIGINT IS NULL OR EXISTS (
@@ -97,7 +98,7 @@ public class SpeciesJdbcRepository {
             """.formatted(orderClause);
 
         return jdbc.sql(sql)
-                .param("searchPattern", searchPattern)
+                .param("searchQuery", searchQuery)
                 .param("lifeStatus", (lifeStatus != null && !lifeStatus.isBlank()) ? lifeStatus : null)
                 .param("taxonId", taxonId)
                 .param("ecosystemId", ecosystemId)

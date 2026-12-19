@@ -313,8 +313,17 @@ public class WikiHomeJdbcRepository {
                     s.life_status,
                     COALESCE(
                         (SELECT scn.common_name FROM species_common_names scn
-                         WHERE scn.species_id = s.species_id AND scn.common_name ILIKE :likeAny
-                         ORDER BY CASE WHEN scn.language = 'en' THEN 0 ELSE 1 END, scn.common_name_id LIMIT 1),
+                         WHERE scn.species_id = s.species_id
+                           AND natdex_norm(scn.common_name) LIKE '%' || natdex_norm(:q) || '%'
+                         ORDER BY
+                           CASE
+                             WHEN natdex_norm(scn.common_name) = natdex_norm(:q) THEN 0
+                             WHEN natdex_norm(scn.common_name) LIKE natdex_norm(:q) || '%' THEN 1
+                             ELSE 2
+                           END,
+                           CASE WHEN scn.language = 'en' THEN 0 ELSE 1 END,
+                           scn.common_name_id
+                         LIMIT 1),
                         (SELECT scn.common_name FROM species_common_names scn
                          WHERE scn.species_id = s.species_id AND scn.language = 'en'
                          ORDER BY scn.common_name_id LIMIT 1),
@@ -329,15 +338,26 @@ public class WikiHomeJdbcRepository {
                     ) AS snippet
                 FROM animal_species s
                 LEFT JOIN taxonomic_groups g ON g.taxon_id = s.genus_id
-                WHERE s.scientific_name ILIKE :likeAny
+                WHERE natdex_norm(s.scientific_name) LIKE '%' || natdex_norm(:q) || '%'
                    OR EXISTS (
                        SELECT 1 FROM species_common_names scn
-                       WHERE scn.species_id = s.species_id AND scn.common_name ILIKE :likeAny
+                       WHERE scn.species_id = s.species_id
+                         AND natdex_norm(scn.common_name) LIKE '%' || natdex_norm(:q) || '%'
                    )
                 ORDER BY
                     CASE
-                        WHEN LOWER(s.scientific_name) = LOWER(:q) THEN 0
-                        WHEN s.scientific_name ILIKE :likePrefix THEN 1
+                        WHEN natdex_norm(s.scientific_name) = natdex_norm(:q) THEN 0
+                        WHEN EXISTS (
+                            SELECT 1 FROM species_common_names scn
+                            WHERE scn.species_id = s.species_id
+                              AND natdex_norm(scn.common_name) = natdex_norm(:q)
+                        ) THEN 0
+                        WHEN natdex_norm(s.scientific_name) LIKE natdex_norm(:q) || '%' THEN 1
+                        WHEN EXISTS (
+                            SELECT 1 FROM species_common_names scn
+                            WHERE scn.species_id = s.species_id
+                              AND natdex_norm(scn.common_name) LIKE natdex_norm(:q) || '%'
+                        ) THEN 1
                         ELSE 2
                     END,
                     s.scientific_name ASC
@@ -345,8 +365,6 @@ public class WikiHomeJdbcRepository {
                 """;
             results.addAll(jdbc.sql(speciesSql)
                     .param("q", q)
-                    .param("likePrefix", likePrefix)
-                    .param("likeAny", likeAny)
                     .param("limit", limit)
                     .query((rs, rn) -> new SearchResultItem(
                             "species",
