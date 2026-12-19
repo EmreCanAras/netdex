@@ -62,7 +62,7 @@ export const TaxonArticlePage: React.FC = () => {
           ({humanizeEnum(data.taxonomicRank)})
         </span>
       </h1>
-      <div className="wiki-tagline">From Netdex — Hierarchical Taxonomy &amp; Systematics</div>
+      <div className="wiki-tagline">From NatDex — Hierarchical Taxonomy &amp; Systematics</div>
 
       {/* Right Taxobox for Clade */}
       <aside className="wiki-taxobox">
@@ -108,7 +108,7 @@ export const TaxonArticlePage: React.FC = () => {
         <strong>
           <span style={{ fontStyle: isItalic ? 'italic' : 'normal' }}>{data.taxonName}</span>
         </strong>{' '}
-        is a taxonomic <strong>{data.taxonomicRank.toLowerCase()}</strong> within Kingdom Animalia. Within the Netdex
+        is a taxonomic <strong>{data.taxonomicRank.toLowerCase()}</strong> within Kingdom Animalia. Within the NatDex
         reconciled backbone, this clade encompasses <strong>{data.totalSubtreeSpecies.toLocaleString()}</strong>{' '}
         documented animal species across <strong>{data.childTaxa.length}</strong> immediate subordinate taxonomic
         groups.
@@ -240,7 +240,7 @@ export const EcosystemArticlePage: React.FC = () => {
     >
       <h1 className="wiki-page-title">{data.ecosystemName}</h1>
       <div className="wiki-tagline">
-        From Netdex — IUCN Global Ecosystem Typology (GET v2.1) &amp; Paleoenvironmental Biome
+        From NatDex — IUCN Global Ecosystem Typology (GET v2.1) &amp; Paleoenvironmental Biome
       </div>
 
       {data.description && <p className="wiki-lead-p">{data.description}</p>}
@@ -349,7 +349,7 @@ export const RegionArticlePage: React.FC = () => {
   return (
     <WikiLayout articleTitle={data.regionName}>
       <h1 className="wiki-page-title">{data.regionName}</h1>
-      <div className="wiki-tagline">From Netdex — Global Biogeographic Realm &amp; Sedimentary Province</div>
+      <div className="wiki-tagline">From NatDex — Global Biogeographic Realm &amp; Sedimentary Province</div>
 
       {/* Right Regional Locator Map Infobox */}
       <aside className="wiki-taxobox">
@@ -381,7 +381,7 @@ export const RegionArticlePage: React.FC = () => {
       </aside>
 
       <p className="wiki-lead-p">
-        <strong>{data.regionName}</strong> is a biogeographic distribution zone and paleontological province in Netdex,
+        <strong>{data.regionName}</strong> is a biogeographic distribution zone and paleontological province in NatDex,
         encompassing <strong>{data.ecosystemsPresent.length}</strong> distinct ecosystems and{' '}
         <strong>{data.occurrences.length}</strong> documented species-habitat occurrences.
       </p>
@@ -478,7 +478,7 @@ export const IntervalArticlePage: React.FC = () => {
     <WikiLayout articleTitle={data.intervalName}>
       <h1 className="wiki-page-title">{data.intervalName}</h1>
       <div className="wiki-tagline">
-        From Netdex — Chronostratigraphic Epoch / Stage ({data.temporalExtent})
+        From NatDex — Chronostratigraphic Epoch / Stage ({data.temporalExtent})
       </div>
 
       {/* Phanerozoic Strip Banner */}
@@ -653,7 +653,7 @@ export const CollectionArticlePage: React.FC = () => {
   return (
     <WikiLayout articleTitle={`Portal: ${data.title}`}>
       <h1 className="wiki-page-title">Portal: {data.title}</h1>
-      <div className="wiki-tagline">From Netdex — Curated Thematic Biodiversity Collection</div>
+      <div className="wiki-tagline">From NatDex — Curated Thematic Biodiversity Collection</div>
 
       {data.description && <p className="wiki-lead-p">{data.description}</p>}
 

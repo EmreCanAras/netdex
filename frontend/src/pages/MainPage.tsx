@@ -25,7 +25,7 @@ export const MainPage: React.FC = () => {
         setLoading(false);
       })
       .catch((err) => {
-        setError(err.message || 'Unable to connect to Netdex backend.');
+        setError(err.message || 'Unable to connect to NatDex backend.');
         setLoading(false);
       });
   }, []);
@@ -53,7 +53,7 @@ export const MainPage: React.FC = () => {
   return (
     <WikiLayout>
       {loading ? (
-        <div style={{ padding: 36, color: '#54595d' }}>Loading Netdex Main Page…</div>
+        <div style={{ padding: 36, color: '#4b5c6e' }}>Loading NatDex Main Page…</div>
       ) : error || !data ? (
         <div className="wiki-toast error">
           <strong>Database Connection Notice:</strong> {error}
@@ -65,40 +65,49 @@ export const MainPage: React.FC = () => {
         </div>
       ) : (
         <>
-          {/* Wikipedia Welcome Banner */}
-          <div className="mp-banner">
-            <div>
-              <h1
-                style={{
-                  fontFamily: 'var(--font-serif)',
-                  fontSize: '1.65rem',
-                  fontWeight: 400,
-                  margin: '0 0 4px 0',
-                }}
-              >
-                Welcome to <Link to="/wiki/species">Netdex</Link>,
-              </h1>
-              <div style={{ color: '#54595d', fontSize: '0.88rem' }}>
-                the relational biodiversity, deep-time paleobiology &amp; ecological network encyclopedia that anyone
-                can explore and curate.
+          {/* Kalos Pokédex Top-Screen Hero Banner */}
+          <div className="dex-hero-screen">
+            <div className="dex-hero-top dex-bokeh-bg">
+              <div className="dex-hero-title-group">
+                <h1 className="dex-hud-title">NATDEX ENCYCLOPEDIA</h1>
+                <div className="dex-hud-subtitle">
+                  Kingdom Animalia • Deep-Time Paleobiology • Ecological Food Webs
+                </div>
+              </div>
+
+              <div className="dex-hud-counters" aria-label="Catalog telemetry">
+                <div className="dex-hud-stat">
+                  <span className="dex-hud-stat-label">Cataloged</span>
+                  <span className="dex-hud-stat-val">{data.stats.speciesCount.toLocaleString()}</span>
+                </div>
+                <div className="dex-hud-stat">
+                  <span className="dex-hud-stat-label">Extant</span>
+                  <span className="dex-hud-stat-val">{data.stats.extantOrAssessedCount.toLocaleString()}</span>
+                </div>
+                <div className="dex-hud-stat">
+                  <span className="dex-hud-stat-label">Fossil</span>
+                  <span className="dex-hud-stat-val">†{data.stats.extinctCount.toLocaleString()}</span>
+                </div>
+                <div className="dex-hud-stat">
+                  <span className="dex-hud-stat-label">Links</span>
+                  <span className="dex-hud-stat-val">{data.stats.interactionCount.toLocaleString()}</span>
+                </div>
               </div>
             </div>
-            <div style={{ textAlign: 'right', fontSize: '0.84rem', color: '#202122' }}>
+
+            <div className="dex-hero-arch dex-silver-bar">
               <div>
-                <strong>{data.stats.speciesCount.toLocaleString()}</strong>{' '}
-                <Link to="/wiki/species">animal species</Link> ({data.stats.extantOrAssessedCount} extant • †
-                {data.stats.extinctCount} fossil)
+                Welcome to <strong><Link to="/wiki/species">NatDex</Link></strong> — the relational biodiversity &amp;
+                paleobiology encyclopedia that anyone can explore and curate.{' '}
+                <span style={{ color: '#4b5c6e', fontSize: '0.84rem' }}>
+                  ({data.stats.taxonCount.toLocaleString()} clades •{' '}
+                  {data.stats.occurrenceCount.toLocaleString()} habitat occurrences •{' '}
+                  {data.stats.citationCount.toLocaleString()} citations)
+                </span>
               </div>
-              <div>
-                <strong>{data.stats.interactionCount.toLocaleString()}</strong>{' '}
-                <Link to="/explore/network">biotic interactions</Link> •{' '}
-                <strong>{data.stats.occurrenceCount.toLocaleString()}</strong>{' '}
-                <Link to="/explore/habitats">habitat occurrences</Link>
-              </div>
-              <div style={{ color: '#54595d', fontSize: '0.78rem' }}>
-                {data.stats.taxonCount.toLocaleString()} clades • {data.stats.citationCount.toLocaleString()} literature
-                citations across {data.stats.referenceSourceCount.toLocaleString()} sources
-              </div>
+              <Link to="/wiki/species" className="wiki-btn wiki-btn-primary wiki-btn-sm">
+                Browse Full Dex →
+              </Link>
             </div>
           </div>
 
@@ -111,73 +120,37 @@ export const MainPage: React.FC = () => {
               marginBottom: 18,
             }}
           >
-            <Link
-              to="/explore/network"
-              style={{
-                border: '1px solid #c8ccd1',
-                background: '#f8fafd',
-                padding: '11px 14px',
-                display: 'flex',
-                alignItems: 'center',
-                gap: 12,
-                textDecoration: 'none',
-                color: '#202122',
-              }}
-            >
-              <Network size={22} color="#b32424" />
+            <Link to="/explore/network" className="dex-studio-card">
+              <Network size={22} color="#c62828" />
               <div>
-                <div style={{ fontWeight: 700, fontSize: '0.9rem', color: '#3366cc' }}>
+                <div style={{ fontWeight: 700, fontSize: '0.9rem', color: '#0062b8' }}>
                   Interactive Food Web Studio
                 </div>
-                <div style={{ fontSize: '0.77rem', color: '#54595d' }}>
+                <div style={{ fontSize: '0.77rem', color: '#4b5c6e' }}>
                   Explore multi-hop predation, scavenging &amp; symbiosis networks
                 </div>
               </div>
             </Link>
 
-            <Link
-              to="/explore/habitats"
-              style={{
-                border: '1px solid #c8ccd1',
-                background: '#f8fafd',
-                padding: '11px 14px',
-                display: 'flex',
-                alignItems: 'center',
-                gap: 12,
-                textDecoration: 'none',
-                color: '#202122',
-              }}
-            >
-              <Compass size={22} color="#14866d" />
+            <Link to="/explore/habitats" className="dex-studio-card">
+              <Compass size={22} color="#0f7f67" />
               <div>
-                <div style={{ fontWeight: 700, fontSize: '0.9rem', color: '#3366cc' }}>
+                <div style={{ fontWeight: 700, fontSize: '0.9rem', color: '#0062b8' }}>
                   Habitat &amp; Biogeographic Atlas
                 </div>
-                <div style={{ fontSize: '0.77rem', color: '#54595d' }}>
+                <div style={{ fontSize: '0.77rem', color: '#4b5c6e' }}>
                   World distribution map + 13 IUCN biomes × 28 regions matrix
                 </div>
               </div>
             </Link>
 
-            <Link
-              to="/explore/taxonomy"
-              style={{
-                border: '1px solid #c8ccd1',
-                background: '#f8fafd',
-                padding: '11px 14px',
-                display: 'flex',
-                alignItems: 'center',
-                gap: 12,
-                textDecoration: 'none',
-                color: '#202122',
-              }}
-            >
-              <GitBranch size={22} color="#6b3fa0" />
+            <Link to="/explore/taxonomy" className="dex-studio-card">
+              <GitBranch size={22} color="#59449e" />
               <div>
-                <div style={{ fontWeight: 700, fontSize: '0.9rem', color: '#3366cc' }}>
+                <div style={{ fontWeight: 700, fontSize: '0.9rem', color: '#0062b8' }}>
                   Hierarchical Tree of Life
                 </div>
-                <div style={{ fontSize: '0.77rem', color: '#54595d' }}>
+                <div style={{ fontSize: '0.77rem', color: '#4b5c6e' }}>
                   Navigate 1,168 clades from Eukaryota &amp; Animalia to Genus
                 </div>
               </div>
@@ -344,6 +317,54 @@ export const MainPage: React.FC = () => {
               )}
             </section>
           </div>
+
+          {/* Kalos Bottom-Screen Spotlight Dex Grid */}
+          {data.spotlightSpecies.length > 0 && (
+            <section className="dex-grid-screen" aria-label="Spotlight NatDex entries">
+              <div className="dex-grid-hud-bar">
+                <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                  <span style={{ color: '#e5f56d' }}>FEATURED DEX ENTRIES</span>
+                  <span style={{ opacity: 0.72, fontSize: '0.74rem' }}>EXTANT &amp; PREHISTORIC SPOTLIGHT</span>
+                </div>
+                <Link to="/wiki/species" style={{ color: '#e5f56d', fontSize: '0.76rem' }}>
+                  OPEN FULL INDEX ({data.stats.speciesCount}) →
+                </Link>
+              </div>
+              <div className="dex-grid-body">
+                <div className="dex-tile-grid">
+                  {data.spotlightSpecies.map((sp) => {
+                    const st = getLifeStatusMeta(sp.lifeStatus);
+                    return (
+                      <Link
+                        key={sp.speciesId}
+                        to={`/wiki/species/${sp.speciesId}`}
+                        className="dex-tile"
+                      >
+                        <div>
+                          <div className="dex-tile-sci">
+                            {st.isExtinct ? '†' : ''}
+                            {sp.scientificName}
+                          </div>
+                          <div className="dex-tile-common">
+                            {sp.primaryCommonName || sp.genusName || 'Animalia'}
+                          </div>
+                        </div>
+                        <div className="dex-tile-footer">
+                          <span
+                            className="status-badge"
+                            style={{ background: st.bg, color: st.fg, fontSize: '0.65rem', padding: '1px 7px' }}
+                          >
+                            {st.code}
+                          </span>
+                          <span className="dex-tile-num">No.{String(sp.speciesId).padStart(3, '0')}</span>
+                        </div>
+                      </Link>
+                    );
+                  })}
+                </div>
+              </div>
+            </section>
+          )}
 
           {/* Thematic Portals & IUCN Ecosystems */}
           <div className="mp-grid">

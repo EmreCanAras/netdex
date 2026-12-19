@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { useNavigate, useSearchParams } from 'react-router-dom';
-import { Plus } from 'lucide-react';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { LayoutGrid, List, Plus } from 'lucide-react';
 import { wikiApi } from '../api/client';
 import { CladeTreeExplorer } from '../components/CladeTreeExplorer';
 import { EcologicalNetworkGraph } from '../components/EcologicalNetworkGraph';
@@ -23,6 +23,7 @@ export const SpeciesDirectoryPage: React.FC = () => {
   const [lookups, setLookups] = useState<LookupsDto | null>(null);
   const [species, setSpecies] = useState<SpeciesSummary[]>([]);
   const [loading, setLoading] = useState(true);
+  const [viewMode, setViewMode] = useState<'dex' | 'table'>('dex');
 
   const q = searchParams.get('q') || '';
   const lifeStatus = searchParams.get('lifeStatus') || '';
@@ -143,57 +144,120 @@ export const SpeciesDirectoryPage: React.FC = () => {
       </div>
 
       {loading ? (
-        <div style={{ padding: 24, color: '#54595d' }}>Querying species catalog…</div>
+        <div style={{ padding: 24, color: '#4b5c6e' }}>Querying NatDex species catalog…</div>
       ) : (
-        <table className="wikitable">
-          <thead>
-            <tr>
-              <th>Scientific Name</th>
-              <th>Common Name</th>
-              <th>Genus &amp; Clade</th>
-              <th>Life Status</th>
-              <th>Trophic Links</th>
-              <th>Occurrences</th>
-            </tr>
-          </thead>
-          <tbody>
-            {species.map((sp) => {
-              const st = getLifeStatusMeta(sp.lifeStatus);
-              return (
-                <tr key={sp.speciesId}>
-                  <td>
-                    <WikiLink entityType="species" id={sp.speciesId} italic>
-                      <strong>
-                        {st.isExtinct ? '†' : ''}
-                        {sp.scientificName}
-                      </strong>
-                    </WikiLink>
-                  </td>
-                  <td>{sp.primaryCommonName || '—'}</td>
-                  <td>
-                    {sp.genusId && sp.genusName ? (
-                      <WikiLink entityType="taxon" id={sp.genusId} italic>
-                        {sp.genusName}
-                      </WikiLink>
-                    ) : (
-                      '—'
-                    )}
-                    {sp.parentTaxonName && (
-                      <span style={{ color: '#54595d', fontSize: '0.78rem' }}> ({sp.parentTaxonName})</span>
-                    )}
-                  </td>
-                  <td>
-                    <span className="status-badge" style={{ background: st.bg, color: st.fg }}>
-                      {st.label}
-                    </span>
-                  </td>
-                  <td>{sp.interactionCount}</td>
-                  <td>{sp.occurrenceCount}</td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
+        <section className="dex-grid-screen" aria-label="NatDex species index">
+          <div className="dex-grid-hud-bar">
+            <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+              <span style={{ color: '#e5f56d' }}>NATDEX CATALOG</span>
+              <span style={{ opacity: 0.78, fontSize: '0.75rem' }}>{species.length} ENTRIES SHOWN</span>
+            </div>
+            <div className="wiki-tab-group">
+              <button
+                type="button"
+                className={`wiki-tab ${viewMode === 'dex' ? 'active' : ''}`}
+                onClick={() => setViewMode('dex')}
+              >
+                <LayoutGrid size={13} /> Dex Grid
+              </button>
+              <button
+                type="button"
+                className={`wiki-tab ${viewMode === 'table' ? 'active' : ''}`}
+                onClick={() => setViewMode('table')}
+              >
+                <List size={13} /> Wiki Table
+              </button>
+            </div>
+          </div>
+
+          {viewMode === 'dex' ? (
+            <div className="dex-grid-body">
+              <div className="dex-tile-grid">
+                {species.map((sp) => {
+                  const st = getLifeStatusMeta(sp.lifeStatus);
+                  return (
+                    <Link key={sp.speciesId} to={`/wiki/species/${sp.speciesId}`} className="dex-tile">
+                      <div>
+                        <div className="dex-tile-sci">
+                          {st.isExtinct ? '†' : ''}
+                          {sp.scientificName}
+                        </div>
+                        <div className="dex-tile-common">
+                          {sp.primaryCommonName || sp.genusName || 'Animalia'}
+                        </div>
+                      </div>
+                      <div className="dex-tile-footer">
+                        <span
+                          className="status-badge"
+                          style={{ background: st.bg, color: st.fg, fontSize: '0.64rem', padding: '1px 7px' }}
+                        >
+                          {st.code}
+                        </span>
+                        <span className="dex-tile-num">No.{String(sp.speciesId).padStart(3, '0')}</span>
+                      </div>
+                    </Link>
+                  );
+                })}
+              </div>
+            </div>
+          ) : (
+            <div style={{ padding: 12, background: '#ffffff' }}>
+              <table className="wikitable" style={{ margin: 0 }}>
+                <thead>
+                  <tr>
+                    <th>No.</th>
+                    <th>Scientific Name</th>
+                    <th>Common Name</th>
+                    <th>Genus &amp; Clade</th>
+                    <th>Life Status</th>
+                    <th>Trophic Links</th>
+                    <th>Occurrences</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {species.map((sp) => {
+                    const st = getLifeStatusMeta(sp.lifeStatus);
+                    return (
+                      <tr key={sp.speciesId}>
+                        <td style={{ fontFamily: 'var(--font-mono)', fontWeight: 700, color: '#0b5c9e' }}>
+                          #{String(sp.speciesId).padStart(3, '0')}
+                        </td>
+                        <td>
+                          <WikiLink entityType="species" id={sp.speciesId} italic>
+                            <strong>
+                              {st.isExtinct ? '†' : ''}
+                              {sp.scientificName}
+                            </strong>
+                          </WikiLink>
+                        </td>
+                        <td>{sp.primaryCommonName || '—'}</td>
+                        <td>
+                          {sp.genusId && sp.genusName ? (
+                            <WikiLink entityType="taxon" id={sp.genusId} italic>
+                              {sp.genusName}
+                            </WikiLink>
+                          ) : (
+                            '—'
+                          )}
+                          {sp.parentTaxonName && (
+                            <span style={{ color: '#4b5c6e', fontSize: '0.78rem' }}> ({sp.parentTaxonName})</span>
+                          )}
+                        </td>
+                        <td>
+                          <span className="status-badge" style={{ background: st.bg, color: st.fg }}>
+                            {st.label}
+                          </span>
+                        </td>
+                        <td>{sp.interactionCount}</td>
+                        <td>{sp.occurrenceCount}</td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          )}
+        </section>
       )}
     </WikiLayout>
   );
@@ -611,7 +675,7 @@ export const CreateSpeciesPage: React.FC = () => {
     <WikiLayout>
       <h1 className="wiki-page-title">Create New Animalia Species Article</h1>
       <div className="wiki-tagline">
-        Contribute a new species entry to the Netdex 3NF relational catalog
+        Contribute a new species entry to the NatDex 3NF relational catalog
       </div>
 
       {error && <div className="wiki-toast error">{error}</div>}

@@ -170,7 +170,8 @@ export const SpeciesArticlePage: React.FC = () => {
           )}
       </h1>
       <div className="wiki-tagline">
-        From Netdex, the relational biodiversity &amp; paleobiology encyclopedia • Species ID #{article.speciesId}
+        From NatDex, the relational biodiversity &amp; paleobiology encyclopedia • NatDex No.
+        {String(article.speciesId).padStart(3, '0')}
       </div>
 
       {/* Mode 1: Edit & Contribute Tab */}

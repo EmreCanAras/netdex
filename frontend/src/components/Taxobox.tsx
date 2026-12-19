@@ -66,6 +66,15 @@ export const Taxobox: React.FC<{ article: SpeciesArticleDto }> = ({ article }) =
     <aside className="wiki-taxobox" aria-label="Scientific classification infobox">
       {/* Header */}
       <div className={`wiki-taxobox-header ${statusMeta.isExtinct ? 'extinct' : ''}`}>
+        <div className="wiki-taxobox-dexno">
+          <svg className="dex-pentagon" viewBox="0 0 24 24" aria-hidden="true">
+            <polygon points="12,2 22,9 18,21 6,21 2,9" fill="#0d2238" stroke="#ffffff" strokeWidth="1.8" />
+            <polygon points="12,4 12,19 7,18 4.5,10" fill="#e53935" />
+            <polygon points="12,4 19.5,10 17,18 12,19" fill="#1e88e5" />
+            <circle cx="12" cy="12" r="2.8" fill="#ffffff" />
+          </svg>
+          <span>No.{String(article.speciesId).padStart(3, '0')}</span>
+        </div>
         <div>
           {statusMeta.isExtinct && <span title="Extinct">† </span>}
           {article.primaryCommonName || <i style={{ fontWeight: 700 }}>{article.scientificName}</i>}

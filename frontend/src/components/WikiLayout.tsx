@@ -3,7 +3,6 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import {
   Compass,
   GitBranch,
-  Globe,
   Home,
   ListTree,
   Menu,
@@ -115,11 +114,11 @@ export const WikiLayout: React.FC<{
 
   return (
     <div>
-      {/* Top Sticky Vector 2022 Header */}
+      {/* Top Sticky Kalos × Wikipedia Header */}
       <header className="wiki-header">
         <button
           type="button"
-          className="wiki-btn wiki-btn-sm"
+          className="wiki-header-menu-btn"
           onClick={() => setSidebarOpen((v) => !v)}
           title="Toggle navigation sidebar"
           aria-label="Toggle navigation sidebar"
@@ -128,12 +127,17 @@ export const WikiLayout: React.FC<{
         </button>
 
         <Link to="/" className="wiki-brand">
-          <div className="wiki-globe">
-            <Globe size={20} />
+          <div className="wiki-globe" aria-hidden="true">
+            <svg viewBox="0 0 36 36" width="24" height="24">
+              <polygon points="18,3 32,13 27,31 9,31 4,13" fill="#0d2238" stroke="#e5f56d" strokeWidth="2" />
+              <polygon points="18,6 18,28 11,27 7,15" fill="#e53935" />
+              <polygon points="18,6 29,15 25,27 18,28" fill="#1e88e5" />
+              <circle cx="18" cy="18" r="4.5" fill="#ffffff" />
+            </svg>
           </div>
           <div className="wiki-wordmark">
-            <span className="wiki-wordmark-title">Netdex</span>
-            <span className="wiki-wordmark-sub">The Ecological Encyclopedia</span>
+            <span className="wiki-wordmark-title">NatDex</span>
+            <span className="wiki-wordmark-sub">Natural History Encyclopedia</span>
           </div>
         </Link>
 
@@ -145,7 +149,7 @@ export const WikiLayout: React.FC<{
               ref={searchInputRef}
               type="text"
               className="wiki-search-input"
-              placeholder="Search Netdex (species, vernacular names, clades, biomes, epochs)…"
+              placeholder="Search NatDex (species, vernacular names, clades, biomes, epochs)…"
               value={query}
               onFocus={() => results.length > 0 && setDropdownOpen(true)}
               onChange={(e) => setQuery(e.target.value)}
@@ -375,7 +379,7 @@ export const WikiLayout: React.FC<{
             }}
           >
             <div>
-              <strong>Netdex</strong> — Kingdom Animalia 3NF Relational Encyclopedia (PostgreSQL 16 + Spring Boot JDBC).
+              <strong>NatDex</strong> — Kingdom Animalia 3NF Relational Encyclopedia (PostgreSQL 16 + Spring Boot JDBC).
               Data reconciled from Catalogue of Life XR, GBIF, Wikidata, IUCN GET v2.1, PBDB, GloBI &amp; Mangal.
             </div>
             <div>Hover any internal blue link for a live Wikipedia Page Preview.</div>
