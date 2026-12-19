@@ -11,7 +11,10 @@ import {
 } from '../utils/taxonomyAndTime';
 import { WikiLink } from './WikiLink';
 
-export const Taxobox: React.FC<{ article: SpeciesArticleDto }> = ({ article }) => {
+export const Taxobox: React.FC<{
+  article: SpeciesArticleDto;
+  sectionMenu?: React.ReactNode;
+}> = ({ article, sectionMenu }) => {
   const [showAllLangs, setShowAllLangs] = useState(false);
   const [imgFailed, setImgFailed] = useState(false);
   const statusMeta = getLifeStatusMeta(article.lifeStatus);
@@ -64,6 +67,8 @@ export const Taxobox: React.FC<{ article: SpeciesArticleDto }> = ({ article }) =
   const distinctRegions = new Set(article.occurrences.map((o) => o.regionId)).size;
   const distinctEcosystems = new Set(article.occurrences.map((o) => o.ecosystemId)).size;
 
+  const hasMedia = Boolean(primaryMedia && !imgFailed);
+
   return (
     <aside className="wiki-taxobox" aria-label="Scientific classification infobox">
       {/* Header */}
@@ -101,7 +106,7 @@ export const Taxobox: React.FC<{ article: SpeciesArticleDto }> = ({ article }) =
       </div>
 
       {/* Specimen Media Plate */}
-      {primaryMedia && !imgFailed && (
+      {hasMedia && primaryMedia && (
         <div className="wiki-taxobox-media">
           <a
             href={primaryMedia.sourceUrl || primaryMedia.imageUrl}
@@ -111,14 +116,20 @@ export const Taxobox: React.FC<{ article: SpeciesArticleDto }> = ({ article }) =
           >
             <img
               src={primaryMedia.thumbUrl || primaryMedia.imageUrl}
-              alt={article.primaryCommonName ? `${article.primaryCommonName} (${article.scientificName})` : article.scientificName}
+              alt={
+                article.primaryCommonName
+                  ? `${article.primaryCommonName} (${article.scientificName})`
+                  : article.scientificName
+              }
               loading="lazy"
               onError={() => setImgFailed(true)}
             />
           </a>
           {primaryMedia.caption && (
             <div className="wiki-taxobox-media-caption">
-              {primaryMedia.caption.length > 130 ? primaryMedia.caption.slice(0, 127) + '…' : primaryMedia.caption}
+              {primaryMedia.caption.length > 120
+                ? primaryMedia.caption.slice(0, 117) + '…'
+                : primaryMedia.caption}
             </div>
           )}
           {(primaryMedia.attribution || primaryMedia.licenseCode) && (
@@ -130,6 +141,9 @@ export const Taxobox: React.FC<{ article: SpeciesArticleDto }> = ({ article }) =
           )}
         </div>
       )}
+
+      {/* Optional Inline Section Menu */}
+      {sectionMenu}
 
       {/* Authentic Wikipedia Phanerozoic Period Strip */}
       {temporalSpan && markerPosition && (

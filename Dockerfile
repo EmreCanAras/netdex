@@ -30,4 +30,4 @@ COPY database/ /app/database/
 ENV PORT=7860
 EXPOSE 7860
 
-ENTRYPOINT ["java", "-Xmx384m", "-jar", "/app/app.jar"]
+ENTRYPOINT ["java", "-Xmx300m", "-jar", "/app/app.jar"]

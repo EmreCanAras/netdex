@@ -1,9 +1,13 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import {
+  BookOpen,
+  ChevronDown,
+  ChevronUp,
   Compass,
   GitBranch,
   Home,
+  LayoutGrid,
   ListTree,
   Menu,
   Network,
@@ -24,9 +28,14 @@ export interface TocItem {
 export const WikiLayout: React.FC<{
   toc?: TocItem[];
   articleTitle?: string;
+  activeTocId?: string;
+  onSelectToc?: (id: string) => void;
+  lockViewport?: boolean;
   children: React.ReactNode;
-}> = ({ toc, articleTitle, children }) => {
+}> = ({ toc, articleTitle, activeTocId, onSelectToc, lockViewport, children }) => {
   const [sidebarOpen, setSidebarOpen] = useState(true);
+  const [labsOpen, setLabsOpen] = useState(true);
+  const [tocOpen, setTocOpen] = useState(true);
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<SearchResultItem[]>([]);
   const [dropdownOpen, setDropdownOpen] = useState(false);
@@ -116,16 +125,6 @@ export const WikiLayout: React.FC<{
     <div>
       {/* Top Sticky Kalos × Wikipedia Header */}
       <header className="wiki-header">
-        <button
-          type="button"
-          className="wiki-header-menu-btn"
-          onClick={() => setSidebarOpen((v) => !v)}
-          title="Toggle navigation sidebar"
-          aria-label="Toggle navigation sidebar"
-        >
-          <Menu size={17} />
-        </button>
-
         <Link to="/" className="wiki-brand">
           <div className="wiki-globe" aria-hidden="true">
             <svg viewBox="0 0 36 36" width="24" height="24">
@@ -258,133 +257,212 @@ export const WikiLayout: React.FC<{
       </header>
 
       {/* Main Two-Column Encyclopedia Shell */}
-      <div className={`wiki-shell ${sidebarOpen ? '' : 'sidebar-collapsed'}`}>
-        {sidebarOpen && (
-          <nav className="wiki-sidebar" aria-label="Encyclopedia navigation">
-            <div className="wiki-sidebar-section">
-              <div className="wiki-sidebar-heading">Navigation</div>
-              <ul className="wiki-nav-list">
-                <li>
-                  <Link
-                    to="/"
-                    className={`wiki-nav-link ${location.pathname === '/' ? 'active' : ''}`}
-                  >
-                    <Home size={15} /> Main page
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    to="/wiki/species"
-                    className={`wiki-nav-link ${location.pathname === '/wiki/species' ? 'active' : ''}`}
-                  >
-                    <ListTree size={15} /> All species A–Z
-                  </Link>
-                </li>
-                <li>
-                  <button
-                    type="button"
-                    onClick={handleRandomSpecies}
-                    className="wiki-nav-link"
-                    style={{ width: '100%', background: 'none', border: 'none', cursor: 'pointer', textAlign: 'left' }}
-                  >
-                    <Shuffle size={15} /> Random article
-                  </button>
-                </li>
-                <li>
-                  <Link
-                    to="/wiki/new"
-                    className={`wiki-nav-link ${location.pathname === '/wiki/new' ? 'active' : ''}`}
-                  >
-                    <PlusCircle size={15} /> Contribute species
-                  </Link>
-                </li>
-              </ul>
-            </div>
+      <div className={`wiki-shell ${sidebarOpen ? '' : 'sidebar-collapsed'} ${lockViewport ? 'viewport-locked' : ''}`}>
+        <nav
+          className={`wiki-sidebar ${sidebarOpen ? '' : 'collapsed'}`}
+          aria-label="Encyclopedia navigation"
+        >
+          <div className="wiki-sidebar-top-row">
+            <span className="wiki-sidebar-group-label" style={{ marginBottom: 0 }}>
+              MAIN
+            </span>
+            <button
+              type="button"
+              className="wiki-header-menu-btn"
+              onClick={() => setSidebarOpen((v) => !v)}
+              title={sidebarOpen ? 'Collapse sidebar' : 'Expand sidebar'}
+              aria-label={sidebarOpen ? 'Collapse sidebar' : 'Expand sidebar'}
+            >
+              <Menu size={16} />
+            </button>
+          </div>
 
-            <div className="wiki-sidebar-section">
-              <div className="wiki-sidebar-heading">Interactive Labs</div>
-              <ul className="wiki-nav-list">
+          {/* Collapsible Interactive Labs Tree Group (with hover flyout when collapsed) */}
+          <div className="wiki-sidebar-tree-group">
+            <button
+              type="button"
+              className={`wiki-nav-link wiki-nav-group-toggle ${
+                location.pathname.startsWith('/explore/') ? 'active' : ''
+              }`}
+              onClick={() => setLabsOpen((v) => !v)}
+              title="Interactive Labs"
+            >
+              <span className="wiki-nav-icon">
+                <LayoutGrid size={18} />
+              </span>
+              <span className="wiki-nav-label">Interactive Labs</span>
+              <span className="wiki-nav-chevron">
+                {labsOpen ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
+              </span>
+            </button>
+
+            {(labsOpen || !sidebarOpen) && (
+              <ul className="wiki-nav-tree">
                 <li>
                   <Link
                     to="/explore/network"
-                    className={`wiki-nav-link ${location.pathname === '/explore/network' ? 'active' : ''}`}
+                    className={`wiki-nav-sublink ${location.pathname === '/explore/network' ? 'active' : ''}`}
                   >
-                    <Network size={15} /> Food web studio
+                    <Network size={14} />
+                    <span>Food web studio</span>
                   </Link>
                 </li>
                 <li>
                   <Link
                     to="/explore/habitats"
-                    className={`wiki-nav-link ${location.pathname === '/explore/habitats' ? 'active' : ''}`}
+                    className={`wiki-nav-sublink ${location.pathname === '/explore/habitats' ? 'active' : ''}`}
                   >
-                    <Compass size={15} /> Habitat &amp; biome atlas
+                    <Compass size={14} />
+                    <span>Habitat &amp; atlas</span>
                   </Link>
                 </li>
                 <li>
                   <Link
                     to="/explore/taxonomy"
-                    className={`wiki-nav-link ${location.pathname === '/explore/taxonomy' ? 'active' : ''}`}
+                    className={`wiki-nav-sublink ${location.pathname === '/explore/taxonomy' ? 'active' : ''}`}
                   >
-                    <GitBranch size={15} /> Tree of life
+                    <GitBranch size={14} />
+                    <span>Tree of life</span>
                   </Link>
                 </li>
               </ul>
-            </div>
-
-            {toc && toc.length > 0 && (
-              <div className="wiki-sidebar-section">
-                <div className="wiki-sidebar-heading">Contents</div>
-                <ul className="wiki-nav-list">
-                  {articleTitle && (
-                    <li>
-                      <a
-                        href="#top"
-                        className="wiki-nav-link"
-                        style={{ fontWeight: 600, color: '#202122' }}
-                      >
-                        (Top)
-                      </a>
-                    </li>
-                  )}
-                  {toc.map((item) => (
-                    <li key={item.id}>
-                      <a
-                        href={`#${item.id}`}
-                        className="wiki-nav-link"
-                        style={item.indent ? { paddingLeft: 18, fontSize: '0.82rem' } : undefined}
-                      >
-                        {item.label}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
             )}
-          </nav>
-        )}
+          </div>
 
-        <main id="top" className="wiki-paper">
-          {children}
-          <footer
-            style={{
-              marginTop: 42,
-              paddingTop: 14,
-              borderTop: '1px solid #eaecf0',
-              fontSize: '0.78rem',
-              color: '#54595d',
-              display: 'flex',
-              justifyContent: 'space-between',
-              flexWrap: 'wrap',
-              gap: 8,
-            }}
-          >
-            <div>
-              <strong>NatDex</strong> — Kingdom Animalia 3NF Relational Encyclopedia (PostgreSQL 16 + Spring Boot JDBC).
-              Data reconciled from Catalogue of Life XR, GBIF, Wikidata, IUCN GET v2.1, PBDB, GloBI &amp; Mangal.
-            </div>
-            <div>Hover any internal blue link for a live Wikipedia Page Preview.</div>
-          </footer>
-        </main>
+          <ul className="wiki-nav-list">
+            <li>
+              <Link
+                to="/"
+                className={`wiki-nav-link ${location.pathname === '/' ? 'active' : ''}`}
+                title="Main page"
+              >
+                <span className="wiki-nav-icon">
+                  <Home size={18} />
+                </span>
+                <span className="wiki-nav-label">Main page</span>
+              </Link>
+            </li>
+            <li>
+              <Link
+                to="/wiki/species"
+                className={`wiki-nav-link ${location.pathname === '/wiki/species' ? 'active' : ''}`}
+                title="All species A–Z"
+              >
+                <span className="wiki-nav-icon">
+                  <ListTree size={18} />
+                </span>
+                <span className="wiki-nav-label">All species A–Z</span>
+              </Link>
+            </li>
+            <li>
+              <button
+                type="button"
+                onClick={handleRandomSpecies}
+                className="wiki-nav-link"
+                title="Random species"
+              >
+                <span className="wiki-nav-icon">
+                  <Shuffle size={18} />
+                </span>
+                <span className="wiki-nav-label">Random species</span>
+              </button>
+            </li>
+            <li>
+              <Link
+                to="/wiki/new"
+                className={`wiki-nav-link ${location.pathname === '/wiki/new' ? 'active' : ''}`}
+                title="Contribute species"
+              >
+                <span className="wiki-nav-icon">
+                  <PlusCircle size={18} />
+                </span>
+                <span className="wiki-nav-label">Contribute species</span>
+              </Link>
+            </li>
+          </ul>
+
+          {toc && toc.length > 0 && (
+            <>
+              <div className="wiki-sidebar-group-label" style={{ marginTop: 18 }}>
+                ARTICLE
+              </div>
+              <div className="wiki-sidebar-tree-group">
+                <button
+                  type="button"
+                  className="wiki-nav-link wiki-nav-group-toggle active"
+                  onClick={() => setTocOpen((v) => !v)}
+                  title="Table of Contents"
+                >
+                  <span className="wiki-nav-icon">
+                    <BookOpen size={18} />
+                  </span>
+                  <span className="wiki-nav-label">Contents</span>
+                  <span className="wiki-nav-chevron">
+                    {tocOpen ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
+                  </span>
+                </button>
+
+                {(tocOpen || !sidebarOpen) && (
+                  <ul className="wiki-nav-tree">
+                    {articleTitle && !onSelectToc && (
+                      <li>
+                        <a href="#top" className="wiki-nav-sublink active">
+                          <span>(Top)</span>
+                        </a>
+                      </li>
+                    )}
+                    {toc.map((item) => (
+                      <li key={item.id}>
+                        <a
+                          href={`#${item.id}`}
+                          className={`wiki-nav-sublink ${activeTocId === item.id ? 'active' : ''}`}
+                          style={item.indent ? { paddingLeft: 18, opacity: 0.85 } : undefined}
+                          onClick={
+                            onSelectToc
+                              ? (e) => {
+                                  e.preventDefault();
+                                  onSelectToc(item.id);
+                                }
+                              : undefined
+                          }
+                        >
+                          <span>{item.label}</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            </>
+          )}
+        </nav>
+
+        <div className="wiki-content-wrap">
+          <main id="top" className="wiki-paper">
+            {children}
+            {!lockViewport && (
+              <footer
+                style={{
+                  marginTop: 42,
+                  paddingTop: 14,
+                  borderTop: '1px solid #eaecf0',
+                  fontSize: '0.78rem',
+                  color: '#54595d',
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  flexWrap: 'wrap',
+                  gap: 8,
+                }}
+              >
+                <div>
+                  <strong>NatDex</strong> — Kingdom Animalia 3NF Relational Encyclopedia (PostgreSQL 16 + Spring Boot JDBC).
+                  Data reconciled from Catalogue of Life XR, GBIF, Wikidata, IUCN GET v2.1, PBDB, GloBI &amp; Mangal.
+                </div>
+                <div>Hover any internal blue link for a live Wikipedia Page Preview.</div>
+              </footer>
+            )}
+          </main>
+        </div>
       </div>
     </div>
   );

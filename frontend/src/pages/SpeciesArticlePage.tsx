@@ -6,6 +6,11 @@ import { BiogeographicExplorer } from '../components/BiogeographicExplorer';
 import { CitationRefBadges } from '../components/CitationRefBadge';
 import { CladeTreeExplorer } from '../components/CladeTreeExplorer';
 import { EcologicalNetworkGraph } from '../components/EcologicalNetworkGraph';
+import {
+  ARTICLE_SECTION_LABELS,
+  ArticleSectionKey,
+  SpeciesRadialMenu,
+} from '../components/SpeciesRadialMenu';
 import { Taxobox } from '../components/Taxobox';
 import { TocItem, WikiLayout } from '../components/WikiLayout';
 import { AutoLinkedText, WikiLink } from '../components/WikiLink';
@@ -27,6 +32,8 @@ export const SpeciesArticlePage: React.FC = () => {
   const [network, setNetwork] = useState<NetworkGraphDto | null>(null);
   const [hops, setHops] = useState<number>(1);
   const [activeTab, setActiveTab] = useState<'read' | 'lab' | 'edit'>('read');
+  const [activeSection, setActiveSection] = useState<ArticleSectionKey>('overview');
+  const [radialOpen, setRadialOpen] = useState(false);
   const [highlightedCite, setHighlightedCite] = useState<number | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -51,6 +58,8 @@ export const SpeciesArticlePage: React.FC = () => {
 
   useEffect(() => {
     setActiveTab('read');
+    setActiveSection('overview');
+    setRadialOpen(false);
     setHops(1);
   }, [speciesId]);
 
@@ -69,8 +78,33 @@ export const SpeciesArticlePage: React.FC = () => {
   };
 
   const handleHighlightCite = (num: number) => {
+    if (activeSection !== 'references' && activeSection !== 'all') {
+      setActiveSection('references');
+    }
     setHighlightedCite(num);
+    window.setTimeout(() => {
+      document.getElementById(`cite_note-${num}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }, 60);
     window.setTimeout(() => setHighlightedCite(null), 2600);
+  };
+
+  const tocIdToSection = (tocId: string): ArticleSectionKey => {
+    if (tocId === 'vernacular') return 'vernacular';
+    if (tocId === 'habitat-biogeography') return 'habitat';
+    if (tocId === 'ecological-network' || tocId === 'trophic-tables') return 'network';
+    if (tocId === 'taxonomy-clade') return 'taxonomy';
+    if (tocId === 'references') return 'references';
+    return 'overview';
+  };
+
+  const sectionToTocId: Record<ArticleSectionKey, string> = {
+    overview: 'overview',
+    vernacular: 'vernacular',
+    habitat: 'habitat-biogeography',
+    network: 'ecological-network',
+    taxonomy: 'taxonomy-clade',
+    references: 'references',
+    all: 'overview',
   };
 
   const toc: TocItem[] = useMemo(() => {
@@ -115,7 +149,13 @@ export const SpeciesArticlePage: React.FC = () => {
   const classCrumb = article.lineage.find((c) => c.taxonomicRank === 'CLASS');
 
   return (
-    <WikiLayout toc={toc} articleTitle={article.scientificName}>
+    <WikiLayout
+      toc={toc}
+      articleTitle={article.scientificName}
+      activeTocId={sectionToTocId[activeSection]}
+      onSelectToc={(tocId) => setActiveSection(tocIdToSection(tocId))}
+      lockViewport={activeTab === 'read'}
+    >
       {/* Top Wikipedia Vector Action Tabs */}
       <div className="wiki-tabs-bar">
         <div className="wiki-tab-group">
@@ -151,9 +191,13 @@ export const SpeciesArticlePage: React.FC = () => {
             <Edit3 size={14} /> Edit &amp; Contribute
           </button>
           {activeTab === 'read' && (
-            <a href="#references" className="wiki-tab">
+            <button
+              type="button"
+              className={`wiki-tab ${activeSection === 'references' ? 'active' : ''}`}
+              onClick={() => setActiveSection('references')}
+            >
               References ({article.references.length})
-            </a>
+            </button>
           )}
         </div>
       </div>
@@ -224,7 +268,7 @@ export const SpeciesArticlePage: React.FC = () => {
 
       {/* Mode 3: Classic Wikipedia Encyclopedia Article (with Inline Interactive Modules!) */}
       {activeTab === 'read' && (
-        <div>
+        <div className="species-console-wrapper">
           {article.collections.length > 0 && (
             <div className="wiki-hatnote">
               Featured in thematic {article.collections.length === 1 ? 'portal' : 'portals'}:{' '}
@@ -238,11 +282,30 @@ export const SpeciesArticlePage: React.FC = () => {
             </div>
           )}
 
-          {/* Right-Floated Wikipedia Taxobox */}
-          <Taxobox article={article} />
+          {/* Two-Column Split Console: Always-Visible Specimen Card (Left) + Active View Pane (Right) */}
+          <div className="species-console-split">
+            <div className="species-console-left">
+              <Taxobox article={article} />
+            </div>
 
-          {/* Lead Section & Curated Facts */}
-          <section id="overview">
+            <div className="species-console-right">
+              {/* Active Section Header Strip */}
+              <div className="article-section-pill-bar">
+                <span>
+                  View: <strong>{ARTICLE_SECTION_LABELS[activeSection]}</strong>
+                </span>
+                <button
+                  type="button"
+                  className="wiki-btn wiki-btn-sm"
+                  onClick={() => setRadialOpen(true)}
+                >
+                  Switch views
+                </button>
+              </div>
+
+              {/* 1. Lead Section & Curated Facts */}
+              {(activeSection === 'overview' || activeSection === 'all') && (
+              <section id="overview">
             <p className="wiki-lead-p">
               <strong>
                 <i>{article.scientificName}</i>
@@ -307,9 +370,10 @@ export const SpeciesArticlePage: React.FC = () => {
               </p>
             ))}
           </section>
+          )}
 
           {/* 2. Vernacular Names */}
-          {article.commonNames.length > 0 && (
+          {(activeSection === 'vernacular' || activeSection === 'all') && (
             <section id="vernacular">
               <h2 className="wiki-h2">
                 <span>Vernacular &amp; multilingual names</span>
@@ -321,33 +385,42 @@ export const SpeciesArticlePage: React.FC = () => {
                   [edit names]
                 </button>
               </h2>
-              <p style={{ margin: '0 0 10px', fontSize: '0.92rem' }}>
-                Across international zoological checklists and Wikidata lexical crosswalks,{' '}
-                <i>{article.scientificName}</i> is recorded under {article.commonNames.length} vernacular designations:
-              </p>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginBottom: 14 }}>
-                {article.commonNames.map((cn) => (
-                  <span
-                    key={cn.commonNameId}
-                    style={{
-                      background: '#f8f9fa',
-                      border: '1px solid #eaecf0',
-                      padding: '3px 9px',
-                      borderRadius: 2,
-                      fontSize: '0.83rem',
-                    }}
-                  >
-                    <strong>{cn.commonName}</strong>{' '}
-                    <span style={{ color: '#54595d', fontSize: '0.76rem' }}>
-                      ({getLanguageLabel(cn.language).split(' ')[0]})
-                    </span>
-                  </span>
-                ))}
-              </div>
+              {article.commonNames.length === 0 ? (
+                <p style={{ color: '#54595d', fontSize: '0.88rem' }}>
+                  No vernacular names recorded yet for <i>{article.scientificName}</i>.
+                </p>
+              ) : (
+                <>
+                  <p style={{ margin: '0 0 10px', fontSize: '0.92rem' }}>
+                    Across international zoological checklists and Wikidata lexical crosswalks,{' '}
+                    <i>{article.scientificName}</i> is recorded under {article.commonNames.length} vernacular designations:
+                  </p>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginBottom: 14 }}>
+                    {article.commonNames.map((cn) => (
+                      <span
+                        key={cn.commonNameId}
+                        style={{
+                          background: '#f8f9fa',
+                          border: '1px solid #eaecf0',
+                          padding: '3px 9px',
+                          borderRadius: 2,
+                          fontSize: '0.83rem',
+                        }}
+                      >
+                        <strong>{cn.commonName}</strong>{' '}
+                        <span style={{ color: '#54595d', fontSize: '0.76rem' }}>
+                          ({getLanguageLabel(cn.language).split(' ')[0]})
+                        </span>
+                      </span>
+                    ))}
+                  </div>
+                </>
+              )}
             </section>
           )}
 
           {/* 3. Habitat, Biogeography & Geological Intervals */}
+          {(activeSection === 'habitat' || activeSection === 'all') && (
           <section id="habitat-biogeography">
             <h2 className="wiki-h2 wiki-h2-clear">
               <span>Habitat, biogeography &amp; geological distribution</span>
@@ -369,8 +442,10 @@ export const SpeciesArticlePage: React.FC = () => {
               onHighlightCite={handleHighlightCite}
             />
           </section>
+          )}
 
           {/* 4. Ecological Interactions & Food Web */}
+          {(activeSection === 'network' || activeSection === 'all') && (
           <section id="ecological-network">
             <h2 className="wiki-h2 wiki-h2-clear">
               <span>Ecological interactions &amp; trophic network</span>
@@ -545,8 +620,10 @@ export const SpeciesArticlePage: React.FC = () => {
               )}
             </div>
           </section>
+          )}
 
           {/* 5. Taxonomic Neighborhood & Clade Tree */}
+          {(activeSection === 'taxonomy' || activeSection === 'all') && (
           <section id="taxonomy-clade">
             <h2 className="wiki-h2 wiki-h2-clear">
               <span>Taxonomic classification &amp; clade neighborhood</span>
@@ -557,8 +634,10 @@ export const SpeciesArticlePage: React.FC = () => {
               genusSiblings={article.genusSiblings}
             />
           </section>
+          )}
 
           {/* 6. References & Bibliographic Sources */}
+          {(activeSection === 'references' || activeSection === 'all') && (
           <section id="references">
             <h2 className="wiki-h2 wiki-h2-clear">
               <span>References</span>
@@ -585,6 +664,7 @@ export const SpeciesArticlePage: React.FC = () => {
               </ol>
             )}
           </section>
+          )}
 
           {/* Wikipedia Bottom Categories Box */}
           <div className="wiki-catlinks">
@@ -605,6 +685,24 @@ export const SpeciesArticlePage: React.FC = () => {
                 <Link to={`/wiki/collection/${c.collectionId}`}>{c.title}</Link>
               </React.Fragment>
             ))}
+          </div>
+            </div>
+          </div>
+
+          {/* Bottom-Docked Switch Views Radial Menu */}
+          <div className="species-bottom-dock">
+            <SpeciesRadialMenu
+              activeSection={activeSection}
+              onSelectSection={(sec) => setActiveSection(sec)}
+              open={radialOpen}
+              onToggle={setRadialOpen}
+              counts={{
+                commonNames: article.commonNames.length,
+                occurrences: article.occurrences.length,
+                interactions: article.interactions.length,
+                references: article.references.length,
+              }}
+            />
           </div>
         </div>
       )}
