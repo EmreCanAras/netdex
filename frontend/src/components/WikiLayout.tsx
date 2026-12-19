@@ -9,6 +9,7 @@ import {
   Home,
   LayoutGrid,
   ListTree,
+  MapPin,
   Menu,
   Network,
   PlusCircle,
@@ -298,6 +299,15 @@ export const WikiLayout: React.FC<{
 
             {(labsOpen || !sidebarOpen) && (
               <ul className="wiki-nav-tree">
+                <li>
+                  <Link
+                    to="/explore/map"
+                    className={`wiki-nav-sublink ${location.pathname === '/explore/map' ? 'active' : ''}`}
+                  >
+                    <MapPin size={14} />
+                    <span>World habitat map</span>
+                  </Link>
+                </li>
                 <li>
                   <Link
                     to="/explore/network"
