@@ -78,7 +78,7 @@ export const SpeciesArticlePage: React.FC = () => {
   };
 
   const handleHighlightCite = (num: number) => {
-    if (activeSection !== 'references' && activeSection !== 'all') {
+    if (activeSection !== 'references') {
       setActiveSection('references');
     }
     setHighlightedCite(num);
@@ -104,7 +104,6 @@ export const SpeciesArticlePage: React.FC = () => {
     network: 'ecological-network',
     taxonomy: 'taxonomy-clade',
     references: 'references',
-    all: 'overview',
   };
 
   const toc: TocItem[] = useMemo(() => {
@@ -304,7 +303,7 @@ export const SpeciesArticlePage: React.FC = () => {
               </div>
 
               {/* 1. Lead Section & Curated Facts */}
-              {(activeSection === 'overview' || activeSection === 'all') && (
+              {activeSection === 'overview' && (
               <section id="overview">
             <p className="wiki-lead-p">
               <strong>
@@ -373,7 +372,7 @@ export const SpeciesArticlePage: React.FC = () => {
           )}
 
           {/* 2. Vernacular Names */}
-          {(activeSection === 'vernacular' || activeSection === 'all') && (
+          {activeSection === 'vernacular' && (
             <section id="vernacular">
               <h2 className="wiki-h2">
                 <span>Vernacular &amp; multilingual names</span>
@@ -420,7 +419,7 @@ export const SpeciesArticlePage: React.FC = () => {
           )}
 
           {/* 3. Habitat, Biogeography & Geological Intervals */}
-          {(activeSection === 'habitat' || activeSection === 'all') && (
+          {activeSection === 'habitat' && (
           <section id="habitat-biogeography">
             <h2 className="wiki-h2 wiki-h2-clear">
               <span>Habitat, biogeography &amp; geological distribution</span>
@@ -445,7 +444,7 @@ export const SpeciesArticlePage: React.FC = () => {
           )}
 
           {/* 4. Ecological Interactions & Food Web */}
-          {(activeSection === 'network' || activeSection === 'all') && (
+          {activeSection === 'network' && (
           <section id="ecological-network">
             <h2 className="wiki-h2 wiki-h2-clear">
               <span>Ecological interactions &amp; trophic network</span>
@@ -623,7 +622,7 @@ export const SpeciesArticlePage: React.FC = () => {
           )}
 
           {/* 5. Taxonomic Neighborhood & Clade Tree */}
-          {(activeSection === 'taxonomy' || activeSection === 'all') && (
+          {activeSection === 'taxonomy' && (
           <section id="taxonomy-clade">
             <h2 className="wiki-h2 wiki-h2-clear">
               <span>Taxonomic classification &amp; clade neighborhood</span>
@@ -637,7 +636,7 @@ export const SpeciesArticlePage: React.FC = () => {
           )}
 
           {/* 6. References & Bibliographic Sources */}
-          {(activeSection === 'references' || activeSection === 'all') && (
+          {activeSection === 'references' && (
           <section id="references">
             <h2 className="wiki-h2 wiki-h2-clear">
               <span>References</span>

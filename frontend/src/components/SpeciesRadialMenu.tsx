@@ -2,10 +2,10 @@ import React, { useEffect, useRef } from 'react';
 import {
   BookMarked,
   BookOpen,
+  ChevronRight,
   Compass,
   GitBranch,
   Languages,
-  LayoutList,
   Network,
   Sparkles,
   X,
@@ -17,8 +17,7 @@ export type ArticleSectionKey =
   | 'habitat'
   | 'network'
   | 'taxonomy'
-  | 'references'
-  | 'all';
+  | 'references';
 
 export const ARTICLE_SECTION_LABELS: Record<ArticleSectionKey, string> = {
   overview: 'Overview',
@@ -27,29 +26,22 @@ export const ARTICLE_SECTION_LABELS: Record<ArticleSectionKey, string> = {
   network: 'Food Web',
   taxonomy: 'Clade Tree',
   references: 'References',
-  all: 'All Sections',
 };
 
-interface RadialNode {
+interface ViewMenuItem {
   key: ArticleSectionKey;
   label: string;
+  color: string;
   icon: React.ReactNode;
-  ring: 'outer' | 'inner';
-  /** Angle in degrees from top-center (0° = straight up, negative = left, positive = right) */
-  angleDeg: number;
 }
 
-const RADIAL_NODES: RadialNode[] = [
-  // Outer arc (3 outlined circles — matches Pokémon HOME outer ring)
-  { key: 'vernacular', label: 'Vernacular', icon: <Languages size={20} />, ring: 'outer', angleDeg: -42 },
-  { key: 'all', label: 'All Sections', icon: <LayoutList size={20} />, ring: 'outer', angleDeg: 0 },
-  { key: 'references', label: 'References', icon: <BookMarked size={20} />, ring: 'outer', angleDeg: 42 },
-
-  // Inner arc (4 filled teal circles — matches Pokémon HOME inner ring)
-  { key: 'overview', label: 'Overview', icon: <BookOpen size={20} />, ring: 'inner', angleDeg: -56 },
-  { key: 'habitat', label: 'Habitats', icon: <Compass size={20} />, ring: 'inner', angleDeg: -19 },
-  { key: 'network', label: 'Food Web', icon: <Network size={20} />, ring: 'inner', angleDeg: 19 },
-  { key: 'taxonomy', label: 'Clade Tree', icon: <GitBranch size={20} />, ring: 'inner', angleDeg: 56 },
+const VIEW_MENU_ITEMS: ViewMenuItem[] = [
+  { key: 'overview', label: 'OVERVIEW', color: '#0d9ee0', icon: <BookOpen size={36} strokeWidth={2.1} /> },
+  { key: 'habitat', label: 'HABITATS', color: '#16a34a', icon: <Compass size={36} strokeWidth={2.1} /> },
+  { key: 'network', label: 'FOOD WEB', color: '#ea580c', icon: <Network size={36} strokeWidth={2.1} /> },
+  { key: 'taxonomy', label: 'CLADE TREE', color: '#7c3aed', icon: <GitBranch size={36} strokeWidth={2.1} /> },
+  { key: 'vernacular', label: 'VERNACULAR', color: '#0891b2', icon: <Languages size={36} strokeWidth={2.1} /> },
+  { key: 'references', label: 'REFERENCES', color: '#d97706', icon: <BookMarked size={36} strokeWidth={2.1} /> },
 ];
 
 export const SpeciesRadialMenu: React.FC<{
@@ -84,20 +76,6 @@ export const SpeciesRadialMenu: React.FC<{
     };
   }, [open, onToggle]);
 
-  // Geometry for a 390 x 305 SVG/HTML concentric fan centered near the bottom X button
-  const cx = 195;
-  const cy = 266;
-  const rOuter = 205;
-  const rInner = 122;
-
-  const getPos = (radius: number, angleDeg: number) => {
-    const rad = ((angleDeg - 90) * Math.PI) / 180;
-    return {
-      x: cx + radius * Math.cos(rad),
-      y: cy + radius * Math.sin(rad),
-    };
-  };
-
   const badgeFor = (key: ArticleSectionKey): number | undefined => {
     if (!counts) return undefined;
     if (key === 'vernacular') return counts.commonNames;
@@ -110,57 +88,51 @@ export const SpeciesRadialMenu: React.FC<{
   return (
     <div className={`radial-trigger-bar ${open ? 'open' : ''}`} ref={containerRef}>
       {open && (
-        <div className="radial-dropdown" role="menu" aria-label="Switch views menu">
-          <div className="radial-sheet">
-            {/* Concentric Cerulean-Ice Rings SVG */}
-            <svg className="radial-rings-svg" viewBox="0 0 390 305" aria-hidden="true">
-              {/* Soft concentric background bands */}
-              <circle cx={cx} cy={cy} r={245} fill="none" stroke="rgba(255,255,255,0.72)" strokeWidth="10" />
-              <circle cx={cx} cy={cy} r={168} fill="none" stroke="rgba(13, 158, 224, 0.16)" strokeWidth="36" />
-              <circle cx={cx} cy={cy} r={88} fill="none" stroke="rgba(255,255,255,0.62)" strokeWidth="10" />
-              {/* Crisp cerulean guide arcs */}
-              <circle cx={cx} cy={cy} r={rOuter} fill="none" stroke="#0d9ee0" strokeWidth="1.6" />
-              <circle cx={cx} cy={cy} r={rInner} fill="none" stroke="#0d9ee0" strokeWidth="1.6" />
-            </svg>
+        <div className="swsh-fullscreen-menu" role="dialog" aria-label="Switch species view">
+          {/* Top-right Close Button */}
+          <button
+            type="button"
+            className="swsh-close-btn"
+            onClick={() => onToggle(false)}
+            aria-label="Close view menu"
+            title="Close (Esc)"
+          >
+            <X size={20} strokeWidth={2.6} />
+          </button>
 
-            {/* Radial Nodes */}
-            {RADIAL_NODES.map((node) => {
-              const r = node.ring === 'outer' ? rOuter : rInner;
-              const { x, y } = getPos(r, node.angleDeg);
-              const isActive = activeSection === node.key;
-              const count = badgeFor(node.key);
-              return (
-                <button
-                  key={node.key}
-                  type="button"
-                  role="menuitem"
-                  className={`radial-node radial-node-${node.ring} ${isActive ? 'active' : ''}`}
-                  style={{ left: `${x}px`, top: `${y}px` }}
-                  onClick={() => {
-                    onSelectSection(node.key);
-                    onToggle(false);
-                  }}
-                >
-                  <span className="radial-node-label">
-                    {node.label}
-                    {typeof count === 'number' && count > 0 ? ` (${count})` : ''}
-                  </span>
-                  <span className="radial-node-circle">{node.icon}</span>
-                </button>
-              );
-            })}
-
-            {/* Bottom-Center Close Button */}
-            <button
-              type="button"
-              className="radial-close-btn"
-              style={{ left: `${cx}px`, top: `${cy}px` }}
-              onClick={() => onToggle(false)}
-              aria-label="Close switch views menu"
-              title="Close"
-            >
-              <X size={20} strokeWidth={2.6} />
-            </button>
+          {/* Compact Full-Width Medallion Strip */}
+          <div className="swsh-menu-stage">
+            <div className="swsh-menu-heading">NATDEX • SWITCH VIEWS</div>
+            <div className="swsh-medallion-grid" role="menu">
+              {VIEW_MENU_ITEMS.map((item) => {
+                const isActive = activeSection === item.key;
+                const count = badgeFor(item.key);
+                return (
+                  <button
+                    key={item.key}
+                    type="button"
+                    role="menuitem"
+                    className={`swsh-medallion-btn ${isActive ? 'active' : ''}`}
+                    style={{ '--medallion-color': item.color } as React.CSSProperties}
+                    onClick={() => {
+                      onSelectSection(item.key);
+                      onToggle(false);
+                    }}
+                  >
+                    <span className="swsh-medallion-circle">
+                      <span className="swsh-pointer" aria-hidden="true">
+                        <ChevronRight size={18} strokeWidth={3.2} />
+                      </span>
+                      <span className="swsh-medallion-icon">{item.icon}</span>
+                    </span>
+                    <span className="swsh-medallion-label">
+                      {item.label}
+                      {typeof count === 'number' && count > 0 ? ` (${count})` : ''}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
           </div>
         </div>
       )}
@@ -170,7 +142,7 @@ export const SpeciesRadialMenu: React.FC<{
         className={`radial-trigger-btn ${open ? 'open' : ''}`}
         onClick={() => onToggle(!open)}
         aria-expanded={open}
-        aria-haspopup="menu"
+        aria-haspopup="dialog"
       >
         <span className="radial-trigger-dot">
           <Sparkles size={14} />
