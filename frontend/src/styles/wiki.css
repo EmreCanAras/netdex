@@ -2052,23 +2052,32 @@ a:hover {
   margin-top: 6px;
 }
 
-/* Bottom-of-Screen Docked Switch Views Bar */
+/* Bottom-of-Screen Docked Switch Views Bar (Fuses Seamlessly with Radial Panel When Open) */
 .species-bottom-dock {
   position: fixed;
   bottom: 12px;
   left: 50%;
   transform: translateX(-50%);
   z-index: 260;
-  width: min(410px, calc(100vw - 28px));
+  width: min(394px, calc(100vw - 24px));
 }
 
 .species-bottom-dock .radial-trigger-bar {
   padding: 6px 8px;
   border-radius: 999px;
-  background: linear-gradient(180deg, rgba(228, 244, 255, 0.96) 0%, rgba(204, 234, 252, 0.96) 100%);
+  background: linear-gradient(180deg, rgba(228, 244, 255, 0.97) 0%, rgba(204, 234, 252, 0.97) 100%);
   border: 2px solid #59b6e8;
   box-shadow: 0 8px 26px rgba(0, 58, 108, 0.28);
   backdrop-filter: blur(8px);
+  overflow: hidden;
+  transition: border-radius 0.16s ease, box-shadow 0.16s ease;
+}
+
+.species-bottom-dock .radial-trigger-bar.open {
+  padding: 0;
+  border-radius: 26px;
+  background: #eaf6ff;
+  box-shadow: 0 14px 38px rgba(0, 58, 108, 0.34);
 }
 
 .species-bottom-dock .radial-trigger-btn {
@@ -2076,14 +2085,31 @@ a:hover {
   box-shadow: none;
 }
 
+.species-bottom-dock .radial-trigger-bar.open .radial-trigger-btn {
+  border: none;
+  border-top: 1.5px solid #96cbef;
+  border-radius: 0;
+  padding: 11px 18px;
+  background: linear-gradient(180deg, #ffffff 0%, #e7f4ff 100%);
+}
+
 .species-bottom-dock .radial-dropdown {
-  position: absolute;
-  bottom: calc(100% + 12px);
+  position: relative;
+  bottom: auto;
   top: auto;
-  left: 50%;
-  transform: translateX(-50%);
+  left: auto;
+  transform: none;
   margin-top: 0;
-  z-index: 270;
+  width: 100%;
+  display: block;
+}
+
+.species-bottom-dock .radial-sheet {
+  width: 100%;
+  max-width: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
 }
 
 @media (max-width: 960px) {

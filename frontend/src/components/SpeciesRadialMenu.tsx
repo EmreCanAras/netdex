@@ -108,24 +108,7 @@ export const SpeciesRadialMenu: React.FC<{
   };
 
   return (
-    <div className="radial-trigger-bar" ref={containerRef}>
-      <button
-        type="button"
-        className={`radial-trigger-btn ${open ? 'open' : ''}`}
-        onClick={() => onToggle(!open)}
-        aria-expanded={open}
-        aria-haspopup="menu"
-      >
-        <span className="radial-trigger-dot">
-          <Sparkles size={14} />
-        </span>
-        <span className="radial-trigger-text">
-          <strong>Switch views</strong>
-          <span className="radial-trigger-kicker">Current: {ARTICLE_SECTION_LABELS[activeSection]}</span>
-        </span>
-        <span className="radial-trigger-hint">{open ? '▾' : '▴'}</span>
-      </button>
-
+    <div className={`radial-trigger-bar ${open ? 'open' : ''}`} ref={containerRef}>
       {open && (
         <div className="radial-dropdown" role="menu" aria-label="Switch views menu">
           <div className="radial-sheet">
@@ -167,7 +150,7 @@ export const SpeciesRadialMenu: React.FC<{
               );
             })}
 
-            {/* Bottom-Center Emerald Close Button */}
+            {/* Bottom-Center Close Button */}
             <button
               type="button"
               className="radial-close-btn"
@@ -181,6 +164,23 @@ export const SpeciesRadialMenu: React.FC<{
           </div>
         </div>
       )}
+
+      <button
+        type="button"
+        className={`radial-trigger-btn ${open ? 'open' : ''}`}
+        onClick={() => onToggle(!open)}
+        aria-expanded={open}
+        aria-haspopup="menu"
+      >
+        <span className="radial-trigger-dot">
+          <Sparkles size={14} />
+        </span>
+        <span className="radial-trigger-text">
+          <strong>Switch views</strong>
+          <span className="radial-trigger-kicker">Current: {ARTICLE_SECTION_LABELS[activeSection]}</span>
+        </span>
+        <span className="radial-trigger-hint">{open ? '▾' : '▴'}</span>
+      </button>
     </div>
   );
 };
