@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" fill="none">
+  <title>NatDex</title>
+  <defs>
+    <linearGradient id="sky" x2="0.8" y2="1">
+      <stop stop-color="#7bf5cc"/><stop offset="1" stop-color="#018499"/>
+    </linearGradient>
+    <linearGradient id="bill" x2="1" y2="0.45">
+      <stop stop-color="#fff586"/><stop offset=".54" stop-color="#ffcb3d"/><stop offset="1" stop-color="#ff8037"/>
+    </linearGradient>
+    <linearGradient id="wing" x2=".8" y2="1">
+      <stop stop-color="#dcff71"/><stop offset="1" stop-color="#35d998"/>
+    </linearGradient>
+  </defs>
+  <circle cx="34" cy="36" r="31" fill="url(#sky)" stroke="#e3fff4" stroke-width="3"/>
+  <path d="M6 36h56M34 6c19 11 19 49 0 60M34 6c-19 11-19 49 0 60" stroke="#dbfff9" stroke-opacity=".5" stroke-width="1.5"/>
+  <path d="M8 52C11 42 10 32 13 23 16 10 30 6 41 13L39 30C40 41 56 46 50 61 36 71 16 66 8 52Z" fill="#082c41"/>
+  <path d="M23 26C24 14 36 11 41 19L39 31C40 39 51 45 47 55 44 46 33 43 27 37 24 34 22 30 23 26Z" fill="#f2fff5"/>
+  <path d="M38 14Q66 11 68 37C59 31 47 34 36 29Q40 22 38 14Z" fill="url(#bill)" stroke="#082c41" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M38 27Q49 26 65 32Q48 32 37 29Z" fill="#e7652b"/>
+  <path d="M62 21Q69 26 69 39L60 34Q57 28 62 21Z" fill="#082c41"/>
+  <circle cx="30" cy="22" r="6" fill="#082c41"/>
+  <circle cx="31.5" cy="20.4" r="1.9" fill="white"/>
+  <path d="M6 62C4 45 17 37 37 40 35 56 25 64 6 62Z" fill="url(#wing)" stroke="#082c41" stroke-width="2.5"/>
+  <path d="M7 62Q17 49 31 44 16 54 12 63Z" fill="#082c41"/>
+</svg>

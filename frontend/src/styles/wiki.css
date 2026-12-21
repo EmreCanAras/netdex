@@ -13,6 +13,10 @@
   --dex-hud-olive-top: #4b5034;
   --dex-hud-olive-bot: #272c1d;
   --dex-hud-lime: #e5f56d;
+  --dex-leaf: #007456;
+  --dex-mint: #b8ffcf;
+  --dex-fern: #15966e;
+  --dex-mist: #e0f8eb;
   --dex-reticle-red: #e53935;
 
   /* Wikipedia Semantic Tokens (adapted to NatDex) */
@@ -48,7 +52,7 @@ html, body {
   padding: 0;
   background-color: var(--wiki-bg-canvas);
   background-image:
-    radial-gradient(circle at 12% 18%, rgba(46, 196, 245, 0.24) 0, rgba(46, 196, 245, 0) 26%),
+    radial-gradient(circle at 12% 18%, #52d89a4d 0, transparent 32%),
     radial-gradient(circle at 86% 22%, rgba(13, 158, 224, 0.2) 0, rgba(13, 158, 224, 0) 28%),
     radial-gradient(circle at 52% 88%, rgba(46, 196, 245, 0.16) 0, rgba(46, 196, 245, 0) 32%),
     linear-gradient(180deg, #cbe4f6 0%, #e1edf6 40%, #d4e3ef 100%);
@@ -115,8 +119,8 @@ a:hover {
     radial-gradient(circle at 8% 50%, rgba(166, 236, 255, 0.28) 0 32px, transparent 33px),
     radial-gradient(circle at 26% 12%, rgba(255, 255, 255, 0.15) 0 26px, transparent 27px),
     radial-gradient(circle at 78% 85%, rgba(166, 236, 255, 0.22) 0 34px, transparent 35px),
-    linear-gradient(180deg, #0066ad 0%, #0d99dc 58%, #1cb3eb 100%);
-  border-bottom: 3px solid #d5f5ff;
+    linear-gradient(110deg, #006955, #008a79 23%, #087ab3 58%, #006892 85%, #007968);
+  border-bottom: 3px solid #a2f3da;
   box-shadow: 0 3px 14px rgba(0, 58, 102, 0.28);
   height: 62px;
   display: flex;
@@ -156,17 +160,12 @@ a:hover {
 }
 
 .wiki-globe {
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  background: radial-gradient(circle at 32% 28%, #5be1ff, #0c89cc 62%, #004e85 100%);
-  border: 2px solid #ffffff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #ffffff;
-  box-shadow: 0 2px 8px rgba(0, 44, 82, 0.36), inset 0 1px 3px rgba(255, 255, 255, 0.7);
+  width: 48px;
+  height: 48px;
+  filter: drop-shadow(0 2px 3px #012a3880);
 }
+
+.wiki-wordmark-title span { color: var(--dex-mint); }
 
 .wiki-wordmark {
   display: flex;
@@ -397,7 +396,7 @@ a:hover {
   height: calc(100vh - 62px);
   overflow-y: auto;
   overflow-x: visible;
-  background: linear-gradient(180deg, #1b8ee2 0%, #2a83dc 52%, #397cd6 100%);
+  background: linear-gradient(165deg, #007968 0%, #087b92 40%, #166cb4 100%);
   border-right: 1px solid rgba(255, 255, 255, 0.22);
   box-shadow: 4px 0 20px rgba(0, 54, 108, 0.16);
   padding: 20px 14px 28px;
@@ -508,7 +507,7 @@ a:hover {
 .wiki-nav-link.active {
   font-weight: 600;
   color: #ffffff;
-  background: rgba(255, 255, 255, 0.18);
+  background: #064c5680;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 4px 12px rgba(0, 42, 92, 0.14);
   text-shadow: 0 0 12px rgba(255, 255, 255, 0.42);
 }

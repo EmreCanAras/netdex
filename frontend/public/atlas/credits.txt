@@ -1,0 +1,599 @@
+Earth imagery
+NASA Earth Observatory, Blue Marble Next Generation, July 2004, with topography and bathymetry.
+https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography-bathymetry/
+
+Continent outlines
+Natural Earth 1:50m countries, dissolved and simplified for this map.
+https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/
+Shaded areas illustrate broad geographic regions associated with NatDex records.
+They do not represent surveyed habitat boundaries or species ranges.
+
+Habitat illustrations
+Landscape photographs from Unsplash (https://unsplash.com/license).
+Modern landscapes illustrate ancient environments for habitats 12 and 13.
+1.jpg  https://images.unsplash.com/photo-1516214104703-d870798883c5
+2.jpg  https://images.unsplash.com/photo-1441974231531-c6227db76b6e
+3.jpg  https://images.unsplash.com/photo-1516026672322-bc52d61a55d5
+4.jpg  https://images.unsplash.com/photo-1473580044384-7ba9967e16a0
+5.jpg  https://images.unsplash.com/photo-1517783999520-f068d7431a60
+6.jpg  https://images.unsplash.com/photo-1464822759023-fed622ff2c3b
+7.jpg  https://images.unsplash.com/photo-1500382017468-9049fed747ef
+8.jpg  https://images.unsplash.com/photo-1473448912268-2022ce9509d8
+9.jpg  https://images.unsplash.com/photo-1510414842594-a61c69b5ae57
+10.jpg  https://images.unsplash.com/photo-1546026423-cc4642628d2b
+11.jpg  https://images.unsplash.com/photo-1518837695005-2083093ee35b
+12.jpg  https://images.unsplash.com/photo-1509316785289-025f5b846b35
+13.jpg  https://images.unsplash.com/photo-1507525428034-b723cf961d3e
+
+Africa · soundscapes and animal calls
+Each source below is marked CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+The local MP3 excerpts have been trimmed, filtered and levelled. The ambient
+recordings also have crossfaded loop points. Locations refer to the original
+recordings where given. Calls illustrate the animals and may be from captivity.
+
+Africa · bush.mp3
+African Bush.wav — CHRISFOPFILMS, Kruger National Park, South Africa
+https://freesound.org/people/CHRISFOPFILMS/sounds/277743/
+
+Savannas · savanna.mp3
+African savanna 2.wav — AugustSandberg, Masai Mara, Kenya
+https://freesound.org/people/AugustSandberg/sounds/202876/
+
+Forests · forest.mp3
+Forest Day - Bird Chirps, Insects — RealSquink, Tokai Forest, South Africa
+https://freesound.org/people/RealSquink/sounds/788118/
+
+Mountains · wind.mp3
+strong windy night.wav — 170129, North West, South Africa
+https://freesound.org/people/170129/sounds/408266/
+
+Fresh water · river.mp3
+Ambience of a river flowing in a forest.wav — Elandre01, Germiston, South Africa
+https://freesound.org/people/Elandre01/sounds/594414/
+
+Coasts · beach.mp3
+Beach Morning - Gentle Waves, Soft Sand — RealSquink, Kalk Bay, South Africa
+https://freesound.org/people/RealSquink/sounds/788119/
+
+Open ocean · coast.mp3
+Ocean Ambience — wesleywestmusic, Western Cape, South Africa
+https://freesound.org/people/wesleywestmusic/sounds/680677/
+
+Lion · lion.mp3
+Lion loud.mp3 — Bidone
+https://freesound.org/people/Bidone/sounds/69570/
+
+Elephant · elephant.mp3
+Elephant voice - trumpeting.ogg — தகவலுழவன், Wikimedia Commons
+https://commons.wikimedia.org/wiki/File:Elephant_voice_-_trumpeting.ogg
+The recording is labelled as elephant, without a species identification.
+
+Hippopotamus · hippo.mp3
+hippos.mp3 — toadie, Kafue River, Zambia
+https://freesound.org/people/toadie/sounds/194870/
+
+Plains zebra · zebra.mp3
+Zebras - Grant's Zebra Braying — TheKingOfGeeks360
+https://freesound.org/people/TheKingOfGeeks360/sounds/850661/
+
+World atlas audio · CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Ambient recordings illustrate habitats. The same recording can represent similar habitats across continents. Ancient settings use modern analogues.
+Freesound excerpts were trimmed and levelled. Ambient tracks have blended loop points.
+
+kashiwa.mp3 · Freesound - Japan_Kashiwa_Birds_24Bit_96KHz_MS-Stereo.wav by RutgerMuller
+https://freesound.org/people/RutgerMuller/sounds/361918/
+
+pine.mp3 · Freesound - Bird ambience. Coniferous forest dawn chorus. by SamsterBirdies
+https://freesound.org/people/SamsterBirdies/sounds/745273/
+
+antarctica.mp3 · Freesound - Pinguin Colony at Gourdin Island  in the Antarctica Peninsula by al.barbosa
+https://freesound.org/people/al.barbosa/sounds/150873/
+
+amazon.mp3 · Freesound - Dawn in the Amazonian Rainforest by felix.blume
+https://freesound.org/people/felix.blume/sounds/408048/
+
+outback.mp3 · Freesound - Morning Chorus.wav by samarobryn
+https://freesound.org/people/samarobryn/sounds/467066/
+
+spring.mp3 · Freesound - Morning birds 1.WAV by Sandermotions
+https://freesound.org/people/Sandermotions/sounds/275989/
+
+reef.mp3 · Freesound - Sea underwater with waves, crustacean chirps and bubbles by felix.blume
+https://freesound.org/people/felix.blume/sounds/705054/
+
+ice.mp3 · Freesound - AMBLake Water moving under ice, lake ambience in a windy forest, Stora Alljungen, Sweden by vhio
+https://freesound.org/people/vhio/sounds/790541/
+
+stream.mp3 · Freesound - Mountain Stream 001 by Auxide_Audio
+https://freesound.org/people/Auxide_Audio/sounds/585497/
+
+farm.mp3 · Freesound - Farm ambience_1.wav by YellowJacketStudios
+https://freesound.org/people/YellowJacketStudios/sounds/435671/
+
+desert.mp3 · Freesound - Cricket and birds singing, quiet breeze at dusk in the desert in Tres Bellotas road by felix.blume
+https://freesound.org/people/felix.blume/sounds/653364/
+
+jungle.mp3 · Freesound - rainforest mata atlantica.wav by Fenodyrie
+https://freesound.org/people/Fenodyrie/sounds/673163/
+
+meadow.mp3 · Freesound - -56 MS WILCZA WOLA ATMO insects on a summer meadow.wav by SoundEnsemble
+https://freesound.org/people/SoundEnsemble/sounds/550849/
+
+pacific.mp3 · Freesound - Pacific Beach.wav by microsome
+https://freesound.org/people/microsome/sounds/209355/
+
+sand.mp3 · Freesound - Desert sand - Dune atmosphere by Vrymaa
+https://freesound.org/people/Vrymaa/sounds/825860/
+
+japan.mp3 · Freesound - Cicada in Japanese forest. by macdaddyno1
+https://freesound.org/people/macdaddyno1/sounds/320060/
+
+canada.mp3 · Freesound - James Bay ambience - lake - distance of 50m from the shore by leonelmail
+https://freesound.org/people/leonelmail/sounds/579563/
+
+australia.mp3 · Freesound - Kookaburra.wav by Rimmer
+https://freesound.org/people/Rimmer/sounds/662080/
+
+tiger2.mp3 · Freesound - Angry tiger.wav by schots
+https://freesound.org/people/schots/sounds/439280/
+
+cow.mp3 · Freesound - Cow - Moo 5 - 96kHz.wav by JarredGibb
+https://freesound.org/people/JarredGibb/sounds/233134/
+
+donkey.mp3 · Freesound - Donkey braying in a field in the mountain of the High Atlas, Morocco. by felix.blume
+https://freesound.org/people/felix.blume/sounds/152938/
+
+horse.mp3 · Freesound - Horses - Shetland Pony; Neigh, Close Perspective by TheKingOfGeeks360
+https://freesound.org/people/TheKingOfGeeks360/sounds/832631/
+
+bear.mp3 · Freesound - Grizzly Bear growl eating by Nivatius
+https://freesound.org/people/Nivatius/sounds/519599/
+
+iNaturalist field recordings · CC0 1.0
+Short excerpts from research-grade observations. Natural background sounds and other animals may be audible.
+
+Lynx rufus · inat-1957458.mp3 · natashahaggard
+https://www.inaturalist.org/observations/362072968
+https://static.inaturalist.org/sounds/1957458.m4a?1779028466
+
+Felis catus · inat-1805243.mp3 · miyrumiyru
+https://www.inaturalist.org/observations/342887103
+https://static.inaturalist.org/sounds/1805243.mp3?1773485788
+
+Canis lupus · inat-829259.mp3 · elkins456
+https://www.inaturalist.org/observations/187221630
+https://static.inaturalist.org/sounds/829259.m4a?1697100264
+
+Canis latrans · inat-988194.mp3 · morekari
+https://www.inaturalist.org/observations/209940615
+https://static.inaturalist.org/sounds/988194.m4a?1714186816
+
+Canis aureus · inat-358708.mp3 · plucian
+https://www.inaturalist.org/observations/106974519
+https://static.inaturalist.org/sounds/358708.wav?1645195746
+
+Vulpes vulpes · inat-133868.mp3 · claudiarose
+https://www.inaturalist.org/observations/58209632
+https://static.inaturalist.org/sounds/133868.wav?1598925668
+
+Urocyon cinereoargenteus · inat-141045.mp3 · anna22
+https://www.inaturalist.org/observations/61902541
+https://static.inaturalist.org/sounds/141045.m4a?1602022569
+
+Lontra canadensis · inat-2226789.mp3 · annegp
+https://www.inaturalist.org/observations/414276105
+https://static.inaturalist.org/sounds/2226789.mp3?1794452881
+
+Procyon lotor · inat-1526512.mp3 · swords
+https://www.inaturalist.org/observations/290062927
+https://static.inaturalist.org/sounds/1526512.mp3?1750053783
+
+Nasua nasua · inat-566719.mp3 · paularomano
+https://www.inaturalist.org/observations/142783815
+https://static.inaturalist.org/sounds/566719.mp3?1669333064
+
+Mephitis mephitis · inat-1596029.mp3 · kristinpiston
+https://www.inaturalist.org/observations/304384700
+https://static.inaturalist.org/sounds/1596029.m4a?1754534626
+
+Zalophus californianus · inat-160423.mp3 · bradenjudson
+https://www.inaturalist.org/observations/68573605
+https://static.inaturalist.org/sounds/160423.mp3?1611531062
+
+Mirounga leonina · inat-1752898.mp3 · fungiranger
+https://www.inaturalist.org/observations/336552827
+https://static.inaturalist.org/sounds/1752898.m4a?1769671452
+
+Mirounga angustirostris · inat-1746874.mp3 · rich_fuller
+https://www.inaturalist.org/observations/335555690
+https://static.inaturalist.org/sounds/1746874.m4a?1768967260
+
+Sus scrofa · inat-449664.mp3 · truthseqr
+https://www.inaturalist.org/observations/118517713
+https://static.inaturalist.org/sounds/449664.wav?1653403143
+
+Cervus elaphus · inat-2170049.mp3 · pevel65
+https://www.inaturalist.org/observations/402843933
+https://static.inaturalist.org/sounds/2170049.wav?1790198897
+
+Dama dama · inat-833908.mp3 · at54
+https://www.inaturalist.org/observations/188259136
+https://static.inaturalist.org/sounds/833908.mp3?1697811018
+
+Capreolus capreolus · inat-1473758.mp3 · euqirneto
+https://www.inaturalist.org/observations/282587168
+https://static.inaturalist.org/sounds/1473758.mp3?1747731640
+
+Odocoileus virginianus · inat-2207540.mp3 · kzoebel
+https://www.inaturalist.org/observations/410513813
+https://static.inaturalist.org/sounds/2207540.wav?1792857618
+
+Phascolarctos cinereus · inat-1677939.mp3 · orchidrose
+https://www.inaturalist.org/observations/323107553
+https://static.inaturalist.org/sounds/1677939.m4a?1761444130
+
+Trichosurus vulpecula · inat-1305540.mp3 · finch_fanatic
+https://www.inaturalist.org/observations/261444488
+https://static.inaturalist.org/sounds/1305540.m4a?1739370546
+
+Haliaeetus leucocephalus · inat-2219136.mp3 · ben142
+https://www.inaturalist.org/observations/412485142
+https://static.inaturalist.org/sounds/2219136.m4a?1793765450
+
+Stephanoaetus coronatus · inat-2043914.mp3 · galpinmd
+https://www.inaturalist.org/observations/375562946
+https://static.inaturalist.org/sounds/2043914.wav?1782492360
+
+Accipiter nisus · inat-1597624.mp3 · sabear
+https://www.inaturalist.org/observations/304747275
+https://static.inaturalist.org/sounds/1597624.mp3?1754670207
+
+Buteo buteo · inat-2169394.mp3 · mbellac244
+https://www.inaturalist.org/observations/402699597
+https://static.inaturalist.org/sounds/2169394.m4a?1790162639
+
+Buteo jamaicensis · inat-774234.mp3 · truthseqr
+https://www.inaturalist.org/observations/174019620
+https://static.inaturalist.org/sounds/774234.wav?1689899260
+
+Circus aeruginosus · inat-1445068.mp3 · paulround1985
+https://www.inaturalist.org/observations/279055716
+https://static.inaturalist.org/sounds/1445068.wav?1746562483
+
+Circus cyaneus · inat-2065278.mp3 · euqirneto
+https://www.inaturalist.org/observations/379967237
+https://static.inaturalist.org/sounds/2065278.mp3?1783684259
+
+Milvus milvus · inat-935254.mp3 · mangoblatt
+https://www.inaturalist.org/observations/203215615
+https://static.inaturalist.org/sounds/935254.wav?1710933256
+
+Milvus migrans · inat-1417592.mp3 · shonali
+https://www.inaturalist.org/observations/275405927
+https://static.inaturalist.org/sounds/1417592.mp3?1745822198
+
+Pernis apivorus · inat-44313.mp3 · lvdt
+https://www.inaturalist.org/observations/29371054
+https://static.inaturalist.org/sounds/44313.mp3?1563877625
+
+Pandion haliaetus · inat-434571.mp3 · nonbinary-naturalist
+https://www.inaturalist.org/observations/116568982
+https://static.inaturalist.org/sounds/434571.wav?1652301575
+
+Falco peregrinus · inat-837039.mp3 · darylnolan
+https://www.inaturalist.org/observations/188970662
+https://static.inaturalist.org/sounds/837039.m4a?1698292026
+
+Falco tinnunculus · inat-1656274.mp3 · martintlustos
+https://www.inaturalist.org/observations/318390888
+https://static.inaturalist.org/sounds/1656274.mp3?1759495780
+
+Falco subbuteo · inat-2073011.mp3 · michiel71
+https://www.inaturalist.org/observations/381605040
+https://static.inaturalist.org/sounds/2073011.wav?1784100536
+
+Caracara plancus · inat-1287232.mp3 · aleosha
+https://www.inaturalist.org/observations/258733372
+https://static.inaturalist.org/sounds/1287232.m4a?1737115090
+
+Bubo bubo · inat-608299.mp3 · tcager
+https://www.inaturalist.org/observations/150227076
+https://static.inaturalist.org/sounds/608299.mp3?1677952744
+
+Bubo virginianus · inat-319893.mp3 · rudyard
+https://www.inaturalist.org/observations/99059484
+https://static.inaturalist.org/sounds/319893.mp3?1634972913
+
+Strix aluco · inat-433337.mp3 · plucian
+https://www.inaturalist.org/observations/116469790
+https://static.inaturalist.org/sounds/433337.wav?1652214128
+
+Strix varia · inat-1910934.mp3 · cvharris
+https://www.inaturalist.org/observations/356364342
+https://static.inaturalist.org/sounds/1910934.mp3?1777431797
+
+Asio otus · inat-1958449.mp3 · falcontierra
+https://www.inaturalist.org/observations/362479509
+https://static.inaturalist.org/sounds/1958449.m4a?1779043885
+
+Athene noctua · inat-565656.mp3 · harukano
+https://www.inaturalist.org/observations/142561323
+https://static.inaturalist.org/sounds/565656.mp3?1669070059
+
+Athene cunicularia · inat-861431.mp3 · mitidi
+https://www.inaturalist.org/observations/194183998
+https://static.inaturalist.org/sounds/861431.mp3?1702857699
+
+Glaucidium passerinum · inat-14127.mp3 · wouterkoch
+https://www.inaturalist.org/observations/5557217
+https://static.inaturalist.org/sounds/14127.mp3?1502951158
+
+Tyto alba · inat-1704577.mp3 · twig777
+https://www.inaturalist.org/observations/328636495
+https://static.inaturalist.org/sounds/1704577.mp3?1764350281
+
+Aptenodytes forsteri · inat-908836.mp3 · stevestevens
+https://www.inaturalist.org/observations/200575498
+https://static.inaturalist.org/sounds/908836.wav?1708998247
+
+Aptenodytes patagonicus · inat-364458.mp3 · stevestevens
+https://www.inaturalist.org/observations/107786503
+https://static.inaturalist.org/sounds/364458.wav?1646257915
+
+Pygoscelis adeliae · inat-364474.mp3 · stevestevens
+https://www.inaturalist.org/observations/107788518
+https://static.inaturalist.org/sounds/364474.wav?1646259866
+
+Pygoscelis papua · inat-901253.mp3 · stevestevens
+https://www.inaturalist.org/observations/199746957
+https://static.inaturalist.org/sounds/901253.mp3?1708307676
+
+Pygoscelis antarcticus · inat-2263300.mp3 · stevestevens
+https://www.inaturalist.org/observations/420536294
+https://static.inaturalist.org/sounds/2263300.wav?1797461759
+
+Eudyptula minor · inat-1273147.mp3 · tyler_mcbeth
+https://www.inaturalist.org/observations/256226932
+https://static.inaturalist.org/sounds/1273147.m4a?1735178995
+
+Gavia immer · inat-89127.mp3 · rsety
+https://www.inaturalist.org/observations/46049801
+https://static.inaturalist.org/sounds/89127.m4a?1589603257
+
+Tachybaptus ruficollis · inat-1337431.mp3 · ellyne
+https://www.inaturalist.org/observations/265610445
+https://static.inaturalist.org/sounds/1337431.wav?1742161177
+
+Phoebastria immutabilis · inat-1699251.mp3 · damienxw
+https://www.inaturalist.org/observations/327564602
+https://static.inaturalist.org/sounds/1699251.mp3?1763760444
+
+Fulmarus glacialis · inat-1769920.mp3 · twig777
+https://www.inaturalist.org/observations/339027556
+https://static.inaturalist.org/sounds/1769920.mp3?1771334836
+
+Morus bassanus · inat-1595658.mp3 · kalvinchan
+https://www.inaturalist.org/observations/304325645
+https://static.inaturalist.org/sounds/1595658.wav?1754510708
+
+Phalacrocorax carbo · inat-367008.mp3 · jeremybarker
+https://www.inaturalist.org/observations/108097119
+https://static.inaturalist.org/sounds/367008.wav?1646642227
+
+Fregata magnificens · inat-1285858.mp3 · stevestevens
+https://www.inaturalist.org/observations/258500345
+https://static.inaturalist.org/sounds/1285858.mp3?1736890887
+
+Ardea cinerea · inat-88353.mp3 · lorenzocolcergnan
+https://www.inaturalist.org/observations/45885780
+https://static.inaturalist.org/sounds/88353.m4a?1589476144
+
+Ardea herodias · inat-1686437.mp3 · sciencegirl02
+https://www.inaturalist.org/observations/324940466
+https://static.inaturalist.org/sounds/1686437.m4a?1762294913
+
+Ardea alba · inat-376772.mp3 · tentothe18th
+https://www.inaturalist.org/observations/109245952
+https://static.inaturalist.org/sounds/376772.m4a?1647982142
+
+Egretta garzetta · inat-1071496.mp3 · fobwsecretary
+https://www.inaturalist.org/observations/219703521
+https://static.inaturalist.org/sounds/1071496.m4a?1717236045
+
+Nycticorax nycticorax · inat-2045085.mp3 · damienxw
+https://www.inaturalist.org/observations/375798027
+https://static.inaturalist.org/sounds/2045085.mp3?1782561563
+
+Ciconia ciconia · inat-448862.mp3 · euqirneto
+https://www.inaturalist.org/observations/118417052
+https://static.inaturalist.org/sounds/448862.mp3?1653335529
+
+Cygnus olor · inat-1101131.mp3 · crazycootlady
+https://www.inaturalist.org/observations/223840993
+https://static.inaturalist.org/sounds/1101131.m4a?1718830101
+
+Cygnus cygnus · inat-1926866.mp3 · icemuon
+https://www.inaturalist.org/observations/358355230
+https://static.inaturalist.org/sounds/1926866.m4a?1777916797
+
+Cygnus atratus · inat-19335.mp3 · claudiarose
+https://www.inaturalist.org/observations/10725549
+https://static.inaturalist.org/sounds/19335.mp3?1523264533
+
+Anser anser · inat-2233651.mp3 · ben142
+https://www.inaturalist.org/observations/415552227
+https://static.inaturalist.org/sounds/2233651.m4a?1795061892
+
+Anser albifrons · inat-2171012.mp3 · dregyn
+https://www.inaturalist.org/observations/403056699
+https://static.inaturalist.org/sounds/2171012.m4a?1790272293
+
+Branta canadensis · inat-1808364.mp3 · cvharris
+https://www.inaturalist.org/observations/343301392
+https://static.inaturalist.org/sounds/1808364.mp3?1773662752
+
+Branta bernicla · inat-1659476.mp3 · twig777
+https://www.inaturalist.org/observations/319128496
+https://static.inaturalist.org/sounds/1659476.mp3?1759755938
+
+Anas platyrhynchos · inat-2098193.mp3 · kzoebel
+https://www.inaturalist.org/observations/387192514
+https://static.inaturalist.org/sounds/2098193.wav?1785594870
+
+Anas crecca · inat-1811805.mp3 · francescocecere
+https://www.inaturalist.org/observations/343662699
+https://static.inaturalist.org/sounds/1811805.mp3?1773853914
+
+Carduelis carduelis · inat-2248272.mp3 · theresa183
+https://www.inaturalist.org/observations/418234349
+https://static.inaturalist.org/sounds/2248272.m4a?1796213078
+
+Chloris chloris · inat-278059.mp3 · christiansw
+https://www.inaturalist.org/observations/87741188
+https://static.inaturalist.org/sounds/278059.mp3?1626716364
+
+Pyrrhula pyrrhula · inat-1461594.mp3 · martin--birder
+https://www.inaturalist.org/observations/281007206
+https://static.inaturalist.org/sounds/1461594.m4a?1747229601
+
+Loxia curvirostra · inat-2162953.mp3 · allan7
+https://www.inaturalist.org/observations/401234166
+https://static.inaturalist.org/sounds/2162953.m4a?1789739189
+
+Serinus canaria · inat-1774213.mp3 · concannonjm
+https://www.inaturalist.org/observations/339608550
+https://static.inaturalist.org/sounds/1774213.wav?1771707895
+
+Emberiza citrinella · inat-782249.mp3 · oecophylla
+https://www.inaturalist.org/observations/175903260
+https://static.inaturalist.org/sounds/782249.m4a?1690802795
+
+Cardinalis cardinalis · inat-2075999.mp3 · magpray
+https://www.inaturalist.org/observations/382288848
+https://static.inaturalist.org/sounds/2075999.m4a?1784300385
+
+Cyanocitta cristata · inat-1857349.mp3 · cvharris
+https://www.inaturalist.org/observations/349599336
+https://static.inaturalist.org/sounds/1857349.mp3?1776110046
+
+Gekko gecko · inat-1680692.mp3 · jilldevito
+https://www.inaturalist.org/observations/323675098
+https://static.inaturalist.org/sounds/1680692.m4a?1761668670
+
+Hemidactylus frenatus · inat-1750971.mp3 · rich_fuller
+https://www.inaturalist.org/observations/336261613
+https://static.inaturalist.org/sounds/1750971.m4a?1769452433
+
+Rana temporaria · inat-957820.mp3 · hhkaaks
+https://www.inaturalist.org/observations/206031859
+https://static.inaturalist.org/sounds/957820.mp3?1712562730
+
+Rana arvalis · inat-1382096.mp3 · bartholomewhasty
+https://www.inaturalist.org/observations/271409377
+https://static.inaturalist.org/sounds/1382096.m4a?1745060651
+
+Lithobates catesbeianus · inat-2060360.mp3 · saherron
+https://www.inaturalist.org/observations/378939741
+https://static.inaturalist.org/sounds/2060360.m4a?1783386614
+
+Lithobates clamitans · inat-1090602.mp3 · ajnelson
+https://www.inaturalist.org/observations/222260466
+https://static.inaturalist.org/sounds/1090602.m4a?1718208223
+
+Lithobates pipiens · inat-1831661.mp3 · sleepybirder
+https://www.inaturalist.org/observations/346295971
+https://static.inaturalist.org/sounds/1831661.m4a?1774925645
+
+Lithobates sylvaticus · inat-1786196.mp3 · zachary_bell
+https://www.inaturalist.org/observations/340681666
+https://static.inaturalist.org/sounds/1786196.m4a?1772322411
+
+Pelophylax ridibundus · inat-968412.mp3 · escol
+https://www.inaturalist.org/observations/207349932
+https://static.inaturalist.org/sounds/968412.mp3?1713159431
+
+Pelophylax lessonae · inat-1471815.mp3 · microvipera
+https://www.inaturalist.org/observations/282329690
+https://static.inaturalist.org/sounds/1471815.mp3?1747648407
+
+Bufo bufo · inat-1334306.mp3 · margherita_bg
+https://www.inaturalist.org/observations/265202510
+https://static.inaturalist.org/sounds/1334306.mpga?1741951039
+
+Bufotes viridis · inat-1126788.mp3 · margherita_bg
+https://www.inaturalist.org/observations/263257885
+https://static.inaturalist.org/sounds/1126788.wav?1720552963
+
+Epidalea calamita · inat-1972145.mp3 · janekirkegaard
+https://www.inaturalist.org/observations/364250168
+https://static.inaturalist.org/sounds/1972145.m4a?1779535197
+
+Anaxyrus americanus · inat-1489167.mp3 · cynthia722
+https://www.inaturalist.org/observations/284708523
+https://static.inaturalist.org/sounds/1489167.m4a?1748396210
+
+Anaxyrus boreas · inat-517059.mp3 · bradenjudson
+https://www.inaturalist.org/observations/130040578
+https://static.inaturalist.org/sounds/517059.m4a?1659998044
+
+Rhinella marina · inat-592770.mp3 · bethlea_bell
+https://www.inaturalist.org/observations/148040013
+https://static.inaturalist.org/sounds/592770.m4a?1675539515
+
+Hyla arborea · inat-1030761.mp3 · jeremybarker
+https://www.inaturalist.org/observations/214935344
+https://static.inaturalist.org/sounds/1030761.wav?1715403413
+
+Dryophytes cinereus · inat-25025.mp3 · andy71
+https://www.inaturalist.org/observations/15194192
+https://static.inaturalist.org/sounds/25025.wav?1534267438
+
+Dryophytes versicolor · inat-788665.mp3 · trish_the_birder
+https://www.inaturalist.org/observations/177432070
+https://static.inaturalist.org/sounds/788665.wav?1691540841
+
+Pseudacris crucifer · inat-1818858.mp3 · lina47741
+https://www.inaturalist.org/observations/344554114
+https://static.inaturalist.org/sounds/1818858.m4a?1774220315
+
+Bombina bombina · inat-731870.mp3 · trolleway
+https://www.inaturalist.org/observations/166455457
+https://static.inaturalist.org/sounds/731870.m4a?1686336169
+
+Bombina variegata · inat-683749.mp3 · jeremybarker
+https://www.inaturalist.org/observations/160075746
+https://static.inaturalist.org/sounds/683749.m4a?1683382701
+
+Alytes obstetricans · inat-1144130.mp3 · bmapp02
+https://www.inaturalist.org/observations/231883465
+https://static.inaturalist.org/sounds/1144130.m4a?1722021957
+
+Scaphiopus holbrookii · inat-1062587.mp3 · roseannamd
+https://www.inaturalist.org/observations/218548788
+https://static.inaturalist.org/sounds/1062587.m4a?1716777135
+
+Spea multiplicata · inat-14466.mp3 · chris_and_pamela_pipes
+https://www.inaturalist.org/observations/7090021
+https://static.inaturalist.org/sounds/14466.m4a?1502951678
+
+Hyperolius marmoratus · inat-1710001.mp3 · m_burger
+https://www.inaturalist.org/observations/329670362
+https://static.inaturalist.org/sounds/1710001.m4a?1765008900
+
+Kassina senegalensis · inat-862445.mp3 · m_burger
+https://www.inaturalist.org/observations/194419105
+https://static.inaturalist.org/sounds/862445.mp3?1703064656
+
+Eleutherodactylus coqui · inat-563644.mp3 · chao7
+https://www.inaturalist.org/observations/142051560
+https://static.inaturalist.org/sounds/563644.mp3?1668494996
+
+Apis mellifera · inat-980136.mp3 · kzoebel
+https://www.inaturalist.org/observations/208947014
+https://static.inaturalist.org/sounds/980136.m4a?1713900093
+
+Bombus impatiens · inat-786816.mp3 · kzoebel
+https://www.inaturalist.org/observations/176953885
+https://static.inaturalist.org/sounds/786816.m4a?1691326445

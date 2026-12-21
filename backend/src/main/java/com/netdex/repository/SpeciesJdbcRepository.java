@@ -81,12 +81,11 @@ public class SpeciesJdbcRepository {
                                 AND natdex_norm(scn.common_name) LIKE '%%' || natdex_norm(:searchQuery::TEXT) || '%%'))
               AND (:lifeStatus::TEXT IS NULL OR v.life_status = :lifeStatus::TEXT)
               AND (:taxonId::BIGINT IS NULL OR v.genus_id IN (SELECT taxon_id FROM clade))
-              AND (:ecosystemId::BIGINT IS NULL OR EXISTS (
+              AND ((:ecosystemId::BIGINT IS NULL AND :regionId::BIGINT IS NULL) OR EXISTS (
                     SELECT 1 FROM species_occurrences so
-                    WHERE so.species_id = v.species_id AND so.ecosystem_id = :ecosystemId::BIGINT))
-              AND (:regionId::BIGINT IS NULL OR EXISTS (
-                    SELECT 1 FROM species_occurrences so
-                    WHERE so.species_id = v.species_id AND so.region_id = :regionId::BIGINT))
+                    WHERE so.species_id = v.species_id
+                      AND (:ecosystemId::BIGINT IS NULL OR so.ecosystem_id = :ecosystemId::BIGINT)
+                      AND (:regionId::BIGINT IS NULL OR so.region_id = :regionId::BIGINT)))
               AND (:intervalId::BIGINT IS NULL OR EXISTS (
                     SELECT 1 FROM species_occurrences so
                     WHERE so.species_id = v.species_id AND so.interval_id = :intervalId::BIGINT))

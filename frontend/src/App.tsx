@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { lazy, Suspense, useEffect } from 'react';
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { HoverPreviewProvider } from './components/WikiLink';
 import {
@@ -19,6 +19,8 @@ import { MainPage } from './pages/MainPage';
 import { SpeciesArticlePage } from './pages/SpeciesArticlePage';
 import { WorldHabitatMapPage } from './pages/WorldHabitatMapPage';
 
+const AtlasPage = lazy(() => import('./pages/AtlasPage').then(module => ({ default: module.AtlasPage })));
+
 const ScrollToTop: React.FC = () => {
   const { pathname } = useLocation();
   useEffect(() => {
@@ -33,7 +35,8 @@ export const App: React.FC = () => {
       <HoverPreviewProvider>
         <ScrollToTop />
         <Routes>
-          <Route path="/" element={<MainPage />} />
+          <Route path="/" element={<Suspense fallback={null}><AtlasPage /></Suspense>} />
+          <Route path="/wiki" element={<MainPage />} />
           <Route path="/wiki/species" element={<SpeciesDirectoryPage />} />
           <Route path="/wiki/species/:id" element={<SpeciesArticlePage />} />
           <Route path="/wiki/taxon/:id" element={<TaxonArticlePage />} />

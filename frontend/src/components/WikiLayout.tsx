@@ -6,6 +6,7 @@ import {
   ChevronUp,
   Compass,
   GitBranch,
+  Globe2,
   Home,
   LayoutGrid,
   ListTree,
@@ -32,9 +33,10 @@ export const WikiLayout: React.FC<{
   activeTocId?: string;
   onSelectToc?: (id: string) => void;
   lockViewport?: boolean;
+  atlas?: boolean;
   children: React.ReactNode;
-}> = ({ toc, articleTitle, activeTocId, onSelectToc, lockViewport, children }) => {
-  const [sidebarOpen, setSidebarOpen] = useState(true);
+}> = ({ toc, articleTitle, activeTocId, onSelectToc, lockViewport, atlas, children }) => {
+  const [sidebarOpen, setSidebarOpen] = useState(!atlas);
   const [labsOpen, setLabsOpen] = useState(true);
   const [tocOpen, setTocOpen] = useState(true);
   const [query, setQuery] = useState('');
@@ -123,20 +125,21 @@ export const WikiLayout: React.FC<{
   };
 
   return (
-    <div>
+    <div className={atlas ? 'atlas-shell' : undefined} onKeyDown={(e) => {
+      if (atlas && e.key === 'Escape') setSidebarOpen(false);
+    }}>
       {/* Top Sticky Kalos × Wikipedia Header */}
       <header className="wiki-header">
+        {atlas && (
+          <button type="button" className="wiki-btn atlas-menu" aria-expanded={sidebarOpen}
+            aria-label="Encyclopedia menu" onClick={() => setSidebarOpen(!sidebarOpen)}>
+            <Menu size={18} />
+          </button>
+        )}
         <Link to="/" className="wiki-brand">
-          <div className="wiki-globe" aria-hidden="true">
-            <svg viewBox="0 0 36 36" width="24" height="24">
-              <polygon points="18,3 32,13 27,31 9,31 4,13" fill="#0d2238" stroke="#e5f56d" strokeWidth="2" />
-              <polygon points="18,6 18,28 11,27 7,15" fill="#e53935" />
-              <polygon points="18,6 29,15 25,27 18,28" fill="#1e88e5" />
-              <circle cx="18" cy="18" r="4.5" fill="#ffffff" />
-            </svg>
-          </div>
+          <img className="wiki-globe" src="/natdex.svg" alt="" width="48" height="48" />
           <div className="wiki-wordmark">
-            <span className="wiki-wordmark-title">NatDex</span>
+            <span className="wiki-wordmark-title">Nat<span>Dex</span></span>
             <span className="wiki-wordmark-sub">Natural History Encyclopedia</span>
           </div>
         </Link>
@@ -149,7 +152,7 @@ export const WikiLayout: React.FC<{
               ref={searchInputRef}
               type="text"
               className="wiki-search-input"
-              placeholder="Search NatDex (species, vernacular names, clades, biomes, epochs)…"
+              placeholder={atlas ? 'Search NatDex…' : 'Search NatDex (species, vernacular names, clades, biomes, epochs)…'}
               value={query}
               onFocus={() => results.length > 0 && setDropdownOpen(true)}
               onChange={(e) => setQuery(e.target.value)}
@@ -246,6 +249,7 @@ export const WikiLayout: React.FC<{
 
         {/* Right Quick Tools */}
         <div className="wiki-header-actions">
+          {atlas && <Link to="/wiki" className="wiki-btn"><BookOpen size={16} /> Encyclopedia</Link>}
           <button type="button" className="wiki-btn" onClick={handleRandomSpecies} title="Open a random species article">
             <Shuffle size={15} />
             <span>Random species</span>
@@ -259,6 +263,7 @@ export const WikiLayout: React.FC<{
 
       {/* Main Two-Column Encyclopedia Shell */}
       <div className={`wiki-shell ${sidebarOpen ? '' : 'sidebar-collapsed'} ${lockViewport ? 'viewport-locked' : ''}`}>
+        {atlas && sidebarOpen && <button className="atlas-scrim" aria-label="Close menu" onClick={() => setSidebarOpen(false)} />}
         <nav
           className={`wiki-sidebar ${sidebarOpen ? '' : 'collapsed'}`}
           aria-label="Encyclopedia navigation"
@@ -341,15 +346,21 @@ export const WikiLayout: React.FC<{
 
           <ul className="wiki-nav-list">
             <li>
+              <Link to="/" className={`wiki-nav-link ${atlas ? 'active' : ''}`} title="Explore Earth" onClick={() => atlas && setSidebarOpen(false)}>
+                <span className="wiki-nav-icon"><Globe2 size={18} /></span>
+                <span className="wiki-nav-label">Explore Earth</span>
+              </Link>
+            </li>
+            <li>
               <Link
-                to="/"
-                className={`wiki-nav-link ${location.pathname === '/' ? 'active' : ''}`}
-                title="Main page"
+                to="/wiki"
+                className={`wiki-nav-link ${location.pathname === '/wiki' ? 'active' : ''}`}
+                title="Encyclopedia"
               >
                 <span className="wiki-nav-icon">
                   <Home size={18} />
                 </span>
-                <span className="wiki-nav-label">Main page</span>
+                <span className="wiki-nav-label">Encyclopedia</span>
               </Link>
             </li>
             <li>

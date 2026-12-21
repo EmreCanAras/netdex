@@ -1,5 +1,6 @@
 package com.netdex;
 
+import com.fasterxml.jackson.databind.ObjectMapper;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
@@ -105,8 +106,7 @@ class NetdexBackendIntegrationTest {
                 .andExpect(jsonPath("$.facts", hasSize(1)))
                 .andReturn().getResponse().getContentAsString();
 
-        // Extract speciesId quickly
-        long newSpeciesId = Long.parseLong(resp.replaceAll(".*\"speciesId\":(\\d+).*", "$1"));
+        long newSpeciesId = new ObjectMapper().readTree(resp).required("speciesId").asLong();
 
         // 2. Add an occurrence
         mockMvc.perform(post("/api/species/" + newSpeciesId + "/occurrences")
@@ -122,6 +122,28 @@ class NetdexBackendIntegrationTest {
                             """))
                 .andExpect(status().isCreated())
                 .andExpect(jsonPath("$.occurrenceId", greaterThan(0)));
+
+        // Habitat and region filters must match the same occurrence on the atlas.
+        mockMvc.perform(post("/api/species/" + newSpeciesId + "/occurrences")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("""
+                            {
+                              "ecosystemId": 3,
+                              "intervalId": 2,
+                              "regionId": 4,
+                              "occurrenceStatus": "CONFIRMED",
+                              "citationSourceId": 5
+                            }
+                            """))
+                .andExpect(status().isCreated());
+        mockMvc.perform(get("/api/species").param("q", "Panthera spelaea")
+                        .param("ecosystemId", "3").param("regionId", "4"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$", hasSize(1)));
+        mockMvc.perform(get("/api/species").param("q", "Panthera spelaea")
+                        .param("ecosystemId", "5").param("regionId", "4"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$", empty()));
 
         // 3. Create an ecological interaction (Cave Lion predates Woolly Mammoth speciesId=2)
         mockMvc.perform(post("/api/interactions")
