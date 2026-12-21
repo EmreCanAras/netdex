@@ -4,6 +4,12 @@ import type { Continent } from './atlas';
 
 const calls = new Map(Object.entries(recordings));
 
+// Bundle the opening three seconds with the lazy map chunk. Playback still
+// requires a gesture, but no network round trip after the continent click.
+const intros = import.meta.glob<string>('../assets/intros/*.mp3', {
+  eager: true, query: '?inline', import: 'default',
+});
+
 export function hasCall(scientificName: string) {
   return calls.has(scientificName);
 }
@@ -35,8 +41,8 @@ function createPlayer() {
   let background: { source: AudioBufferSourceNode; gain: GainNode } | undefined;
 
   // A later selection must never be interrupted by an earlier download.
-  async function load(name: string, signal: AbortSignal) {
-    const response = await fetch(`/atlas/audio/${name}.mp3`, { signal });
+  async function load(url: string, signal: AbortSignal) {
+    const response = await fetch(url, { signal });
     if (!response.ok) throw new Error('Recording unavailable');
     const buffer = await context.decodeAudioData(await response.arrayBuffer());
     if (signal.aborted) return;
@@ -45,29 +51,43 @@ function createPlayer() {
     return source;
   }
 
-  async function loop(name: string, signal: AbortSignal) {
-    const source = await load(name, signal);
-    if (!source) return;
+  function fadeTo(source: AudioBufferSourceNode, fade: number, offset = 0) {
     const now = context.currentTime;
     const gain = context.createGain();
     gain.gain.setValueAtTime(0, now);
-    gain.gain.linearRampToValueAtTime(1, now + 0.85);
+    gain.gain.linearRampToValueAtTime(1, now + fade);
     source.loop = true;
     source.connect(gain).connect(ambience);
-    source.start();
+    source.start(now, offset);
     if (background) {
       const old = background;
       const level = old.gain.gain.value;
       old.gain.gain.cancelScheduledValues(now);
       old.gain.gain.setValueAtTime(level, now);
-      old.gain.gain.linearRampToValueAtTime(0, now + 0.85);
-      old.source.stop(now + 0.85);
+      old.gain.gain.linearRampToValueAtTime(0, now + fade);
+      old.source.stop(now + fade);
     }
     background = { source, gain };
+    return now;
+  }
+
+  async function loop(name: string, signal: AbortSignal) {
+    const intro = intros[`../assets/intros/${name}.mp3`];
+    const clip = intro && await load(intro, signal).catch(() => undefined);
+    if (signal.aborted) return;
+    const start = clip ? fadeTo(clip, 0.08) : undefined;
+    const source = await load(`/atlas/audio/${name}.mp3`, signal);
+    if (!source || signal.aborted) return;
+    if (start === undefined) {
+      fadeTo(source, 0.85);
+    } else {
+      // Continue from the same point, even if the intro looped on a slow link.
+      fadeTo(source, 0.2, (context.currentTime - start) % source.buffer!.duration);
+    }
   }
 
   async function call(name: string, signal: AbortSignal, finished: () => void) {
-    const source = await load(name, signal);
+    const source = await load(`/atlas/audio/${name}.mp3`, signal);
     if (!source) return;
     const gain = context.createGain();
     source.connect(gain).connect(master);
