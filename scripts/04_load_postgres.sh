@@ -13,6 +13,7 @@ SEED_SQL="${NETDEX_DIR}/database/02_seed.sql"
 MEDIA_MIGRATION_SQL="${NETDEX_DIR}/database/03_species_media_migration.sql"
 MEDIA_SEED_SQL="${NETDEX_DIR}/database/04_species_media_seed.sql"
 SEARCH_MIGRATION_SQL="${NETDEX_DIR}/database/05_multilingual_search_migration.sql"
+WIKI_ROUTINES_SQL="${NETDEX_DIR}/database/06_wiki_routines.sql"
 
 DB_HOST="${DB_HOST:-localhost}"
 DB_PORT="${DB_PORT:-5432}"
@@ -70,6 +71,9 @@ if [[ -f "${SEARCH_MIGRATION_SQL}" ]]; then
     echo "==> Applying multilingual search migration: ${SEARCH_MIGRATION_SQL}"
     PGPASSWORD="${DB_PASSWORD}" psql -v ON_ERROR_STOP=1 -h "${DB_HOST}" -p "${DB_PORT}" -U "${DB_USER}" -d "${DB_NAME}" -f "${SEARCH_MIGRATION_SQL}"
 fi
+
+echo "==> Applying wiki procedures and triggers: ${WIKI_ROUTINES_SQL}"
+PGPASSWORD="${DB_PASSWORD}" psql -1 -v ON_ERROR_STOP=1 -h "${DB_HOST}" -p "${DB_PORT}" -U "${DB_USER}" -d "${DB_NAME}" -f "${WIKI_ROUTINES_SQL}"
 
 echo "==> Verifying loaded row counts:"
 PGPASSWORD="${DB_PASSWORD}" psql -h "${DB_HOST}" -p "${DB_PORT}" -U "${DB_USER}" -d "${DB_NAME}" -c "

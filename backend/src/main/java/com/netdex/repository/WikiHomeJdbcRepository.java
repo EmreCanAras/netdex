@@ -164,48 +164,37 @@ public class WikiHomeJdbcRepository {
     }
 
     public DailyFactSelectionView getDailyFacts(String requestedDate) {
-        List<String> availableDates = jdbc.sql("""
-            SELECT publication_date::TEXT
-            FROM daily_fact_selections
-            WHERE publication_status IN ('PUBLISHED', 'SCHEDULED')
-            ORDER BY publication_date DESC
-            """).query(String.class).list();
+        // Use the same set of visible editions for the date picker, direct links and rotation.
+        record Edition(long id, String date, String status, boolean publishedToday) {}
+        List<Edition> editions = jdbc.sql("""
+            SELECT d.selection_id, d.publication_date::TEXT AS pub_date, d.publication_status,
+                   d.publication_date = CURRENT_DATE AND d.publication_status = 'PUBLISHED' AS published_today
+            FROM daily_fact_selections d
+            WHERE d.publication_status IN ('PUBLISHED', 'SCHEDULED')
+              AND EXISTS (
+                  SELECT 1 FROM daily_fact_items i
+                  JOIN interesting_facts f ON f.fact_id = i.fact_id
+                  WHERE i.selection_id = d.selection_id AND f.publication_status = 'PUBLISHED'
+              )
+            ORDER BY d.publication_date DESC
+            """).query((rs, row) -> new Edition(rs.getLong("selection_id"), rs.getString("pub_date"),
+                        rs.getString("publication_status"), rs.getBoolean("published_today"))).list();
+        List<String> availableDates = editions.stream().map(Edition::date).toList();
 
-        Optional<Long> selectionOpt;
+        Optional<Edition> selected;
         if (requestedDate != null && !requestedDate.isBlank()) {
-            selectionOpt = jdbc.sql("""
-                SELECT selection_id FROM daily_fact_selections
-                WHERE publication_date = CAST(:pubDate AS DATE)
-                """).param("pubDate", requestedDate).query(Long.class).optional();
+            selected = editions.stream().filter(e -> e.date().equals(requestedDate.trim())).findFirst();
         } else {
-            // Match today if available, otherwise pick deterministic day-of-year rotation or latest published
-            selectionOpt = jdbc.sql("""
-                SELECT selection_id FROM daily_fact_selections
-                WHERE publication_date = CURRENT_DATE
-                  AND publication_status = 'PUBLISHED'
-                """).query(Long.class).optional();
-            if (selectionOpt.isEmpty() && !availableDates.isEmpty()) {
-                int idx = Math.floorMod(LocalDate.now().getDayOfYear(), availableDates.size());
-                String chosenDate = availableDates.get(idx);
-                selectionOpt = jdbc.sql("""
-                    SELECT selection_id FROM daily_fact_selections
-                    WHERE publication_date = CAST(:pubDate AS DATE)
-                    """).param("pubDate", chosenDate).query(Long.class).optional();
+            selected = editions.stream().filter(Edition::publishedToday).findFirst();
+            if (selected.isEmpty() && !editions.isEmpty()) {
+                int index = LocalDate.now().getDayOfYear() % editions.size();
+                selected = Optional.of(editions.get(index));
             }
         }
-
-        if (selectionOpt.isEmpty()) {
+        if (selected.isEmpty()) {
             return new DailyFactSelectionView(null, requestedDate, "NONE", List.of(), availableDates);
         }
-
-        long selectionId = selectionOpt.get();
-        record Header(long id, String pubDate, String status) {}
-        Header hdr = jdbc.sql("""
-            SELECT selection_id, publication_date::TEXT AS pub_date, publication_status
-            FROM daily_fact_selections WHERE selection_id = :id
-            """).param("id", selectionId)
-                .query((rs, rn) -> new Header(rs.getLong("selection_id"), rs.getString("pub_date"), rs.getString("publication_status")))
-                .single();
+        Edition edition = selected.get();
 
         String itemsSql = """
             SELECT
@@ -229,12 +218,12 @@ public class WikiHomeJdbcRepository {
             LEFT JOIN ecological_interactions ei ON ei.interaction_id = fs.interaction_id
             LEFT JOIN animal_species src_sp ON src_sp.species_id = ei.source_species_id
             LEFT JOIN animal_species tgt_sp ON tgt_sp.species_id = ei.target_species_id
-            WHERE dfi.selection_id = :selId
+            WHERE dfi.selection_id = :selId AND f.publication_status = 'PUBLISHED'
             ORDER BY dfi.display_order ASC, f.fact_id ASC
             """;
 
         List<DailyFactEntry> entries = jdbc.sql(itemsSql)
-                .param("selId", selectionId)
+                .param("selId", edition.id())
                 .query((rs, rn) -> new DailyFactEntry(
                         rs.getLong("fact_id"),
                         rs.getInt("display_order"),
@@ -245,7 +234,7 @@ public class WikiHomeJdbcRepository {
                         rs.getString("subject_subtitle")
                 )).list();
 
-        return new DailyFactSelectionView(hdr.id(), hdr.pubDate(), hdr.status(), entries, availableDates);
+        return new DailyFactSelectionView(edition.id(), edition.date(), edition.status(), entries, availableDates);
     }
 
     public List<CollectionCard> getAllCollections() {

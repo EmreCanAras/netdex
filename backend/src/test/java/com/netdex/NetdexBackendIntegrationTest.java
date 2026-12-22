@@ -6,20 +6,61 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.http.MediaType;
+import org.springframework.jdbc.core.simple.JdbcClient;
 import org.springframework.test.context.ActiveProfiles;
 import org.springframework.test.web.servlet.MockMvc;
 
+import static org.assertj.core.api.Assertions.assertThat;
 import static org.hamcrest.Matchers.*;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.*;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 
-@SpringBootTest
+@SpringBootTest(properties = "netdex.sql-log-dir=target/test-logs")
 @AutoConfigureMockMvc
 @ActiveProfiles("standalone")
 class NetdexBackendIntegrationTest {
 
     @Autowired
     private MockMvc mockMvc;
+
+    @Autowired
+    private JdbcClient jdbc;
+
+    @Test
+    void missingMediaAndMissingSpeciesBothReturnNotFound() throws Exception {
+        mockMvc.perform(get("/atlas/audio/missing.mp3"))
+                .andExpect(status().isNotFound());
+        mockMvc.perform(get("/api/species/9999999"))
+                .andExpect(status().isNotFound())
+                .andExpect(jsonPath("$.code").value("NOT_FOUND"));
+    }
+
+    @Test
+    void viewsCoverTheCatalogAndResolveSpeciesAndMedia() {
+        assertThat(jdbc.sql("""
+                SELECT count(*) = (SELECT count(*) FROM animal_species)
+                   AND count(DISTINCT species_id) = count(*)
+                   AND bool_or(scientific_name = 'Panthera leo' AND genus_name = 'Panthera')
+                FROM v_species_full_profile
+                """).query(Boolean.class).single()).isTrue();
+
+        assertThat(jdbc.sql("""
+                SELECT count(*) = (SELECT count(*) FROM ecological_interactions)
+                   AND bool_and(v.source_scientific_name = src.scientific_name
+                            AND v.target_scientific_name = dst.scientific_name)
+                FROM v_ecological_network v
+                JOIN animal_species src ON src.species_id = v.source_species_id
+                JOIN animal_species dst ON dst.species_id = v.target_species_id
+                """).query(Boolean.class).single()).isTrue();
+
+        assertThat(jdbc.sql("""
+                SELECT count(*) = (SELECT count(DISTINCT species_id) FROM species_media)
+                   AND count(*) = count(DISTINCT v.species_id)
+                   AND bool_and(v.thumb_url = coalesce(m.thumb_url, m.image_url))
+                FROM v_species_primary_media v
+                JOIN species_media m USING (species_id, media_id)
+                """).query(Boolean.class).single()).isTrue();
+    }
 
     @Test
     void mainPageSearchAndPreviewsWorkAgainstSeedDatabase() throws Exception {

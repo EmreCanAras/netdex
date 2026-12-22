@@ -53,6 +53,7 @@ public class StandalonePostgresConfig {
         Path mediaMigrationPath = dbDir.resolve("03_species_media_migration.sql");
         Path mediaSeedPath = dbDir.resolve("04_species_media_seed.sql");
         Path searchMigrationPath = dbDir.resolve("05_multilingual_search_migration.sql");
+        Path routinesPath = dbDir.resolve("06_wiki_routines.sql");
 
         log.info("Initializing schema from {} and seed from {}...", schemaPath, seedPath);
         try (var conn = ds.getConnection(); var stmt = conn.createStatement()) {
@@ -72,6 +73,8 @@ public class StandalonePostgresConfig {
                 log.info("Applying multilingual search migration from {}...", searchMigrationPath);
                 stmt.execute(Files.readString(searchMigrationPath, StandardCharsets.UTF_8));
             }
+            log.info("Installing wiki procedures and triggers from {}...", routinesPath);
+            stmt.execute(Files.readString(routinesPath, StandardCharsets.UTF_8));
         } catch (Exception e) {
             throw new IllegalStateException("Failed to initialize standalone PostgreSQL from SQL scripts", e);
         }

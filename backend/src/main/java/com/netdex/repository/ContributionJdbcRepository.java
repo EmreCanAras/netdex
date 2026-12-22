@@ -8,6 +8,7 @@ import org.springframework.stereotype.Repository;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.util.List;
+import java.util.Locale;
 
 @Repository
 public class ContributionJdbcRepository {
@@ -62,7 +63,7 @@ public class ContributionJdbcRepository {
      */
     @Transactional
     public long attachCitation(CitationAttachRequest req) {
-        String col = switch (req.targetType().trim().toUpperCase()) {
+        String col = switch (req.targetType().trim().toUpperCase(Locale.ROOT)) {
             case "TAXON" -> "taxon_id";
             case "SPECIES" -> "species_id";
             case "ECOSYSTEM" -> "ecosystem_id";
@@ -96,40 +97,16 @@ public class ContributionJdbcRepository {
      */
     @Transactional
     public long createFact(FactCreateRequest req) {
-        String subjectCol = switch (req.subjectType().trim().toUpperCase()) {
-            case "SPECIES" -> "species_id";
-            case "ECOSYSTEM" -> "ecosystem_id";
-            case "INTERACTION" -> "interaction_id";
-            default -> throw new IllegalArgumentException("Unsupported fact subjectType: " + req.subjectType());
-        };
-
-        long factId = jdbc.sql("""
-            INSERT INTO interesting_facts (fact_text, publication_status)
-            VALUES (:text, :status)
-            RETURNING fact_id
+        return jdbc.sql("""
+            CALL create_wiki_fact(:text, :status, :subjectType, :subjectId, CAST(:sourceId AS bigint), NULL)
             """)
                 .param("text", req.factText().trim())
-                .param("status", req.publicationStatus().trim().toUpperCase())
+                .param("status", req.publicationStatus().trim())
+                .param("subjectType", req.subjectType().trim())
+                .param("subjectId", req.subjectId())
+                .param("sourceId", req.citationSourceId())
                 .query(Long.class)
                 .single();
-
-        jdbc.sql("INSERT INTO fact_subjects (fact_id, " + subjectCol + ") VALUES (:factId, :subjectId)")
-                .param("factId", factId)
-                .param("subjectId", req.subjectId())
-                .update();
-
-        if (req.citationSourceId() != null) {
-            jdbc.sql("""
-                INSERT INTO entity_citations (source_id, fact_id)
-                VALUES (:sourceId, :factId)
-                ON CONFLICT DO NOTHING
-                """)
-                    .param("sourceId", req.citationSourceId())
-                    .param("factId", factId)
-                    .update();
-        }
-
-        return factId;
     }
 
     @Transactional
@@ -141,7 +118,7 @@ public class ContributionJdbcRepository {
             WHERE fact_id = :id
             """)
                 .param("text", req.factText().trim())
-                .param("status", req.publicationStatus().trim().toUpperCase())
+                .param("status", req.publicationStatus().trim().toUpperCase(Locale.ROOT))
                 .param("id", factId)
                 .update();
         if (updated == 0) {
@@ -161,30 +138,14 @@ public class ContributionJdbcRepository {
 
     @Transactional
     public long scheduleDailyFact(DailyFactScheduleRequest req) {
-        Long selectionId = jdbc.sql("""
-            SELECT selection_id FROM daily_fact_selections
-            WHERE publication_date = CAST(:pubDate AS DATE)
-            """).param("pubDate", req.publicationDate().trim()).query(Long.class).optional().orElse(null);
-
-        if (selectionId == null) {
-            selectionId = jdbc.sql("""
-                INSERT INTO daily_fact_selections (publication_date, publication_status)
-                VALUES (CAST(:pubDate AS DATE), 'PUBLISHED')
-                RETURNING selection_id
-                """).param("pubDate", req.publicationDate().trim()).query(Long.class).single();
-        }
-
         int order = req.displayOrder() != null && req.displayOrder() > 0 ? req.displayOrder() : 1;
-        jdbc.sql("""
-            INSERT INTO daily_fact_items (selection_id, fact_id, display_order)
-            VALUES (:selId, :factId, :ord)
-            ON CONFLICT (selection_id, fact_id) DO UPDATE SET display_order = EXCLUDED.display_order
+        return jdbc.sql("""
+            CALL schedule_daily_fact(CAST(:pubDate AS date), :factId, :ord, NULL)
             """)
-                .param("selId", selectionId)
+                .param("pubDate", req.publicationDate().trim())
                 .param("factId", req.factId())
                 .param("ord", order)
-                .update();
-
-        return selectionId;
+                .query(Long.class)
+                .single();
     }
 }

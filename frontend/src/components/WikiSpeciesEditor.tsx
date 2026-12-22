@@ -217,7 +217,7 @@ export const WikiSpeciesEditor: React.FC<{
       });
       setNewFactText('');
       await onRefresh();
-      notify('success', 'Published curated encyclopedia fact via Exclusive Arc fact_subjects.');
+      notify('success', newFactStatus === 'PUBLISHED' ? 'Fact published.' : 'Fact saved.');
     } catch (err: any) {
       notify('error', err.message);
     }
@@ -916,7 +916,9 @@ export const WikiSpeciesEditor: React.FC<{
                               await wikiApi.scheduleDailyFact(scheduleDate, f.factId, 1);
                               notify(
                                 'success',
-                                `Scheduled Fact #${f.factId} for Main Page “Did you know…” on ${scheduleDate}.`
+                                f.publicationStatus === 'PUBLISHED'
+                                  ? `Scheduled Fact #${f.factId} for Main Page “Did you know…” on ${scheduleDate}.`
+                                  : `Scheduled Fact #${f.factId} for ${scheduleDate}. Publish the fact to show it on the Main Page.`
                               );
                             } catch (err: any) {
                               notify('error', err.message);

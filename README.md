@@ -31,7 +31,7 @@ python3 netdex/scripts/03_transform_load.py
 ## Database Setup
 
 ### Option A: Native PostgreSQL (Linux — Recommended if Docker is not installed)
-If PostgreSQL 16+ is already running locally on port `5432`, run the loader script (it will prompt for `sudo` once to create the `admin` role and `netdex` database if they don't exist yet, then apply `01_schema.sql` and `02_seed.sql`):
+For a fresh PostgreSQL 16+ installation on port `5432`, the loader creates the `admin` role and `netdex` database if needed and runs scripts 01 through 06. The loader rebuilds the schema and replaces existing data.
 
 ```bash
 ./netdex/scripts/04_load_postgres.sh
@@ -47,11 +47,27 @@ If PostgreSQL 16+ is already running locally on port `5432`, run the loader scri
    ```
 
    #### Reloading after regenerating `database/02_seed.sql`
-   PostgreSQL runs initialization scripts (`01_schema.sql` and `02_seed.sql`) only when the volume is empty. Reset the volume and reload with:
+   Docker runs the numbered SQL scripts only when the volume is empty. For a disposable development database, the following commands remove the volume and reload the entire dataset.
    ```bash
    docker compose down -v
    docker compose up -d
    ```
+
+### Upgrading an existing database
+
+If scripts 01 through 05 are already installed, run only the following migration from the repository root before starting the updated backend. It preserves existing data and can be reapplied.
+
+```bash
+psql -h localhost -U admin -d netdex -v ON_ERROR_STOP=1 -1 -f database/06_wiki_routines.sql
+```
+
+The `standalone` profile installs the procedures and triggers automatically in its temporary database.
+
+### Backend SQL logs and tests
+
+Run `./mvnw test` from `backend/` to exercise the API against embedded PostgreSQL 16. The tests write to `target/test-logs/sql.log`. The running application writes to `logs/sql.log` relative to its working directory. Set `--netdex.sql-log-dir=/path/to/logs` to change that directory.
+
+Each line contains a UTC timestamp and the SQL submitted by Spring JDBC. Bound parameters appear as `?`. Procedure calls appear as `CALL` statements. A log line records an execution attempt, including attempts that roll back. Archives rotate daily or at 10 MB, with a seven-day history and a 50 MB archive limit.
 
 ### DBeaver / IntelliJ Database Connection Info
 - **Host:** `localhost` | **Port:** `5432`

@@ -1,5 +1,6 @@
 package com.netdex.repository;
 
+import com.netdex.dto.ContributionDtos.FactCreateRequest;
 import com.netdex.dto.ContributionDtos.InteractionCreateRequest;
 import com.netdex.dto.WikiDtos.*;
 import com.netdex.exception.ResourceNotFoundException;
@@ -13,9 +14,11 @@ import java.util.*;
 public class NetworkJdbcRepository {
 
     private final JdbcClient jdbc;
+    private final ContributionJdbcRepository contributions;
 
-    public NetworkJdbcRepository(JdbcClient jdbc) {
+    public NetworkJdbcRepository(JdbcClient jdbc, ContributionJdbcRepository contributions) {
         this.jdbc = jdbc;
+        this.contributions = contributions;
     }
 
     public NetworkGraphDto getSpeciesEgoNetwork(
@@ -210,22 +213,8 @@ public class NetworkJdbcRepository {
                 .single();
 
         if (req.interactionFactText() != null && !req.interactionFactText().isBlank()) {
-            long factId = jdbc.sql("""
-                INSERT INTO interesting_facts (fact_text, publication_status)
-                VALUES (:text, 'PUBLISHED')
-                RETURNING fact_id
-                """)
-                    .param("text", req.interactionFactText().trim())
-                    .query(Long.class)
-                    .single();
-
-            jdbc.sql("""
-                INSERT INTO fact_subjects (fact_id, interaction_id)
-                VALUES (:factId, :intId)
-                """)
-                    .param("factId", factId)
-                    .param("intId", interactionId)
-                    .update();
+            contributions.createFact(new FactCreateRequest(
+                    req.interactionFactText(), "PUBLISHED", "INTERACTION", interactionId, null));
         }
 
         if (req.citationSourceId() != null) {

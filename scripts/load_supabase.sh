@@ -14,6 +14,7 @@ SEED_SQL="${ROOT_DIR}/database/02_seed.sql"
 MEDIA_MIGRATION_SQL="${ROOT_DIR}/database/03_species_media_migration.sql"
 MEDIA_SEED_SQL="${ROOT_DIR}/database/04_species_media_seed.sql"
 SEARCH_MIGRATION_SQL="${ROOT_DIR}/database/05_multilingual_search_migration.sql"
+WIKI_ROUTINES_SQL="${ROOT_DIR}/database/06_wiki_routines.sql"
 
 if [[ -z "${DATABASE_URL:-}" ]]; then
   echo "ERROR: Please set DATABASE_URL to your Supabase Session Pooler (port 5432) or Direct URI." >&2
@@ -40,6 +41,9 @@ if [[ -f "${SEARCH_MIGRATION_SQL}" ]]; then
   echo "==> Applying multilingual search migration (05_multilingual_search_migration.sql)..."
   psql -v ON_ERROR_STOP=1 "${DATABASE_URL}" -f "${SEARCH_MIGRATION_SQL}"
 fi
+
+echo "==> Applying wiki procedures and triggers (06_wiki_routines.sql)..."
+psql -1 -v ON_ERROR_STOP=1 "${DATABASE_URL}" -f "${WIKI_ROUTINES_SQL}"
 
 echo "==> 3/3 Verifying Supabase row counts:"
 psql "${DATABASE_URL}" -c "

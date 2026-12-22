@@ -13,9 +13,11 @@ import java.util.*;
 public class SpeciesJdbcRepository {
 
     private final JdbcClient jdbc;
+    private final ContributionJdbcRepository contributions;
 
-    public SpeciesJdbcRepository(JdbcClient jdbc) {
+    public SpeciesJdbcRepository(JdbcClient jdbc, ContributionJdbcRepository contributions) {
         this.jdbc = jdbc;
+        this.contributions = contributions;
     }
 
     public List<SpeciesSummary> listSpecies(
@@ -665,32 +667,8 @@ public class SpeciesJdbcRepository {
         }
 
         if (req.initialLeadFact() != null && !req.initialLeadFact().isBlank()) {
-            long factId = jdbc.sql("""
-                INSERT INTO interesting_facts (fact_text, publication_status)
-                VALUES (:factText, 'PUBLISHED')
-                RETURNING fact_id
-                """)
-                    .param("factText", req.initialLeadFact().trim())
-                    .query(Long.class)
-                    .single();
-
-            jdbc.sql("""
-                INSERT INTO fact_subjects (fact_id, species_id)
-                VALUES (:factId, :speciesId)
-                """)
-                    .param("factId", factId)
-                    .param("speciesId", speciesId)
-                    .update();
-
-            if (req.initialSourceId() != null) {
-                jdbc.sql("""
-                    INSERT INTO entity_citations (source_id, fact_id)
-                    VALUES (:sourceId, :factId)
-                    """)
-                        .param("sourceId", req.initialSourceId())
-                        .param("factId", factId)
-                        .update();
-            }
+            contributions.createFact(new FactCreateRequest(
+                    req.initialLeadFact(), "PUBLISHED", "SPECIES", speciesId, req.initialSourceId()));
         }
 
         if (req.initialSourceId() != null) {
@@ -728,17 +706,17 @@ public class SpeciesJdbcRepository {
 
     @Transactional
     public CommonNameDto addCommonName(long speciesId, CommonNameCreateRequest req) {
-        long id = jdbc.sql("""
+        return jdbc.sql("""
             INSERT INTO species_common_names (species_id, common_name, language)
             VALUES (:speciesId, :commonName, :language)
-            RETURNING common_name_id
+            RETURNING common_name_id, common_name, language
             """)
                 .param("speciesId", speciesId)
                 .param("commonName", req.commonName().trim())
-                .param("language", req.language().trim().toLowerCase())
-                .query(Long.class)
+                .param("language", req.language().trim())
+                .query((rs, row) -> new CommonNameDto(
+                        rs.getLong("common_name_id"), rs.getString("common_name"), rs.getString("language")))
                 .single();
-        return new CommonNameDto(id, req.commonName().trim(), req.language().trim().toLowerCase());
     }
 
     @Transactional
